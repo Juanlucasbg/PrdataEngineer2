@@ -1,0 +1,2401 @@
+design_id,subject,instrument,era
+1000,Guitar,piano,80s
+1001,cassette,banjo,60s
+1002,AMPLIFIER,banjo,80s
+1003,PIANO KEYS,violin,80s
+1004,turntable,acoustic guitar,70s
+1005,AMPLIFIER,piano,90s
+1006,VINYL RECORD,acoustic guitar,50s
+1007,sheet music,SYNTH,60s
+1008,cassette,electric guitar,70s
+1009,piano keys,bass,70s
+1010,microphone,electric guitar,50s
+1011,MUSIC NOTES,Acoustic Guitar,50s
+1012,sheet music,saxophone,80s
+1013,CASSETTE,violin,90s
+1014,Vinyl Record,acoustic_guitar,50s
+1015,amplifier,violin,70s
+1016,Vinyl Record,drums,60s
+1017,cassette,PIANO,90s
+1018,headphones,piano,70s
+1019,headphones,synth,50s
+1020,turntable,Piano,60s
+1021,cassette,violin,90s
+1022,guitar,Bass,modern
+1023,guitar,acoustic guitar,90s
+1024,cassette,electric guitar,50s
+1025,music_notes,TRUMPET,70s
+1026,guitar,DRUMS,80s
+1027,vinyl_record,synth,70s
+1028,vinyl record,bass,modern
+1029,amplifier,SAXOPHONE,60s
+1030,sheet music,violin,70s
+1031,headphones,Piano,80s
+1032,CASSETTE,Drums,70s
+1033,MUSIC NOTES,synth,90s
+1034,headphones,piano,60s
+1035,cassette,piano,modern
+1036,microphone,Saxophone,60s
+1037,turntable,Acoustic Guitar,50s
+1038,TURNTABLE,banjo,50s
+1039,PIANO KEYS,violin,80s
+1040,guitar,Banjo,60s
+1041,Sheet Music,bass,90s
+1042,headphones,bass,70s
+1043,TURNTABLE,bass,70s
+1044,sheet music,Saxophone,modern
+1045,cassette,Drums,50s
+1046,MUSIC NOTES,banjo,modern
+1047,microphone,drums,50s
+1048,GUITAR,TRUMPET,modern
+1049,vinyl record,Trumpet,60s
+1050,AMPLIFIER,TRUMPET,modern
+1051,microphone,PIANO,90s
+1052,headphones,trumpet,80s
+1053,MICROPHONE,violin,70s
+1054,piano keys,Saxophone,80s
+1055,microphone,Drums,50s
+1056,MUSIC NOTES,bass,modern
+1057,headphones,electric guitar,modern
+1058,sheet music,Trumpet,70s
+1059,amplifier,acoustic guitar,modern
+1060,headphones,piano,60s
+1061,vinyl record,banjo,80s
+1062,GUITAR,saxophone,80s
+1063,microphone,TRUMPET,90s
+1064,vinyl record,banjo,60s
+1065,amplifier,bass,50s
+1066,amplifier,electric guitar,60s
+1067,cassette,violin,80s
+1068,amplifier,synth,50s
+1069,headphones,bass,60s
+1070,MICROPHONE,banjo,90s
+1071,headphones,DRUMS,60s
+1072,Microphone,acoustic guitar,modern
+1073,amplifier,synth,70s
+1074,amplifier,acoustic guitar,modern
+1075,piano_keys,piano,modern
+1076,sheet music,banjo,50s
+1077,guitar,ACOUSTIC GUITAR,90s
+1078,guitar,piano,50s
+1079,MUSIC NOTES,Electric Guitar,modern
+1080,turntable,SAXOPHONE,80s
+1081,piano keys,piano,90s
+1082,Amplifier,trumpet,70s
+1083,amplifier,Electric Guitar,70s
+1084,piano keys,SYNTH,modern
+1085,PIANO KEYS,trumpet,80s
+1086,microphone,synth,50s
+1087,Microphone,saxophone,50s
+1088,SHEET MUSIC,drums,modern
+1089,turntable,trumpet,modern
+1090,cassette,piano,50s
+1091,Piano Keys,electric guitar,50s
+1092,Guitar,DRUMS,60s
+1093,cassette,banjo,70s
+1094,MUSIC NOTES,bass,70s
+1095,piano keys,electric_guitar,80s
+1096,amplifier,saxophone,70s
+1097,PIANO KEYS,violin,80s
+1098,music notes,ELECTRIC GUITAR,modern
+1099,piano keys,banjo,70s
+1100,microphone,acoustic guitar,50s
+1101,Headphones,Piano,70s
+1102,MICROPHONE,banjo,60s
+1103,amplifier,acoustic guitar,70s
+1104,turntable,trumpet,modern
+1105,guitar,Banjo,80s
+1106,microphone,ACOUSTIC GUITAR,modern
+1107,amplifier,BANJO,80s
+1108,cassette,banjo,50s
+1109,cassette,Saxophone,60s
+1110,sheet_music,TRUMPET,50s
+1111,turntable,trumpet,60s
+1112,headphones,drums,modern
+1113,TURNTABLE,banjo,90s
+1114,Cassette,electric guitar,80s
+1115,headphones,BASS,90s
+1116,Amplifier,TRUMPET,50s
+1117,SHEET MUSIC,drums,70s
+1118,vinyl record,trumpet,60s
+1119,HEADPHONES,bass,50s
+1120,Vinyl Record,acoustic_guitar,70s
+1121,cassette,acoustic guitar,80s
+1122,CASSETTE,electric guitar,80s
+1123,sheet music,piano,90s
+1124,headphones,bass,90s
+1125,amplifier,saxophone,60s
+1126,amplifier,Drums,modern
+1127,cassette,PIANO,90s
+1128,Vinyl Record,synth,60s
+1129,AMPLIFIER,DRUMS,90s
+1130,guitar,saxophone,50s
+1131,turntable,bass,50s
+1132,Music Notes,SAXOPHONE,modern
+1133,headphones,Acoustic Guitar,80s
+1134,TURNTABLE,saxophone,modern
+1135,microphone,synth,70s
+1136,cassette,drums,50s
+1137,turntable,saxophone,modern
+1138,guitar,banjo,80s
+1139,microphone,acoustic guitar,70s
+1140,amplifier,trumpet,70s
+1141,amplifier,drums,90s
+1142,piano keys,drums,modern
+1143,guitar,trumpet,modern
+1144,Sheet Music,piano,50s
+1145,turntable,PIANO,50s
+1146,music notes,Saxophone,70s
+1147,piano keys,bass,50s
+1148,piano keys,synth,modern
+1149,cassette,DRUMS,80s
+1150,SHEET MUSIC,banjo,80s
+1151,piano keys,bass,90s
+1152,guitar,electric guitar,80s
+1153,piano keys,ELECTRIC GUITAR,90s
+1154,headphones,Piano,70s
+1155,TURNTABLE,bass,50s
+1156,guitar,banjo,70s
+1157,piano keys,TRUMPET,80s
+1158,sheet music,trumpet,60s
+1159,piano keys,acoustic guitar,60s
+1160,VINYL RECORD,trumpet,70s
+1161,piano_keys,saxophone,50s
+1162,headphones,trumpet,50s
+1163,amplifier,piano,90s
+1164,turntable,bass,50s
+1165,cassette,synth,80s
+1166,music notes,bass,60s
+1167,MUSIC NOTES,saxophone,modern
+1168,headphones,bass,80s
+1169,MUSIC NOTES,TRUMPET,50s
+1170,music notes,drums,modern
+1171,Vinyl Record,ELECTRIC GUITAR,50s
+1172,guitar,synth,70s
+1173,music notes,Saxophone,70s
+1174,microphone,electric guitar,70s
+1175,microphone,acoustic guitar,70s
+1176,music notes,drums,modern
+1177,music notes,Electric Guitar,70s
+1178,Headphones,Drums,50s
+1179,cassette,drums,50s
+1180,guitar,Trumpet,60s
+1181,amplifier,violin,50s
+1182,TURNTABLE,SYNTH,60s
+1183,Microphone,banjo,60s
+1184,Cassette,saxophone,50s
+1185,cassette,acoustic guitar,80s
+1186,headphones,PIANO,60s
+1187,microphone,ACOUSTIC GUITAR,50s
+1188,Vinyl Record,bass,90s
+1189,headphones,trumpet,50s
+1190,amplifier,ACOUSTIC GUITAR,80s
+1191,Vinyl Record,Piano,90s
+1192,amplifier,saxophone,70s
+1193,GUITAR,trumpet,60s
+1194,headphones,PIANO,60s
+1195,microphone,drums,modern
+1196,cassette,drums,70s
+1197,Piano Keys,Acoustic Guitar,60s
+1198,sheet music,saxophone,60s
+1199,Headphones,banjo,60s
+1200,music notes,ELECTRIC GUITAR,70s
+1201,CASSETTE,bass,70s
+1202,sheet music,saxophone,80s
+1203,turntable,Acoustic Guitar,modern
+1204,microphone,trumpet,70s
+1205,HEADPHONES,piano,60s
+1206,vinyl record,ACOUSTIC GUITAR,90s
+1207,GUITAR,synth,60s
+1208,sheet music,banjo,modern
+1209,microphone,SYNTH,80s
+1210,piano_keys,electric guitar,70s
+1211,sheet music,Synth,modern
+1212,turntable,trumpet,60s
+1213,AMPLIFIER,Acoustic Guitar,90s
+1214,microphone,SAXOPHONE,90s
+1215,sheet music,acoustic guitar,90s
+1216,cassette,piano,60s
+1217,Guitar,Bass,70s
+1218,Microphone,bass,70s
+1219,piano keys,saxophone,60s
+1220,amplifier,TRUMPET,80s
+1221,AMPLIFIER,electric guitar,modern
+1222,guitar,banjo,50s
+1223,MUSIC NOTES,piano,80s
+1224,Sheet Music,acoustic guitar,70s
+1225,guitar,TRUMPET,90s
+1226,MICROPHONE,banjo,modern
+1227,microphone,drums,80s
+1228,headphones,ELECTRIC GUITAR,modern
+1229,vinyl record,saxophone,60s
+1230,headphones,saxophone,90s
+1231,music_notes,trumpet,70s
+1232,HEADPHONES,Electric Guitar,90s
+1233,Vinyl Record,BASS,50s
+1234,vinyl record,acoustic guitar,modern
+1235,turntable,drums,80s
+1236,sheet_music,TRUMPET,50s
+1237,turntable,acoustic_guitar,70s
+1238,PIANO KEYS,synth,70s
+1239,vinyl record,PIANO,80s
+1240,headphones,drums,60s
+1241,guitar,acoustic guitar,80s
+1242,Turntable,PIANO,60s
+1243,Amplifier,Drums,70s
+1244,microphone,saxophone,modern
+1245,vinyl_record,ELECTRIC GUITAR,50s
+1246,microphone,synth,80s
+1247,amplifier,VIOLIN,80s
+1248,amplifier,BANJO,60s
+1249,MICROPHONE,electric guitar,50s
+1250,guitar,saxophone,70s
+1251,Vinyl Record,bass,50s
+1252,MICROPHONE,piano,80s
+1253,headphones,bass,80s
+1254,PIANO KEYS,drums,90s
+1255,GUITAR,saxophone,50s
+1256,vinyl record,electric_guitar,50s
+1257,cassette,violin,70s
+1258,piano keys,VIOLIN,80s
+1259,MUSIC NOTES,synth,50s
+1260,piano keys,PIANO,70s
+1261,headphones,Synth,80s
+1262,turntable,acoustic_guitar,60s
+1263,vinyl record,PIANO,90s
+1264,MICROPHONE,PIANO,modern
+1265,Headphones,bass,modern
+1266,Guitar,DRUMS,modern
+1267,VINYL RECORD,Banjo,80s
+1268,music notes,VIOLIN,60s
+1269,piano_keys,banjo,60s
+1270,vinyl_record,acoustic guitar,modern
+1271,microphone,drums,60s
+1272,HEADPHONES,electric guitar,80s
+1273,microphone,banjo,modern
+1274,Cassette,synth,70s
+1275,turntable,Piano,70s
+1276,cassette,drums,50s
+1277,CASSETTE,Saxophone,50s
+1278,Guitar,bass,70s
+1279,microphone,banjo,60s
+1280,headphones,bass,90s
+1281,piano keys,violin,50s
+1282,sheet music,acoustic guitar,90s
+1283,guitar,acoustic guitar,50s
+1284,HEADPHONES,saxophone,70s
+1285,cassette,Drums,50s
+1286,PIANO KEYS,electric guitar,80s
+1287,GUITAR,drums,50s
+1288,amplifier,Synth,70s
+1289,microphone,piano,50s
+1290,piano keys,TRUMPET,80s
+1291,SHEET MUSIC,electric guitar,90s
+1292,TURNTABLE,synth,modern
+1293,Guitar,acoustic guitar,60s
+1294,Amplifier,bass,modern
+1295,vinyl record,DRUMS,70s
+1296,turntable,SAXOPHONE,60s
+1297,piano_keys,SYNTH,50s
+1298,Guitar,SAXOPHONE,modern
+1299,guitar,saxophone,60s
+1300,SHEET MUSIC,Trumpet,50s
+1301,piano keys,BANJO,modern
+1302,Cassette,piano,modern
+1303,music notes,electric guitar,90s
+1304,amplifier,trumpet,70s
+1305,microphone,Banjo,90s
+1306,sheet music,violin,90s
+1307,piano_keys,electric guitar,80s
+1308,Guitar,SYNTH,60s
+1309,piano keys,Saxophone,70s
+1310,microphone,electric guitar,60s
+1311,turntable,Trumpet,60s
+1312,turntable,saxophone,50s
+1313,vinyl_record,saxophone,90s
+1314,HEADPHONES,piano,60s
+1315,music notes,acoustic guitar,modern
+1316,vinyl_record,violin,50s
+1317,guitar,bass,90s
+1318,guitar,saxophone,70s
+1319,Cassette,trumpet,80s
+1320,vinyl record,piano,80s
+1321,microphone,violin,50s
+1322,Cassette,drums,50s
+1323,microphone,synth,modern
+1324,guitar,bass,70s
+1325,Piano Keys,synth,80s
+1326,headphones,BANJO,70s
+1327,cassette,Electric Guitar,90s
+1328,amplifier,bass,70s
+1329,amplifier,TRUMPET,50s
+1330,headphones,acoustic_guitar,60s
+1331,Amplifier,piano,80s
+1332,turntable,DRUMS,modern
+1333,microphone,Acoustic Guitar,60s
+1334,piano keys,violin,60s
+1335,turntable,BASS,60s
+1336,sheet_music,bass,modern
+1337,guitar,banjo,90s
+1338,Turntable,synth,80s
+1339,MICROPHONE,Electric Guitar,90s
+1340,AMPLIFIER,bass,60s
+1341,piano_keys,banjo,90s
+1342,sheet music,Trumpet,70s
+1343,amplifier,trumpet,80s
+1344,Headphones,trumpet,modern
+1345,SHEET MUSIC,Violin,90s
+1346,headphones,piano,50s
+1347,sheet music,banjo,70s
+1348,music notes,saxophone,80s
+1349,GUITAR,Synth,60s
+1350,guitar,PIANO,80s
+1351,SHEET MUSIC,piano,50s
+1352,GUITAR,ELECTRIC GUITAR,60s
+1353,amplifier,synth,60s
+1354,microphone,Acoustic Guitar,50s
+1355,Headphones,electric guitar,90s
+1356,turntable,saxophone,90s
+1357,guitar,ACOUSTIC GUITAR,60s
+1358,microphone,trumpet,modern
+1359,microphone,ACOUSTIC GUITAR,70s
+1360,guitar,ELECTRIC GUITAR,50s
+1361,vinyl record,Acoustic Guitar,modern
+1362,VINYL RECORD,BANJO,modern
+1363,VINYL RECORD,ACOUSTIC GUITAR,70s
+1364,music_notes,drums,60s
+1365,CASSETTE,synth,70s
+1366,cassette,ELECTRIC GUITAR,90s
+1367,VINYL RECORD,trumpet,modern
+1368,microphone,BASS,90s
+1369,piano keys,acoustic guitar,80s
+1370,music notes,DRUMS,70s
+1371,PIANO KEYS,violin,modern
+1372,microphone,electric guitar,60s
+1373,cassette,acoustic_guitar,70s
+1374,headphones,Electric Guitar,modern
+1375,microphone,Acoustic Guitar,modern
+1376,headphones,Banjo,60s
+1377,vinyl record,DRUMS,70s
+1378,MICROPHONE,piano,50s
+1379,microphone,piano,70s
+1380,amplifier,synth,60s
+1381,guitar,Drums,70s
+1382,sheet music,TRUMPET,50s
+1383,sheet music,banjo,90s
+1384,cassette,bass,50s
+1385,microphone,Synth,modern
+1386,turntable,Bass,modern
+1387,piano keys,saxophone,70s
+1388,piano keys,synth,60s
+1389,cassette,Synth,50s
+1390,Headphones,drums,90s
+1391,vinyl record,banjo,80s
+1392,MICROPHONE,Trumpet,60s
+1393,microphone,Banjo,70s
+1394,MUSIC NOTES,Piano,50s
+1395,headphones,DRUMS,50s
+1396,music notes,electric guitar,60s
+1397,piano keys,banjo,modern
+1398,TURNTABLE,drums,90s
+1399,SHEET MUSIC,VIOLIN,70s
+1400,cassette,ELECTRIC GUITAR,80s
+1401,guitar,drums,90s
+1402,Sheet Music,TRUMPET,70s
+1403,microphone,bass,modern
+1404,Headphones,DRUMS,70s
+1405,guitar,saxophone,80s
+1406,cassette,bass,80s
+1407,piano keys,Acoustic Guitar,60s
+1408,cassette,saxophone,50s
+1409,turntable,bass,80s
+1410,MICROPHONE,drums,50s
+1411,GUITAR,acoustic_guitar,60s
+1412,microphone,acoustic guitar,80s
+1413,music notes,acoustic guitar,modern
+1414,sheet_music,saxophone,modern
+1415,cassette,VIOLIN,90s
+1416,GUITAR,BANJO,50s
+1417,amplifier,electric guitar,60s
+1418,SHEET MUSIC,saxophone,60s
+1419,headphones,Acoustic Guitar,90s
+1420,music notes,electric guitar,modern
+1421,piano keys,saxophone,50s
+1422,piano keys,Electric Guitar,90s
+1423,music notes,piano,50s
+1424,HEADPHONES,violin,modern
+1425,Vinyl Record,bass,80s
+1426,SHEET MUSIC,Acoustic Guitar,80s
+1427,Cassette,banjo,modern
+1428,guitar,trumpet,80s
+1429,HEADPHONES,SAXOPHONE,90s
+1430,MUSIC NOTES,saxophone,90s
+1431,SHEET MUSIC,Saxophone,80s
+1432,microphone,bass,60s
+1433,vinyl record,synth,50s
+1434,piano keys,synth,80s
+1435,Piano Keys,acoustic_guitar,90s
+1436,Piano Keys,saxophone,50s
+1437,microphone,Banjo,70s
+1438,amplifier,piano,50s
+1439,music_notes,bass,90s
+1440,microphone,drums,70s
+1441,music notes,synth,70s
+1442,headphones,ACOUSTIC GUITAR,60s
+1443,guitar,banjo,60s
+1444,turntable,trumpet,90s
+1445,Headphones,drums,70s
+1446,cassette,violin,90s
+1447,sheet music,Acoustic Guitar,modern
+1448,cassette,acoustic_guitar,modern
+1449,CASSETTE,bass,60s
+1450,MICROPHONE,acoustic guitar,80s
+1451,sheet music,electric guitar,60s
+1452,amplifier,acoustic guitar,70s
+1453,piano keys,synth,80s
+1454,VINYL RECORD,banjo,80s
+1455,Guitar,drums,60s
+1456,amplifier,synth,50s
+1457,vinyl record,acoustic guitar,70s
+1458,microphone,bass,modern
+1459,guitar,banjo,modern
+1460,piano keys,saxophone,80s
+1461,amplifier,VIOLIN,90s
+1462,piano_keys,violin,80s
+1463,vinyl record,violin,90s
+1464,amplifier,DRUMS,50s
+1465,Piano Keys,bass,60s
+1466,CASSETTE,bass,90s
+1467,piano keys,synth,90s
+1468,vinyl record,trumpet,50s
+1469,Piano Keys,Synth,70s
+1470,music_notes,Drums,70s
+1471,HEADPHONES,SYNTH,60s
+1472,VINYL RECORD,banjo,60s
+1473,VINYL RECORD,banjo,50s
+1474,amplifier,violin,70s
+1475,piano keys,Drums,modern
+1476,piano keys,saxophone,modern
+1477,amplifier,electric_guitar,50s
+1478,AMPLIFIER,ACOUSTIC GUITAR,80s
+1479,amplifier,violin,70s
+1480,vinyl record,electric_guitar,modern
+1481,microphone,banjo,60s
+1482,SHEET MUSIC,TRUMPET,50s
+1483,microphone,Banjo,50s
+1484,SHEET MUSIC,BASS,modern
+1485,MUSIC NOTES,banjo,80s
+1486,microphone,trumpet,50s
+1487,headphones,banjo,50s
+1488,amplifier,saxophone,50s
+1489,PIANO KEYS,saxophone,90s
+1490,piano_keys,saxophone,60s
+1491,Guitar,piano,50s
+1492,GUITAR,BANJO,modern
+1493,headphones,Drums,90s
+1494,sheet music,Piano,50s
+1495,headphones,banjo,90s
+1496,sheet music,saxophone,modern
+1497,HEADPHONES,Piano,modern
+1498,cassette,banjo,50s
+1499,Music Notes,trumpet,60s
+1500,guitar,synth,70s
+1501,piano_keys,Electric Guitar,70s
+1502,Turntable,violin,90s
+1503,MICROPHONE,Violin,50s
+1504,vinyl_record,Piano,80s
+1505,Music Notes,bass,60s
+1506,piano keys,trumpet,70s
+1507,piano_keys,banjo,80s
+1508,turntable,acoustic_guitar,80s
+1509,vinyl_record,ELECTRIC GUITAR,90s
+1510,guitar,violin,80s
+1511,Cassette,trumpet,70s
+1512,HEADPHONES,acoustic_guitar,90s
+1513,vinyl record,piano,70s
+1514,piano keys,trumpet,80s
+1515,guitar,ELECTRIC GUITAR,80s
+1516,MUSIC NOTES,synth,50s
+1517,amplifier,ACOUSTIC GUITAR,90s
+1518,TURNTABLE,banjo,80s
+1519,turntable,Synth,80s
+1520,MICROPHONE,trumpet,modern
+1521,turntable,SYNTH,50s
+1522,music notes,synth,90s
+1523,cassette,saxophone,50s
+1524,guitar,bass,modern
+1525,cassette,trumpet,50s
+1526,CASSETTE,electric guitar,60s
+1527,cassette,electric guitar,70s
+1528,MICROPHONE,bass,80s
+1529,vinyl_record,PIANO,60s
+1530,music notes,saxophone,90s
+1531,MICROPHONE,TRUMPET,80s
+1532,cassette,saxophone,70s
+1533,sheet music,synth,80s
+1534,music notes,electric guitar,50s
+1535,vinyl_record,piano,modern
+1536,headphones,violin,modern
+1537,Amplifier,Bass,90s
+1538,headphones,piano,80s
+1539,cassette,drums,50s
+1540,MICROPHONE,Piano,90s
+1541,microphone,electric guitar,modern
+1542,amplifier,electric guitar,modern
+1543,CASSETTE,synth,90s
+1544,turntable,trumpet,60s
+1545,turntable,violin,80s
+1546,vinyl record,bass,90s
+1547,turntable,Violin,70s
+1548,amplifier,ACOUSTIC GUITAR,modern
+1549,TURNTABLE,Trumpet,60s
+1550,music notes,acoustic guitar,modern
+1551,sheet music,drums,50s
+1552,cassette,banjo,50s
+1553,Guitar,piano,60s
+1554,Cassette,electric guitar,50s
+1555,sheet music,banjo,80s
+1556,piano keys,PIANO,modern
+1557,headphones,synth,90s
+1558,guitar,VIOLIN,80s
+1559,Amplifier,piano,90s
+1560,vinyl record,piano,90s
+1561,amplifier,violin,50s
+1562,VINYL RECORD,banjo,80s
+1563,Turntable,electric guitar,50s
+1564,music notes,Drums,modern
+1565,microphone,DRUMS,50s
+1566,Vinyl Record,Piano,modern
+1567,vinyl record,VIOLIN,50s
+1568,cassette,bass,60s
+1569,VINYL RECORD,electric_guitar,70s
+1570,cassette,banjo,60s
+1571,headphones,ACOUSTIC GUITAR,60s
+1572,AMPLIFIER,violin,80s
+1573,microphone,trumpet,80s
+1574,vinyl record,Violin,70s
+1575,guitar,Trumpet,70s
+1576,microphone,saxophone,60s
+1577,amplifier,drums,50s
+1578,guitar,synth,70s
+1579,cassette,TRUMPET,60s
+1580,cassette,DRUMS,80s
+1581,sheet music,piano,60s
+1582,Amplifier,drums,60s
+1583,sheet music,trumpet,80s
+1584,PIANO KEYS,trumpet,70s
+1585,guitar,saxophone,80s
+1586,piano keys,acoustic guitar,80s
+1587,PIANO KEYS,Violin,modern
+1588,turntable,Violin,60s
+1589,cassette,Acoustic Guitar,90s
+1590,SHEET MUSIC,synth,90s
+1591,vinyl record,banjo,70s
+1592,piano_keys,acoustic_guitar,modern
+1593,CASSETTE,electric guitar,50s
+1594,MICROPHONE,electric guitar,50s
+1595,vinyl record,saxophone,70s
+1596,microphone,synth,modern
+1597,vinyl record,acoustic guitar,60s
+1598,PIANO KEYS,ELECTRIC GUITAR,modern
+1599,VINYL RECORD,piano,90s
+1600,Vinyl Record,electric guitar,70s
+1601,microphone,saxophone,70s
+1602,Sheet Music,bass,70s
+1603,amplifier,synth,70s
+1604,AMPLIFIER,BANJO,60s
+1605,headphones,banjo,70s
+1606,microphone,VIOLIN,70s
+1607,VINYL RECORD,Synth,70s
+1608,sheet_music,acoustic guitar,90s
+1609,Turntable,violin,70s
+1610,vinyl record,trumpet,modern
+1611,GUITAR,Violin,modern
+1612,sheet music,synth,90s
+1613,piano keys,Drums,80s
+1614,turntable,acoustic guitar,80s
+1615,piano keys,electric guitar,50s
+1616,microphone,trumpet,90s
+1617,amplifier,DRUMS,90s
+1618,guitar,PIANO,modern
+1619,MUSIC NOTES,bass,50s
+1620,amplifier,SYNTH,modern
+1621,Turntable,electric guitar,80s
+1622,Music Notes,DRUMS,70s
+1623,Music Notes,Saxophone,80s
+1624,piano keys,trumpet,60s
+1625,Amplifier,Electric Guitar,50s
+1626,amplifier,trumpet,50s
+1627,HEADPHONES,VIOLIN,50s
+1628,HEADPHONES,ACOUSTIC GUITAR,modern
+1629,sheet music,banjo,50s
+1630,headphones,acoustic guitar,70s
+1631,MUSIC NOTES,bass,90s
+1632,music notes,Piano,60s
+1633,Headphones,SYNTH,70s
+1634,headphones,Piano,60s
+1635,AMPLIFIER,Violin,80s
+1636,headphones,VIOLIN,60s
+1637,CASSETTE,electric_guitar,modern
+1638,microphone,synth,modern
+1639,piano keys,trumpet,70s
+1640,turntable,violin,50s
+1641,cassette,banjo,50s
+1642,AMPLIFIER,bass,60s
+1643,Headphones,bass,70s
+1644,vinyl record,synth,50s
+1645,cassette,banjo,90s
+1646,GUITAR,bass,70s
+1647,headphones,SAXOPHONE,80s
+1648,headphones,trumpet,80s
+1649,GUITAR,Piano,70s
+1650,music_notes,acoustic_guitar,modern
+1651,headphones,acoustic guitar,60s
+1652,GUITAR,acoustic guitar,50s
+1653,GUITAR,bass,70s
+1654,sheet music,ACOUSTIC GUITAR,70s
+1655,sheet music,Electric Guitar,50s
+1656,guitar,drums,50s
+1657,AMPLIFIER,trumpet,90s
+1658,cassette,Drums,modern
+1659,Headphones,bass,modern
+1660,vinyl record,acoustic_guitar,90s
+1661,CASSETTE,synth,50s
+1662,headphones,electric guitar,80s
+1663,cassette,bass,90s
+1664,Headphones,violin,modern
+1665,Turntable,electric guitar,80s
+1666,Microphone,bass,50s
+1667,amplifier,Violin,70s
+1668,Vinyl Record,DRUMS,modern
+1669,SHEET MUSIC,PIANO,modern
+1670,music notes,synth,modern
+1671,headphones,banjo,90s
+1672,TURNTABLE,DRUMS,70s
+1673,headphones,banjo,90s
+1674,GUITAR,Drums,70s
+1675,guitar,acoustic guitar,70s
+1676,cassette,Bass,70s
+1677,SHEET MUSIC,drums,90s
+1678,sheet_music,synth,80s
+1679,headphones,bass,60s
+1680,guitar,Electric Guitar,80s
+1681,Vinyl Record,violin,60s
+1682,guitar,trumpet,50s
+1683,amplifier,SAXOPHONE,90s
+1684,microphone,SAXOPHONE,80s
+1685,piano keys,acoustic guitar,80s
+1686,Vinyl Record,banjo,70s
+1687,turntable,trumpet,80s
+1688,headphones,trumpet,80s
+1689,VINYL RECORD,Electric Guitar,60s
+1690,turntable,ELECTRIC GUITAR,80s
+1691,amplifier,piano,60s
+1692,headphones,banjo,50s
+1693,sheet music,violin,modern
+1694,guitar,violin,modern
+1695,microphone,PIANO,80s
+1696,Music Notes,bass,90s
+1697,Music Notes,Saxophone,60s
+1698,turntable,electric guitar,50s
+1699,sheet music,Bass,modern
+1700,AMPLIFIER,electric guitar,60s
+1701,MICROPHONE,BANJO,80s
+1702,headphones,Trumpet,50s
+1703,guitar,banjo,modern
+1704,turntable,ELECTRIC GUITAR,70s
+1705,MUSIC NOTES,electric guitar,90s
+1706,cassette,drums,60s
+1707,cassette,violin,80s
+1708,headphones,bass,60s
+1709,amplifier,piano,70s
+1710,turntable,SYNTH,90s
+1711,music notes,bass,90s
+1712,microphone,trumpet,90s
+1713,MICROPHONE,trumpet,60s
+1714,MICROPHONE,violin,80s
+1715,MUSIC NOTES,banjo,80s
+1716,headphones,ELECTRIC GUITAR,60s
+1717,PIANO KEYS,drums,80s
+1718,guitar,saxophone,50s
+1719,piano keys,drums,50s
+1720,cassette,drums,modern
+1721,guitar,drums,60s
+1722,amplifier,synth,50s
+1723,CASSETTE,piano,modern
+1724,headphones,Bass,70s
+1725,headphones,Banjo,70s
+1726,microphone,drums,50s
+1727,vinyl record,trumpet,50s
+1728,guitar,SYNTH,50s
+1729,microphone,bass,80s
+1730,TURNTABLE,piano,50s
+1731,amplifier,Drums,80s
+1732,turntable,drums,60s
+1733,Sheet Music,piano,90s
+1734,Headphones,ACOUSTIC GUITAR,modern
+1735,sheet music,trumpet,80s
+1736,microphone,synth,60s
+1737,SHEET MUSIC,acoustic guitar,80s
+1738,amplifier,Violin,70s
+1739,microphone,banjo,modern
+1740,CASSETTE,synth,90s
+1741,piano keys,bass,90s
+1742,Headphones,drums,90s
+1743,piano_keys,synth,modern
+1744,CASSETTE,PIANO,80s
+1745,Guitar,violin,70s
+1746,Microphone,banjo,70s
+1747,Music Notes,violin,90s
+1748,microphone,electric guitar,50s
+1749,headphones,ACOUSTIC GUITAR,70s
+1750,piano keys,TRUMPET,50s
+1751,Turntable,PIANO,90s
+1752,MICROPHONE,ELECTRIC GUITAR,50s
+1753,Vinyl Record,trumpet,60s
+1754,music notes,drums,80s
+1755,HEADPHONES,SAXOPHONE,50s
+1756,MICROPHONE,banjo,90s
+1757,sheet music,synth,70s
+1758,headphones,synth,90s
+1759,microphone,acoustic guitar,80s
+1760,Microphone,synth,80s
+1761,headphones,acoustic guitar,70s
+1762,cassette,Saxophone,60s
+1763,microphone,trumpet,modern
+1764,TURNTABLE,trumpet,90s
+1765,turntable,piano,80s
+1766,sheet music,drums,70s
+1767,Microphone,piano,70s
+1768,VINYL RECORD,bass,modern
+1769,microphone,bass,80s
+1770,TURNTABLE,bass,60s
+1771,sheet music,DRUMS,50s
+1772,guitar,piano,60s
+1773,vinyl record,TRUMPET,modern
+1774,Piano Keys,synth,50s
+1775,PIANO KEYS,banjo,50s
+1776,Headphones,Electric Guitar,80s
+1777,guitar,SAXOPHONE,70s
+1778,SHEET MUSIC,electric_guitar,60s
+1779,GUITAR,Synth,60s
+1780,sheet music,synth,60s
+1781,microphone,violin,90s
+1782,headphones,Electric Guitar,70s
+1783,Guitar,drums,80s
+1784,sheet music,piano,modern
+1785,piano_keys,trumpet,90s
+1786,microphone,Bass,50s
+1787,amplifier,saxophone,70s
+1788,MUSIC NOTES,violin,60s
+1789,GUITAR,violin,60s
+1790,vinyl record,SAXOPHONE,60s
+1791,piano keys,Synth,80s
+1792,music notes,DRUMS,70s
+1793,Music Notes,electric guitar,60s
+1794,TURNTABLE,SAXOPHONE,90s
+1795,Turntable,Bass,90s
+1796,headphones,Bass,70s
+1797,guitar,violin,80s
+1798,amplifier,Piano,modern
+1799,microphone,Synth,90s
+1800,headphones,violin,70s
+1801,turntable,saxophone,50s
+1802,guitar,synth,80s
+1803,Piano Keys,banjo,modern
+1804,MUSIC NOTES,Trumpet,80s
+1805,piano_keys,electric guitar,80s
+1806,cassette,electric guitar,50s
+1807,Piano Keys,saxophone,50s
+1808,headphones,Saxophone,80s
+1809,amplifier,electric_guitar,60s
+1810,Sheet Music,synth,90s
+1811,turntable,trumpet,60s
+1812,PIANO KEYS,BASS,70s
+1813,Vinyl Record,violin,90s
+1814,Piano Keys,saxophone,90s
+1815,Microphone,BANJO,60s
+1816,amplifier,saxophone,50s
+1817,amplifier,trumpet,50s
+1818,CASSETTE,VIOLIN,modern
+1819,microphone,violin,60s
+1820,headphones,violin,50s
+1821,turntable,piano,80s
+1822,microphone,piano,60s
+1823,amplifier,piano,70s
+1824,amplifier,drums,modern
+1825,Amplifier,piano,60s
+1826,SHEET MUSIC,trumpet,50s
+1827,headphones,acoustic guitar,80s
+1828,headphones,ELECTRIC GUITAR,90s
+1829,turntable,BANJO,90s
+1830,vinyl record,Piano,modern
+1831,sheet music,piano,50s
+1832,amplifier,synth,60s
+1833,guitar,ELECTRIC GUITAR,60s
+1834,microphone,banjo,90s
+1835,SHEET MUSIC,bass,70s
+1836,PIANO KEYS,banjo,50s
+1837,AMPLIFIER,synth,80s
+1838,Microphone,saxophone,90s
+1839,sheet music,ELECTRIC GUITAR,70s
+1840,cassette,piano,80s
+1841,Headphones,Trumpet,modern
+1842,cassette,drums,90s
+1843,turntable,drums,modern
+1844,Cassette,Bass,60s
+1845,piano keys,banjo,modern
+1846,vinyl record,trumpet,90s
+1847,piano keys,drums,80s
+1848,music_notes,bass,60s
+1849,headphones,synth,80s
+1850,Cassette,piano,90s
+1851,music notes,banjo,modern
+1852,headphones,BANJO,70s
+1853,Guitar,SYNTH,70s
+1854,MICROPHONE,acoustic_guitar,90s
+1855,turntable,Acoustic Guitar,90s
+1856,cassette,violin,80s
+1857,PIANO KEYS,SYNTH,80s
+1858,guitar,synth,90s
+1859,amplifier,Violin,modern
+1860,HEADPHONES,electric guitar,60s
+1861,turntable,drums,60s
+1862,MICROPHONE,drums,90s
+1863,music notes,SAXOPHONE,70s
+1864,Cassette,banjo,50s
+1865,microphone,ELECTRIC GUITAR,modern
+1866,Vinyl Record,saxophone,90s
+1867,vinyl record,Acoustic Guitar,60s
+1868,AMPLIFIER,SYNTH,60s
+1869,amplifier,electric guitar,60s
+1870,CASSETTE,saxophone,60s
+1871,vinyl record,bass,90s
+1872,turntable,electric guitar,modern
+1873,guitar,acoustic guitar,modern
+1874,headphones,trumpet,50s
+1875,vinyl record,Drums,60s
+1876,Turntable,synth,90s
+1877,piano keys,drums,60s
+1878,microphone,bass,60s
+1879,amplifier,electric guitar,70s
+1880,guitar,Bass,60s
+1881,turntable,Acoustic Guitar,60s
+1882,AMPLIFIER,trumpet,modern
+1883,amplifier,TRUMPET,50s
+1884,piano_keys,trumpet,50s
+1885,guitar,Banjo,modern
+1886,music notes,electric guitar,50s
+1887,music notes,piano,50s
+1888,microphone,saxophone,90s
+1889,HEADPHONES,Acoustic Guitar,60s
+1890,headphones,Saxophone,50s
+1891,microphone,piano,60s
+1892,music notes,banjo,60s
+1893,PIANO KEYS,saxophone,90s
+1894,piano_keys,electric guitar,modern
+1895,cassette,bass,70s
+1896,microphone,violin,60s
+1897,MICROPHONE,banjo,50s
+1898,GUITAR,piano,90s
+1899,microphone,acoustic guitar,80s
+1900,vinyl record,drums,50s
+1901,Turntable,banjo,70s
+1902,Turntable,synth,modern
+1903,amplifier,PIANO,90s
+1904,turntable,saxophone,50s
+1905,VINYL RECORD,Banjo,50s
+1906,music notes,electric_guitar,70s
+1907,amplifier,Bass,modern
+1908,amplifier,drums,60s
+1909,cassette,synth,90s
+1910,Piano Keys,trumpet,90s
+1911,Guitar,electric guitar,70s
+1912,sheet music,piano,70s
+1913,Piano Keys,PIANO,70s
+1914,Microphone,banjo,50s
+1915,sheet music,BASS,modern
+1916,cassette,bass,60s
+1917,amplifier,synth,80s
+1918,piano keys,drums,60s
+1919,amplifier,ELECTRIC GUITAR,80s
+1920,Vinyl Record,Electric Guitar,60s
+1921,turntable,saxophone,90s
+1922,VINYL RECORD,SYNTH,80s
+1923,Sheet Music,electric_guitar,60s
+1924,piano keys,drums,90s
+1925,headphones,synth,80s
+1926,turntable,synth,60s
+1927,piano keys,acoustic guitar,50s
+1928,microphone,piano,70s
+1929,turntable,electric guitar,modern
+1930,GUITAR,acoustic_guitar,70s
+1931,Cassette,acoustic guitar,60s
+1932,HEADPHONES,bass,60s
+1933,vinyl record,piano,80s
+1934,cassette,synth,modern
+1935,guitar,violin,70s
+1936,amplifier,DRUMS,70s
+1937,amplifier,banjo,modern
+1938,turntable,VIOLIN,80s
+1939,vinyl record,acoustic guitar,90s
+1940,Vinyl Record,trumpet,60s
+1941,music_notes,Acoustic Guitar,60s
+1942,Headphones,violin,60s
+1943,cassette,ELECTRIC GUITAR,70s
+1944,cassette,Saxophone,50s
+1945,headphones,banjo,70s
+1946,amplifier,piano,70s
+1947,cassette,Saxophone,50s
+1948,sheet music,electric guitar,70s
+1949,Sheet Music,trumpet,90s
+1950,Sheet Music,Saxophone,90s
+1951,Guitar,piano,90s
+1952,CASSETTE,Synth,60s
+1953,Microphone,drums,50s
+1954,Headphones,ELECTRIC GUITAR,60s
+1955,piano keys,Electric Guitar,modern
+1956,vinyl record,saxophone,modern
+1957,music notes,synth,modern
+1958,Cassette,banjo,80s
+1959,PIANO KEYS,trumpet,modern
+1960,VINYL RECORD,Electric Guitar,90s
+1961,headphones,saxophone,70s
+1962,headphones,Piano,70s
+1963,Amplifier,BASS,50s
+1964,music notes,violin,90s
+1965,vinyl record,acoustic_guitar,50s
+1966,Piano Keys,violin,80s
+1967,HEADPHONES,SAXOPHONE,50s
+1968,turntable,violin,80s
+1969,MICROPHONE,SAXOPHONE,50s
+1970,turntable,SAXOPHONE,modern
+1971,HEADPHONES,bass,modern
+1972,music_notes,Electric Guitar,50s
+1973,cassette,ELECTRIC GUITAR,modern
+1974,piano keys,synth,70s
+1975,guitar,drums,50s
+1976,turntable,trumpet,modern
+1977,turntable,piano,70s
+1978,headphones,violin,modern
+1979,guitar,violin,modern
+1980,piano_keys,saxophone,60s
+1981,turntable,drums,60s
+1982,Headphones,Synth,modern
+1983,sheet music,TRUMPET,50s
+1984,piano_keys,saxophone,80s
+1985,music_notes,bass,90s
+1986,PIANO KEYS,saxophone,90s
+1987,PIANO KEYS,drums,modern
+1988,piano keys,VIOLIN,80s
+1989,microphone,synth,80s
+1990,guitar,drums,50s
+1991,Cassette,piano,80s
+1992,amplifier,trumpet,70s
+1993,amplifier,VIOLIN,80s
+1994,CASSETTE,piano,modern
+1995,piano_keys,acoustic guitar,70s
+1996,microphone,BANJO,90s
+1997,Vinyl Record,ELECTRIC GUITAR,90s
+1998,sheet_music,SYNTH,50s
+1999,MICROPHONE,saxophone,modern
+2000,Headphones,acoustic guitar,50s
+2001,GUITAR,piano,80s
+2002,sheet music,banjo,70s
+2003,SHEET MUSIC,piano,90s
+2004,SHEET MUSIC,banjo,modern
+2005,piano keys,saxophone,90s
+2006,Amplifier,trumpet,70s
+2007,piano keys,trumpet,60s
+2008,turntable,banjo,50s
+2009,GUITAR,trumpet,50s
+2010,amplifier,piano,modern
+2011,sheet music,trumpet,50s
+2012,vinyl record,bass,70s
+2013,piano keys,trumpet,50s
+2014,piano_keys,trumpet,modern
+2015,microphone,acoustic guitar,60s
+2016,cassette,ACOUSTIC GUITAR,60s
+2017,Amplifier,drums,modern
+2018,music_notes,VIOLIN,90s
+2019,sheet music,SYNTH,90s
+2020,cassette,drums,90s
+2021,TURNTABLE,electric_guitar,60s
+2022,HEADPHONES,synth,70s
+2023,amplifier,trumpet,50s
+2024,amplifier,drums,modern
+2025,CASSETTE,bass,80s
+2026,music notes,electric_guitar,50s
+2027,AMPLIFIER,piano,90s
+2028,guitar,Saxophone,60s
+2029,vinyl record,ELECTRIC GUITAR,80s
+2030,vinyl record,Violin,60s
+2031,PIANO KEYS,banjo,60s
+2032,GUITAR,trumpet,50s
+2033,headphones,violin,90s
+2034,Vinyl Record,drums,modern
+2035,MUSIC NOTES,electric guitar,modern
+2036,headphones,acoustic_guitar,60s
+2037,AMPLIFIER,acoustic guitar,60s
+2038,guitar,bass,90s
+2039,microphone,ACOUSTIC GUITAR,modern
+2040,sheet music,electric guitar,modern
+2041,vinyl record,electric guitar,90s
+2042,Microphone,violin,70s
+2043,AMPLIFIER,synth,90s
+2044,cassette,piano,modern
+2045,headphones,synth,70s
+2046,guitar,piano,60s
+2047,amplifier,drums,90s
+2048,Turntable,DRUMS,50s
+2049,headphones,banjo,50s
+2050,sheet music,drums,modern
+2051,music_notes,SAXOPHONE,70s
+2052,Piano Keys,electric guitar,70s
+2053,amplifier,electric guitar,modern
+2054,sheet music,banjo,90s
+2055,sheet music,drums,80s
+2056,music_notes,synth,80s
+2057,piano keys,trumpet,70s
+2058,vinyl record,piano,60s
+2059,guitar,saxophone,90s
+2060,vinyl record,synth,80s
+2061,TURNTABLE,electric guitar,modern
+2062,turntable,SYNTH,90s
+2063,vinyl record,banjo,70s
+2064,microphone,acoustic guitar,80s
+2065,music_notes,banjo,90s
+2066,turntable,drums,60s
+2067,MICROPHONE,violin,90s
+2068,guitar,Trumpet,modern
+2069,microphone,trumpet,70s
+2070,music notes,trumpet,60s
+2071,SHEET MUSIC,bass,50s
+2072,SHEET MUSIC,drums,90s
+2073,vinyl_record,banjo,50s
+2074,TURNTABLE,bass,60s
+2075,sheet music,saxophone,70s
+2076,turntable,piano,50s
+2077,microphone,Piano,80s
+2078,PIANO KEYS,BANJO,50s
+2079,turntable,Saxophone,70s
+2080,headphones,piano,60s
+2081,cassette,bass,90s
+2082,VINYL RECORD,BASS,80s
+2083,headphones,saxophone,50s
+2084,MICROPHONE,violin,60s
+2085,guitar,drums,80s
+2086,TURNTABLE,bass,modern
+2087,sheet music,saxophone,50s
+2088,microphone,electric guitar,modern
+2089,Turntable,saxophone,70s
+2090,turntable,banjo,modern
+2091,guitar,DRUMS,60s
+2092,turntable,acoustic guitar,70s
+2093,sheet_music,acoustic guitar,60s
+2094,PIANO KEYS,bass,70s
+2095,MUSIC NOTES,trumpet,70s
+2096,Headphones,bass,90s
+2097,amplifier,drums,80s
+2098,cassette,trumpet,50s
+2099,vinyl record,Piano,90s
+2100,headphones,drums,50s
+2101,turntable,violin,50s
+2102,Amplifier,violin,modern
+2103,music notes,drums,80s
+2104,music notes,saxophone,modern
+2105,piano keys,BANJO,modern
+2106,sheet music,bass,90s
+2107,sheet music,bass,70s
+2108,sheet music,DRUMS,90s
+2109,amplifier,bass,modern
+2110,guitar,acoustic guitar,80s
+2111,guitar,trumpet,60s
+2112,sheet music,banjo,50s
+2113,headphones,Saxophone,50s
+2114,music notes,acoustic guitar,90s
+2115,GUITAR,VIOLIN,modern
+2116,music notes,VIOLIN,70s
+2117,Vinyl Record,electric guitar,modern
+2118,AMPLIFIER,DRUMS,90s
+2119,VINYL RECORD,piano,modern
+2120,microphone,TRUMPET,70s
+2121,microphone,electric guitar,90s
+2122,headphones,trumpet,60s
+2123,Amplifier,bass,70s
+2124,piano keys,BASS,90s
+2125,PIANO KEYS,Bass,70s
+2126,vinyl record,TRUMPET,70s
+2127,headphones,TRUMPET,80s
+2128,turntable,electric guitar,50s
+2129,vinyl record,synth,60s
+2130,turntable,Violin,50s
+2131,Cassette,drums,50s
+2132,vinyl record,violin,50s
+2133,vinyl record,trumpet,90s
+2134,cassette,violin,80s
+2135,Piano Keys,saxophone,90s
+2136,TURNTABLE,acoustic guitar,70s
+2137,guitar,PIANO,70s
+2138,TURNTABLE,Drums,modern
+2139,piano_keys,bass,50s
+2140,AMPLIFIER,bass,80s
+2141,vinyl record,saxophone,50s
+2142,guitar,Bass,60s
+2143,turntable,DRUMS,modern
+2144,sheet music,trumpet,50s
+2145,Headphones,SYNTH,60s
+2146,MICROPHONE,acoustic guitar,90s
+2147,sheet_music,piano,70s
+2148,sheet music,saxophone,60s
+2149,microphone,acoustic guitar,70s
+2150,microphone,saxophone,90s
+2151,amplifier,piano,60s
+2152,TURNTABLE,Drums,80s
+2153,piano keys,violin,modern
+2154,Microphone,banjo,70s
+2155,headphones,VIOLIN,60s
+2156,PIANO KEYS,synth,80s
+2157,Turntable,drums,70s
+2158,headphones,acoustic_guitar,60s
+2159,Music Notes,Piano,80s
+2160,music notes,ELECTRIC GUITAR,90s
+2161,Turntable,saxophone,90s
+2162,turntable,piano,modern
+2163,HEADPHONES,VIOLIN,60s
+2164,headphones,Banjo,90s
+2165,sheet music,Banjo,80s
+2166,Microphone,banjo,modern
+2167,headphones,synth,90s
+2168,microphone,TRUMPET,60s
+2169,TURNTABLE,drums,60s
+2170,turntable,synth,60s
+2171,Microphone,DRUMS,modern
+2172,headphones,bass,modern
+2173,guitar,bass,60s
+2174,headphones,acoustic guitar,70s
+2175,Vinyl Record,ELECTRIC GUITAR,modern
+2176,VINYL RECORD,piano,modern
+2177,sheet music,electric_guitar,80s
+2178,cassette,synth,90s
+2179,MUSIC NOTES,trumpet,50s
+2180,guitar,banjo,modern
+2181,microphone,piano,60s
+2182,PIANO KEYS,electric guitar,60s
+2183,amplifier,drums,modern
+2184,MUSIC NOTES,bass,modern
+2185,microphone,bass,70s
+2186,Vinyl Record,electric guitar,50s
+2187,AMPLIFIER,trumpet,60s
+2188,HEADPHONES,ELECTRIC GUITAR,90s
+2189,piano keys,piano,50s
+2190,Turntable,saxophone,60s
+2191,turntable,banjo,50s
+2192,guitar,banjo,90s
+2193,turntable,bass,50s
+2194,piano_keys,Piano,modern
+2195,amplifier,VIOLIN,50s
+2196,microphone,banjo,90s
+2197,guitar,drums,50s
+2198,guitar,synth,70s
+2199,piano keys,saxophone,80s
+2200,vinyl record,ACOUSTIC GUITAR,70s
+2201,VINYL RECORD,violin,80s
+2202,AMPLIFIER,electric guitar,modern
+2203,music notes,piano,90s
+2204,MUSIC NOTES,bass,50s
+2205,vinyl_record,ACOUSTIC GUITAR,90s
+2206,sheet music,DRUMS,90s
+2207,amplifier,DRUMS,60s
+2208,sheet_music,acoustic guitar,60s
+2209,GUITAR,Saxophone,60s
+2210,sheet music,banjo,80s
+2211,microphone,synth,60s
+2212,amplifier,bass,modern
+2213,vinyl record,Acoustic Guitar,50s
+2214,Guitar,ACOUSTIC GUITAR,modern
+2215,amplifier,violin,60s
+2216,VINYL RECORD,bass,70s
+2217,MICROPHONE,bass,50s
+2218,Microphone,TRUMPET,60s
+2219,cassette,Banjo,70s
+2220,amplifier,Saxophone,70s
+2221,MICROPHONE,piano,60s
+2222,headphones,acoustic guitar,50s
+2223,piano keys,electric guitar,60s
+2224,headphones,SYNTH,70s
+2225,microphone,acoustic_guitar,80s
+2226,sheet_music,violin,90s
+2227,turntable,banjo,50s
+2228,CASSETTE,violin,modern
+2229,amplifier,acoustic guitar,70s
+2230,PIANO KEYS,acoustic_guitar,60s
+2231,TURNTABLE,Synth,70s
+2232,vinyl record,trumpet,50s
+2233,Vinyl Record,trumpet,90s
+2234,amplifier,banjo,90s
+2235,amplifier,acoustic guitar,70s
+2236,Microphone,bass,50s
+2237,Vinyl Record,Drums,50s
+2238,guitar,bass,70s
+2239,vinyl record,violin,80s
+2240,cassette,bass,70s
+2241,turntable,drums,80s
+2242,turntable,acoustic_guitar,50s
+2243,music notes,SAXOPHONE,90s
+2244,sheet music,saxophone,80s
+2245,HEADPHONES,saxophone,modern
+2246,cassette,BANJO,50s
+2247,Music Notes,piano,80s
+2248,turntable,acoustic guitar,modern
+2249,CASSETTE,saxophone,50s
+2250,microphone,banjo,70s
+2251,Microphone,bass,70s
+2252,amplifier,Acoustic Guitar,80s
+2253,vinyl record,bass,70s
+2254,turntable,VIOLIN,70s
+2255,headphones,ELECTRIC GUITAR,modern
+2256,music notes,electric guitar,70s
+2257,Piano Keys,drums,modern
+2258,Cassette,Bass,80s
+2259,sheet music,piano,70s
+2260,CASSETTE,PIANO,60s
+2261,piano keys,bass,80s
+2262,headphones,violin,70s
+2263,microphone,saxophone,80s
+2264,guitar,synth,60s
+2265,headphones,Piano,60s
+2266,CASSETTE,bass,80s
+2267,Guitar,acoustic guitar,50s
+2268,cassette,Bass,60s
+2269,vinyl record,saxophone,80s
+2270,headphones,acoustic guitar,60s
+2271,cassette,Banjo,70s
+2272,piano keys,Piano,70s
+2273,Cassette,Banjo,80s
+2274,piano keys,bass,80s
+2275,TURNTABLE,synth,modern
+2276,cassette,violin,80s
+2277,sheet music,saxophone,modern
+2278,microphone,piano,60s
+2279,headphones,electric guitar,modern
+2280,headphones,synth,90s
+2281,Music Notes,TRUMPET,50s
+2282,sheet_music,violin,90s
+2283,CASSETTE,electric guitar,60s
+2284,MUSIC NOTES,banjo,60s
+2285,sheet_music,Banjo,50s
+2286,turntable,TRUMPET,70s
+2287,headphones,BASS,modern
+2288,Music Notes,electric guitar,80s
+2289,MUSIC NOTES,Electric Guitar,60s
+2290,guitar,drums,70s
+2291,GUITAR,Acoustic Guitar,modern
+2292,Microphone,banjo,70s
+2293,GUITAR,synth,50s
+2294,Turntable,electric_guitar,80s
+2295,piano keys,banjo,90s
+2296,piano_keys,BANJO,90s
+2297,headphones,trumpet,80s
+2298,cassette,TRUMPET,90s
+2299,amplifier,BASS,60s
+2300,piano keys,ELECTRIC GUITAR,70s
+2301,MUSIC NOTES,violin,90s
+2302,amplifier,violin,90s
+2303,guitar,Synth,60s
+2304,headphones,banjo,90s
+2305,VINYL RECORD,Trumpet,70s
+2306,headphones,SYNTH,50s
+2307,PIANO KEYS,drums,70s
+2308,vinyl record,drums,modern
+2309,Vinyl Record,acoustic guitar,modern
+2310,Sheet Music,banjo,60s
+2311,headphones,acoustic_guitar,90s
+2312,amplifier,trumpet,60s
+2313,GUITAR,electric guitar,60s
+2314,microphone,trumpet,70s
+2315,amplifier,electric guitar,70s
+2316,cassette,synth,80s
+2317,piano keys,TRUMPET,50s
+2318,turntable,Trumpet,90s
+2319,CASSETTE,violin,60s
+2320,sheet music,synth,modern
+2321,TURNTABLE,synth,90s
+2322,amplifier,VIOLIN,90s
+2323,turntable,saxophone,70s
+2324,music notes,Electric Guitar,80s
+2325,piano keys,drums,80s
+2326,turntable,Drums,50s
+2327,vinyl record,drums,70s
+2328,Music Notes,banjo,70s
+2329,microphone,electric guitar,90s
+2330,amplifier,ACOUSTIC GUITAR,90s
+2331,piano keys,violin,80s
+2332,turntable,synth,60s
+2333,headphones,bass,50s
+2334,cassette,saxophone,60s
+2335,amplifier,acoustic guitar,60s
+2336,Cassette,saxophone,50s
+2337,headphones,synth,50s
+2338,Piano Keys,Acoustic Guitar,50s
+2339,AMPLIFIER,electric guitar,90s
+2340,headphones,drums,80s
+2341,sheet music,Trumpet,modern
+2342,headphones,synth,80s
+2343,Vinyl Record,Banjo,90s
+2344,cassette,Piano,80s
+2345,sheet music,BANJO,90s
+2346,turntable,bass,90s
+2347,microphone,saxophone,modern
+2348,GUITAR,banjo,70s
+2349,turntable,electric_guitar,60s
+2350,piano_keys,synth,90s
+2351,guitar,trumpet,modern
+2352,microphone,bass,modern
+2353,amplifier,banjo,modern
+2354,turntable,synth,50s
+2355,amplifier,drums,modern
+2356,AMPLIFIER,synth,modern
+2357,amplifier,acoustic_guitar,70s
+2358,sheet music,VIOLIN,70s
+2359,amplifier,violin,80s
+2360,amplifier,saxophone,50s
+2361,sheet music,BASS,80s
+2362,Turntable,synth,50s
+2363,music notes,bass,modern
+2364,microphone,violin,50s
+2365,turntable,BASS,80s
+2366,HEADPHONES,Violin,80s
+2367,piano_keys,violin,60s
+2368,piano_keys,trumpet,modern
+2369,cassette,VIOLIN,80s
+2370,microphone,synth,70s
+2371,vinyl record,violin,modern
+2372,piano keys,drums,70s
+2373,piano keys,Piano,50s
+2374,amplifier,piano,modern
+2375,MICROPHONE,banjo,60s
+2376,microphone,drums,modern
+2377,MICROPHONE,Electric Guitar,60s
+2378,music notes,SAXOPHONE,60s
+2379,vinyl record,electric_guitar,70s
+2380,vinyl record,BANJO,modern
+2381,headphones,piano,50s
+2382,microphone,saxophone,50s
+2383,microphone,TRUMPET,80s
+2384,music notes,banjo,modern
+2385,sheet music,drums,70s
+2386,music notes,PIANO,60s
+2387,SHEET MUSIC,violin,90s
+2388,guitar,DRUMS,80s
+2389,headphones,SYNTH,70s
+2390,CASSETTE,violin,90s
+2391,vinyl record,electric guitar,modern
+2392,microphone,VIOLIN,70s
+2393,turntable,saxophone,70s
+2394,Headphones,SYNTH,80s
+2395,microphone,synth,50s
+2396,amplifier,Drums,90s
+2397,microphone,violin,50s
+2398,cassette,saxophone,60s
+2399,amplifier,electric_guitar,70s
+2400,music notes,acoustic guitar,80s
+2401,vinyl_record,acoustic guitar,50s
+2402,headphones,bass,80s
+2403,Guitar,SYNTH,modern
+2404,GUITAR,saxophone,modern
+2405,microphone,electric guitar,70s
+2406,VINYL RECORD,banjo,80s
+2407,piano keys,electric guitar,50s
+2408,guitar,acoustic_guitar,modern
+2409,guitar,BANJO,50s
+2410,turntable,violin,60s
+2411,amplifier,drums,70s
+2412,sheet music,electric guitar,80s
+2413,VINYL RECORD,synth,60s
+2414,Sheet Music,synth,modern
+2415,Music Notes,violin,80s
+2416,headphones,trumpet,modern
+2417,music_notes,bass,90s
+2418,music_notes,drums,50s
+2419,vinyl record,synth,80s
+2420,headphones,BANJO,modern
+2421,microphone,banjo,modern
+2422,amplifier,synth,80s
+2423,Piano Keys,bass,80s
+2424,cassette,SYNTH,80s
+2425,turntable,banjo,50s
+2426,amplifier,BANJO,70s
+2427,amplifier,electric guitar,60s
+2428,music notes,Trumpet,modern
+2429,AMPLIFIER,bass,60s
+2430,turntable,bass,70s
+2431,vinyl record,Electric Guitar,50s
+2432,turntable,BANJO,modern
+2433,HEADPHONES,trumpet,80s
+2434,vinyl record,synth,90s
+2435,vinyl record,Bass,modern
+2436,music notes,Saxophone,80s
+2437,microphone,saxophone,80s
+2438,headphones,drums,modern
+2439,vinyl record,drums,90s
+2440,music_notes,BANJO,80s
+2441,microphone,violin,modern
+2442,piano keys,piano,60s
+2443,microphone,acoustic_guitar,80s
+2444,HEADPHONES,trumpet,90s
+2445,amplifier,BANJO,modern
+2446,headphones,ACOUSTIC GUITAR,50s
+2447,microphone,Drums,70s
+2448,microphone,bass,90s
+2449,piano keys,Bass,70s
+2450,vinyl record,banjo,50s
+2451,vinyl_record,BANJO,60s
+2452,vinyl_record,Violin,90s
+2453,turntable,SAXOPHONE,50s
+2454,PIANO KEYS,saxophone,modern
+2455,amplifier,piano,90s
+2456,headphones,violin,60s
+2457,piano keys,synth,50s
+2458,Music Notes,saxophone,60s
+2459,guitar,trumpet,60s
+2460,amplifier,ACOUSTIC GUITAR,90s
+2461,Headphones,BASS,90s
+2462,cassette,bass,70s
+2463,vinyl record,acoustic guitar,modern
+2464,music notes,banjo,60s
+2465,microphone,synth,70s
+2466,Vinyl Record,trumpet,modern
+2467,turntable,acoustic_guitar,80s
+2468,microphone,BASS,70s
+2469,sheet music,electric_guitar,90s
+2470,Amplifier,Piano,90s
+2471,sheet music,Drums,60s
+2472,VINYL RECORD,electric guitar,90s
+2473,sheet music,banjo,70s
+2474,piano keys,SYNTH,modern
+2475,cassette,violin,60s
+2476,SHEET MUSIC,banjo,modern
+2477,microphone,synth,90s
+2478,vinyl record,banjo,80s
+2479,headphones,trumpet,50s
+2480,turntable,Synth,70s
+2481,sheet music,drums,70s
+2482,GUITAR,Electric Guitar,50s
+2483,microphone,trumpet,80s
+2484,Cassette,acoustic_guitar,90s
+2485,music notes,banjo,90s
+2486,vinyl_record,trumpet,90s
+2487,guitar,violin,50s
+2488,vinyl record,DRUMS,50s
+2489,Headphones,trumpet,90s
+2490,Headphones,TRUMPET,60s
+2491,amplifier,Banjo,50s
+2492,turntable,piano,60s
+2493,amplifier,drums,modern
+2494,VINYL RECORD,SAXOPHONE,modern
+2495,cassette,PIANO,60s
+2496,Guitar,drums,modern
+2497,guitar,acoustic guitar,90s
+2498,amplifier,acoustic guitar,modern
+2499,GUITAR,acoustic guitar,70s
+2500,vinyl record,Piano,modern
+2501,HEADPHONES,VIOLIN,90s
+2502,cassette,drums,50s
+2503,vinyl record,piano,70s
+2504,headphones,drums,60s
+2505,Vinyl Record,bass,80s
+2506,sheet music,Banjo,modern
+2507,piano_keys,acoustic guitar,70s
+2508,CASSETTE,piano,80s
+2509,HEADPHONES,piano,60s
+2510,turntable,DRUMS,modern
+2511,microphone,BANJO,80s
+2512,microphone,electric guitar,80s
+2513,sheet music,ACOUSTIC GUITAR,modern
+2514,turntable,bass,50s
+2515,piano keys,bass,90s
+2516,piano keys,VIOLIN,90s
+2517,turntable,saxophone,60s
+2518,CASSETTE,trumpet,80s
+2519,vinyl record,synth,modern
+2520,sheet music,banjo,modern
+2521,Sheet Music,BASS,70s
+2522,sheet music,Acoustic Guitar,70s
+2523,MUSIC NOTES,acoustic_guitar,80s
+2524,Sheet Music,saxophone,90s
+2525,guitar,electric guitar,80s
+2526,piano keys,synth,80s
+2527,amplifier,synth,modern
+2528,amplifier,violin,60s
+2529,microphone,piano,70s
+2530,piano keys,Banjo,60s
+2531,headphones,bass,90s
+2532,piano_keys,acoustic guitar,90s
+2533,piano keys,saxophone,90s
+2534,MUSIC NOTES,Trumpet,90s
+2535,VINYL RECORD,violin,50s
+2536,vinyl record,BANJO,modern
+2537,amplifier,bass,90s
+2538,turntable,banjo,70s
+2539,headphones,trumpet,modern
+2540,Microphone,electric_guitar,90s
+2541,music_notes,drums,80s
+2542,cassette,saxophone,90s
+2543,MICROPHONE,Acoustic Guitar,70s
+2544,sheet_music,trumpet,modern
+2545,cassette,acoustic guitar,modern
+2546,guitar,PIANO,80s
+2547,amplifier,acoustic guitar,90s
+2548,Cassette,electric guitar,modern
+2549,headphones,violin,90s
+2550,guitar,acoustic_guitar,70s
+2551,GUITAR,Bass,70s
+2552,turntable,piano,60s
+2553,headphones,banjo,modern
+2554,headphones,Electric Guitar,70s
+2555,turntable,banjo,80s
+2556,music_notes,violin,90s
+2557,sheet music,TRUMPET,80s
+2558,microphone,drums,80s
+2559,headphones,BANJO,70s
+2560,Music Notes,violin,modern
+2561,music notes,acoustic guitar,90s
+2562,music notes,saxophone,90s
+2563,cassette,BASS,70s
+2564,vinyl record,acoustic_guitar,50s
+2565,music notes,piano,60s
+2566,HEADPHONES,drums,modern
+2567,amplifier,banjo,90s
+2568,VINYL RECORD,saxophone,80s
+2569,vinyl_record,trumpet,50s
+2570,MICROPHONE,bass,modern
+2571,cassette,synth,90s
+2572,turntable,bass,50s
+2573,vinyl record,Violin,80s
+2574,guitar,drums,60s
+2575,cassette,electric_guitar,50s
+2576,sheet music,trumpet,modern
+2577,piano keys,DRUMS,70s
+2578,turntable,Saxophone,50s
+2579,turntable,piano,90s
+2580,microphone,piano,80s
+2581,SHEET MUSIC,banjo,modern
+2582,guitar,saxophone,60s
+2583,headphones,Piano,50s
+2584,sheet music,BANJO,modern
+2585,Piano Keys,Saxophone,70s
+2586,headphones,trumpet,80s
+2587,headphones,VIOLIN,90s
+2588,piano keys,bass,modern
+2589,Piano Keys,ELECTRIC GUITAR,60s
+2590,cassette,bass,60s
+2591,CASSETTE,acoustic guitar,80s
+2592,PIANO KEYS,acoustic guitar,70s
+2593,piano_keys,ELECTRIC GUITAR,60s
+2594,guitar,violin,70s
+2595,music_notes,electric_guitar,80s
+2596,cassette,BANJO,80s
+2597,Piano Keys,banjo,70s
+2598,cassette,DRUMS,50s
+2599,TURNTABLE,Drums,80s
+2600,microphone,SAXOPHONE,60s
+2601,microphone,Bass,50s
+2602,music notes,trumpet,50s
+2603,cassette,banjo,80s
+2604,vinyl record,ELECTRIC GUITAR,90s
+2605,guitar,bass,90s
+2606,PIANO KEYS,Saxophone,80s
+2607,guitar,violin,80s
+2608,music_notes,piano,70s
+2609,vinyl record,synth,modern
+2610,amplifier,piano,90s
+2611,amplifier,synth,modern
+2612,microphone,electric guitar,90s
+2613,guitar,bass,50s
+2614,headphones,Synth,50s
+2615,GUITAR,DRUMS,50s
+2616,vinyl record,acoustic guitar,90s
+2617,vinyl_record,saxophone,modern
+2618,vinyl_record,SYNTH,90s
+2619,SHEET MUSIC,Banjo,50s
+2620,microphone,acoustic guitar,modern
+2621,cassette,Trumpet,modern
+2622,sheet_music,piano,90s
+2623,MICROPHONE,Banjo,70s
+2624,piano keys,Banjo,90s
+2625,turntable,Acoustic Guitar,90s
+2626,Cassette,electric guitar,50s
+2627,Headphones,trumpet,modern
+2628,piano keys,trumpet,60s
+2629,amplifier,Trumpet,60s
+2630,turntable,Violin,50s
+2631,sheet_music,electric guitar,70s
+2632,Music Notes,acoustic guitar,modern
+2633,HEADPHONES,trumpet,80s
+2634,guitar,trumpet,60s
+2635,microphone,Bass,80s
+2636,microphone,TRUMPET,modern
+2637,VINYL RECORD,bass,90s
+2638,guitar,saxophone,50s
+2639,piano_keys,violin,70s
+2640,amplifier,DRUMS,90s
+2641,amplifier,BASS,70s
+2642,GUITAR,bass,80s
+2643,Headphones,acoustic guitar,modern
+2644,cassette,trumpet,60s
+2645,headphones,electric guitar,90s
+2646,turntable,bass,80s
+2647,Amplifier,electric guitar,modern
+2648,piano keys,DRUMS,modern
+2649,Microphone,PIANO,80s
+2650,music notes,acoustic guitar,50s
+2651,SHEET MUSIC,electric guitar,modern
+2652,CASSETTE,ELECTRIC GUITAR,60s
+2653,Cassette,violin,70s
+2654,turntable,Acoustic Guitar,70s
+2655,vinyl record,trumpet,modern
+2656,guitar,electric guitar,modern
+2657,music notes,VIOLIN,90s
+2658,amplifier,synth,70s
+2659,microphone,bass,60s
+2660,sheet music,synth,70s
+2661,music notes,PIANO,70s
+2662,microphone,electric guitar,70s
+2663,amplifier,SYNTH,50s
+2664,amplifier,saxophone,60s
+2665,Cassette,synth,70s
+2666,amplifier,ELECTRIC GUITAR,80s
+2667,piano_keys,ACOUSTIC GUITAR,80s
+2668,MUSIC NOTES,Drums,60s
+2669,piano keys,Electric Guitar,70s
+2670,MUSIC NOTES,acoustic guitar,70s
+2671,headphones,piano,modern
+2672,MICROPHONE,bass,80s
+2673,Cassette,Violin,90s
+2674,vinyl record,electric_guitar,90s
+2675,cassette,Bass,50s
+2676,music notes,violin,80s
+2677,MICROPHONE,piano,modern
+2678,Piano Keys,bass,60s
+2679,amplifier,piano,60s
+2680,turntable,bass,50s
+2681,vinyl record,electric guitar,90s
+2682,cassette,SAXOPHONE,50s
+2683,Amplifier,piano,modern
+2684,Guitar,trumpet,60s
+2685,amplifier,saxophone,90s
+2686,AMPLIFIER,trumpet,60s
+2687,cassette,trumpet,60s
+2688,CASSETTE,Banjo,90s
+2689,vinyl record,acoustic guitar,70s
+2690,Piano Keys,synth,modern
+2691,PIANO KEYS,piano,80s
+2692,Amplifier,trumpet,60s
+2693,SHEET MUSIC,trumpet,90s
+2694,sheet music,VIOLIN,70s
+2695,SHEET MUSIC,banjo,50s
+2696,PIANO KEYS,DRUMS,90s
+2697,GUITAR,trumpet,50s
+2698,microphone,bass,70s
+2699,vinyl record,PIANO,50s
+2700,vinyl record,Acoustic Guitar,80s
+2701,Headphones,banjo,80s
+2702,turntable,electric guitar,80s
+2703,sheet_music,synth,60s
+2704,music_notes,trumpet,70s
+2705,cassette,trumpet,80s
+2706,vinyl record,Saxophone,80s
+2707,music notes,electric guitar,50s
+2708,guitar,trumpet,modern
+2709,AMPLIFIER,acoustic guitar,90s
+2710,TURNTABLE,PIANO,90s
+2711,turntable,trumpet,80s
+2712,headphones,electric guitar,80s
+2713,VINYL RECORD,DRUMS,50s
+2714,headphones,bass,50s
+2715,Cassette,saxophone,60s
+2716,piano_keys,BASS,70s
+2717,microphone,acoustic guitar,modern
+2718,Vinyl Record,piano,90s
+2719,amplifier,SAXOPHONE,70s
+2720,vinyl_record,Banjo,50s
+2721,piano keys,Violin,50s
+2722,piano keys,PIANO,modern
+2723,microphone,synth,modern
+2724,sheet music,banjo,80s
+2725,amplifier,SYNTH,70s
+2726,piano keys,bass,50s
+2727,guitar,trumpet,70s
+2728,turntable,piano,90s
+2729,Cassette,VIOLIN,70s
+2730,guitar,trumpet,50s
+2731,headphones,electric guitar,50s
+2732,MUSIC NOTES,bass,50s
+2733,cassette,banjo,50s
+2734,piano keys,DRUMS,modern
+2735,TURNTABLE,BANJO,80s
+2736,cassette,electric guitar,50s
+2737,Turntable,Acoustic Guitar,60s
+2738,music notes,saxophone,70s
+2739,piano_keys,BANJO,60s
+2740,Music Notes,acoustic guitar,50s
+2741,music notes,electric guitar,60s
+2742,MUSIC NOTES,BANJO,80s
+2743,turntable,electric guitar,60s
+2744,guitar,drums,80s
+2745,Amplifier,Trumpet,50s
+2746,amplifier,trumpet,70s
+2747,guitar,Synth,modern
+2748,cassette,trumpet,modern
+2749,turntable,saxophone,90s
+2750,piano keys,synth,80s
+2751,piano keys,acoustic guitar,80s
+2752,GUITAR,trumpet,60s
+2753,cassette,banjo,50s
+2754,turntable,ACOUSTIC GUITAR,80s
+2755,vinyl record,violin,90s
+2756,piano keys,saxophone,60s
+2757,PIANO KEYS,acoustic_guitar,50s
+2758,microphone,bass,70s
+2759,piano keys,electric guitar,60s
+2760,turntable,banjo,90s
+2761,amplifier,VIOLIN,60s
+2762,PIANO KEYS,violin,50s
+2763,GUITAR,trumpet,90s
+2764,VINYL RECORD,drums,90s
+2765,Turntable,Banjo,60s
+2766,vinyl record,violin,50s
+2767,cassette,Piano,modern
+2768,AMPLIFIER,synth,60s
+2769,sheet music,saxophone,70s
+2770,CASSETTE,electric guitar,80s
+2771,Amplifier,Violin,50s
+2772,music notes,piano,70s
+2773,MUSIC NOTES,piano,80s
+2774,PIANO KEYS,Bass,90s
+2775,piano_keys,drums,70s
+2776,amplifier,piano,90s
+2777,vinyl_record,electric guitar,80s
+2778,sheet music,saxophone,50s
+2779,headphones,piano,50s
+2780,Sheet Music,ACOUSTIC GUITAR,90s
+2781,Guitar,bass,80s
+2782,headphones,synth,50s
+2783,guitar,drums,90s
+2784,turntable,trumpet,90s
+2785,microphone,trumpet,60s
+2786,Cassette,violin,modern
+2787,piano_keys,synth,60s
+2788,music notes,electric guitar,60s
+2789,Music Notes,SAXOPHONE,50s
+2790,guitar,acoustic_guitar,60s
+2791,headphones,Trumpet,50s
+2792,Sheet Music,Piano,60s
+2793,vinyl_record,bass,70s
+2794,cassette,banjo,modern
+2795,sheet music,piano,50s
+2796,microphone,synth,50s
+2797,GUITAR,piano,80s
+2798,headphones,piano,70s
+2799,Turntable,Piano,90s
+2800,MUSIC NOTES,acoustic guitar,80s
+2801,music notes,Acoustic Guitar,90s
+2802,headphones,electric guitar,modern
+2803,music notes,synth,60s
+2804,music notes,BANJO,50s
+2805,Sheet Music,electric guitar,50s
+2806,Turntable,electric_guitar,70s
+2807,microphone,bass,modern
+2808,guitar,acoustic guitar,70s
+2809,CASSETTE,piano,70s
+2810,piano keys,SYNTH,modern
+2811,music notes,Trumpet,60s
+2812,piano keys,electric guitar,modern
+2813,Headphones,synth,70s
+2814,VINYL RECORD,bass,80s
+2815,amplifier,saxophone,60s
+2816,guitar,piano,60s
+2817,microphone,saxophone,90s
+2818,sheet music,trumpet,60s
+2819,cassette,saxophone,60s
+2820,vinyl record,acoustic guitar,60s
+2821,turntable,bass,90s
+2822,headphones,synth,modern
+2823,CASSETTE,drums,60s
+2824,turntable,drums,80s
+2825,cassette,SYNTH,modern
+2826,Amplifier,acoustic guitar,modern
+2827,cassette,ACOUSTIC GUITAR,modern
+2828,AMPLIFIER,Banjo,80s
+2829,guitar,bass,50s
+2830,microphone,violin,60s
+2831,headphones,piano,modern
+2832,vinyl record,synth,modern
+2833,piano keys,trumpet,60s
+2834,guitar,bass,90s
+2835,piano keys,electric guitar,90s
+2836,vinyl record,electric guitar,80s
+2837,SHEET MUSIC,bass,60s
+2838,SHEET MUSIC,trumpet,90s
+2839,guitar,bass,80s
+2840,turntable,synth,80s
+2841,SHEET MUSIC,Acoustic Guitar,70s
+2842,headphones,trumpet,80s
+2843,amplifier,drums,60s
+2844,Amplifier,BANJO,90s
+2845,turntable,electric_guitar,90s
+2846,sheet music,trumpet,70s
+2847,music notes,banjo,70s
+2848,CASSETTE,Piano,90s
+2849,headphones,PIANO,modern
+2850,Piano Keys,drums,modern
+2851,AMPLIFIER,Bass,60s
+2852,music notes,Drums,60s
+2853,sheet_music,electric guitar,70s
+2854,headphones,electric guitar,90s
+2855,piano keys,Synth,60s
+2856,vinyl record,BANJO,50s
+2857,headphones,banjo,70s
+2858,Amplifier,Acoustic Guitar,90s
+2859,cassette,violin,80s
+2860,microphone,acoustic_guitar,90s
+2861,PIANO KEYS,synth,60s
+2862,microphone,electric guitar,90s
+2863,music notes,acoustic_guitar,50s
+2864,VINYL RECORD,bass,60s
+2865,Music Notes,banjo,60s
+2866,headphones,banjo,60s
+2867,headphones,violin,70s
+2868,piano keys,Piano,90s
+2869,Microphone,banjo,60s
+2870,guitar,electric guitar,70s
+2871,cassette,drums,60s
+2872,piano keys,violin,50s
+2873,turntable,Banjo,80s
+2874,vinyl record,TRUMPET,50s
+2875,headphones,Electric Guitar,modern
+2876,microphone,trumpet,90s
+2877,guitar,bass,modern
+2878,Piano Keys,Acoustic Guitar,80s
+2879,Vinyl Record,bass,50s
+2880,HEADPHONES,electric guitar,90s
+2881,headphones,trumpet,60s
+2882,amplifier,electric guitar,70s
+2883,sheet music,TRUMPET,modern
+2884,microphone,acoustic guitar,70s
+2885,sheet music,violin,70s
+2886,piano keys,Synth,70s
+2887,microphone,piano,modern
+2888,guitar,trumpet,70s
+2889,vinyl record,bass,90s
+2890,headphones,Violin,modern
+2891,music notes,PIANO,90s
+2892,guitar,violin,90s
+2893,piano keys,VIOLIN,80s
+2894,Cassette,SYNTH,modern
+2895,music_notes,Acoustic Guitar,90s
+2896,cassette,Drums,modern
+2897,amplifier,Saxophone,90s
+2898,vinyl record,VIOLIN,90s
+2899,amplifier,drums,60s
+2900,MUSIC NOTES,BANJO,modern
+2901,MICROPHONE,trumpet,modern
+2902,piano_keys,synth,90s
+2903,PIANO KEYS,TRUMPET,modern
+2904,sheet music,drums,50s
+2905,MUSIC NOTES,acoustic guitar,70s
+2906,piano keys,drums,80s
+2907,Sheet Music,banjo,70s
+2908,guitar,Synth,50s
+2909,sheet music,piano,70s
+2910,PIANO KEYS,violin,60s
+2911,VINYL RECORD,acoustic guitar,modern
+2912,vinyl_record,Trumpet,90s
+2913,headphones,saxophone,60s
+2914,HEADPHONES,DRUMS,50s
+2915,turntable,Drums,60s
+2916,guitar,Synth,modern
+2917,turntable,trumpet,modern
+2918,sheet music,drums,60s
+2919,amplifier,trumpet,50s
+2920,microphone,synth,modern
+2921,MICROPHONE,synth,modern
+2922,guitar,acoustic guitar,90s
+2923,headphones,DRUMS,70s
+2924,sheet music,saxophone,50s
+2925,Guitar,violin,70s
+2926,turntable,synth,60s
+2927,sheet music,saxophone,70s
+2928,music_notes,banjo,90s
+2929,piano_keys,SYNTH,90s
+2930,guitar,violin,70s
+2931,vinyl record,Drums,70s
+2932,AMPLIFIER,electric guitar,modern
+2933,vinyl_record,piano,90s
+2934,vinyl record,TRUMPET,90s
+2935,GUITAR,piano,90s
+2936,microphone,synth,modern
+2937,cassette,Banjo,90s
+2938,vinyl record,saxophone,80s
+2939,PIANO KEYS,bass,50s
+2940,Headphones,ELECTRIC GUITAR,50s
+2941,Amplifier,drums,70s
+2942,VINYL RECORD,drums,90s
+2943,Piano Keys,drums,60s
+2944,turntable,banjo,80s
+2945,MUSIC NOTES,piano,70s
+2946,CASSETTE,piano,modern
+2947,cassette,saxophone,60s
+2948,cassette,drums,80s
+2949,turntable,piano,80s
+2950,piano_keys,saxophone,90s
+2951,amplifier,violin,60s
+2952,sheet music,bass,50s
+2953,MICROPHONE,electric guitar,90s
+2954,turntable,electric guitar,90s
+2955,sheet music,Bass,modern
+2956,guitar,ACOUSTIC GUITAR,50s
+2957,amplifier,BANJO,70s
+2958,Sheet Music,VIOLIN,70s
+2959,Amplifier,trumpet,modern
+2960,piano keys,violin,80s
+2961,AMPLIFIER,piano,60s
+2962,microphone,bass,80s
+2963,guitar,synth,50s
+2964,cassette,bass,80s
+2965,Guitar,bass,50s
+2966,headphones,Violin,70s
+2967,piano keys,Electric Guitar,60s
+2968,vinyl record,electric guitar,60s
+2969,turntable,VIOLIN,modern
+2970,guitar,Bass,50s
+2971,amplifier,synth,60s
+2972,turntable,BASS,90s
+2973,Vinyl Record,banjo,80s
+2974,microphone,bass,80s
+2975,amplifier,drums,modern
+2976,Turntable,bass,modern
+2977,amplifier,violin,modern
+2978,guitar,drums,60s
+2979,piano keys,piano,50s
+2980,Piano Keys,synth,60s
+2981,microphone,acoustic guitar,70s
+2982,amplifier,drums,70s
+2983,guitar,BASS,90s
+2984,microphone,violin,80s
+2985,guitar,drums,70s
+2986,sheet music,Saxophone,50s
+2987,amplifier,piano,90s
+2988,piano keys,piano,60s
+2989,turntable,SAXOPHONE,60s
+2990,TURNTABLE,Violin,70s
+2991,CASSETTE,acoustic guitar,modern
+2992,piano keys,saxophone,90s
+2993,Guitar,piano,60s
+2994,VINYL RECORD,trumpet,70s
+2995,microphone,synth,80s
+2996,HEADPHONES,Bass,60s
+2997,Guitar,piano,50s
+2998,Sheet Music,Drums,80s
+2999,HEADPHONES,BANJO,modern
+3000,headphones,Electric Guitar,70s
+3001,MICROPHONE,saxophone,70s
+3002,sheet music,Violin,90s
+3003,Vinyl Record,synth,90s
+3004,vinyl_record,drums,modern
+3005,Piano Keys,violin,70s
+3006,Music Notes,trumpet,90s
+3007,guitar,BASS,90s
+3008,Amplifier,Synth,90s
+3009,HEADPHONES,BASS,80s
+3010,amplifier,piano,50s
+3011,headphones,trumpet,modern
+3012,Turntable,synth,50s
+3013,sheet_music,trumpet,modern
+3014,piano keys,piano,90s
+3015,TURNTABLE,violin,modern
+3016,cassette,ELECTRIC GUITAR,60s
+3017,amplifier,electric guitar,90s
+3018,Microphone,Synth,modern
+3019,vinyl record,TRUMPET,70s
+3020,headphones,Bass,70s
+3021,cassette,piano,50s
+3022,piano keys,bass,70s
+3023,headphones,drums,60s
+3024,sheet music,synth,90s
+3025,piano keys,BANJO,70s
+3026,sheet music,piano,50s
+3027,amplifier,trumpet,80s
+3028,cassette,Saxophone,90s
+3029,sheet music,piano,90s
+3030,headphones,ELECTRIC GUITAR,60s
+3031,cassette,banjo,70s
+3032,Vinyl Record,electric_guitar,modern
+3033,Guitar,drums,modern
+3034,AMPLIFIER,banjo,90s
+3035,piano keys,Drums,70s
+3036,vinyl record,PIANO,60s
+3037,guitar,DRUMS,70s
+3038,MUSIC NOTES,Violin,90s
+3039,vinyl record,banjo,modern
+3040,music notes,violin,90s
+3041,vinyl record,Banjo,80s
+3042,Guitar,electric_guitar,modern
+3043,headphones,BANJO,70s
+3044,music notes,violin,50s
+3045,vinyl record,ELECTRIC GUITAR,90s
+3046,Piano Keys,Violin,50s
+3047,amplifier,drums,80s
+3048,amplifier,drums,60s
+3049,vinyl_record,saxophone,50s
+3050,microphone,piano,90s
+3051,amplifier,bass,50s
+3052,music notes,synth,60s
+3053,headphones,violin,80s
+3054,Piano Keys,drums,70s
+3055,Amplifier,SYNTH,60s
+3056,vinyl record,PIANO,70s
+3057,sheet music,acoustic guitar,90s
+3058,vinyl record,banjo,60s
+3059,cassette,synth,modern
+3060,SHEET MUSIC,violin,modern
+3061,headphones,BASS,50s
+3062,cassette,synth,80s
+3063,Microphone,bass,60s
+3064,turntable,Synth,70s
+3065,sheet_music,bass,50s
+3066,Turntable,saxophone,50s
+3067,vinyl_record,bass,90s
+3068,music notes,piano,modern
+3069,music notes,Violin,80s
+3070,piano keys,electric_guitar,70s
+3071,guitar,saxophone,70s
+3072,Turntable,Piano,60s
+3073,sheet music,VIOLIN,50s
+3074,SHEET MUSIC,synth,90s
+3075,piano keys,DRUMS,80s
+3076,Music Notes,drums,80s
+3077,cassette,acoustic_guitar,90s
+3078,guitar,Piano,80s
+3079,microphone,piano,50s
+3080,vinyl_record,trumpet,60s
+3081,vinyl_record,Electric Guitar,70s
+3082,VINYL RECORD,ACOUSTIC GUITAR,80s
+3083,piano_keys,trumpet,90s
+3084,AMPLIFIER,Violin,60s
+3085,amplifier,saxophone,90s
+3086,cassette,bass,70s
+3087,sheet music,saxophone,50s
+3088,cassette,Acoustic Guitar,modern
+3089,MUSIC NOTES,Banjo,70s
+3090,amplifier,Banjo,50s
+3091,VINYL RECORD,Piano,modern
+3092,microphone,drums,80s
+3093,amplifier,bass,modern
+3094,SHEET MUSIC,synth,80s
+3095,turntable,piano,50s
+3096,Amplifier,synth,60s
+3097,TURNTABLE,banjo,80s
+3098,piano keys,acoustic guitar,60s
+3099,sheet music,violin,modern
+3100,headphones,electric guitar,60s
+3101,Microphone,piano,60s
+3102,Piano Keys,violin,modern
+3103,microphone,saxophone,60s
+3104,vinyl_record,Piano,modern
+3105,piano keys,violin,modern
+3106,microphone,acoustic guitar,modern
+3107,turntable,acoustic guitar,50s
+3108,turntable,electric guitar,80s
+3109,AMPLIFIER,saxophone,60s
+3110,Microphone,SAXOPHONE,60s
+3111,TURNTABLE,banjo,70s
+3112,music notes,piano,90s
+3113,piano keys,banjo,80s
+3114,guitar,acoustic guitar,50s
+3115,music notes,bass,60s
+3116,turntable,acoustic guitar,90s
+3117,headphones,Saxophone,80s
+3118,Turntable,bass,60s
+3119,sheet music,bass,70s
+3120,Amplifier,electric_guitar,50s
+3121,PIANO KEYS,DRUMS,50s
+3122,amplifier,violin,70s
+3123,sheet music,TRUMPET,90s
+3124,cassette,bass,80s
+3125,VINYL RECORD,acoustic guitar,modern
+3126,music notes,trumpet,60s
+3127,music notes,banjo,60s
+3128,Amplifier,bass,60s
+3129,piano_keys,BANJO,modern
+3130,vinyl_record,saxophone,90s
+3131,sheet music,electric guitar,90s
+3132,Guitar,acoustic guitar,60s
+3133,MICROPHONE,Acoustic Guitar,modern
+3134,SHEET MUSIC,PIANO,modern
+3135,piano keys,drums,70s
+3136,sheet music,piano,50s
+3137,headphones,trumpet,50s
+3138,cassette,Banjo,60s
+3139,cassette,drums,90s
+3140,HEADPHONES,synth,50s
+3141,turntable,Trumpet,90s
+3142,piano keys,SYNTH,50s
+3143,vinyl record,acoustic guitar,70s
+3144,GUITAR,bass,modern
+3145,turntable,Bass,80s
+3146,sheet music,synth,60s
+3147,music_notes,Banjo,70s
+3148,guitar,banjo,70s
+3149,vinyl record,electric_guitar,90s
+3150,cassette,synth,70s
+3151,AMPLIFIER,VIOLIN,80s
+3152,sheet music,bass,90s
+3153,music notes,bass,modern
+3154,Guitar,drums,modern
+3155,MICROPHONE,SYNTH,80s
+3156,GUITAR,saxophone,60s
+3157,headphones,trumpet,70s
+3158,guitar,Drums,50s
+3159,guitar,saxophone,50s
+3160,turntable,BASS,50s
+3161,headphones,Synth,50s
+3162,music notes,SYNTH,60s
+3163,turntable,Electric Guitar,80s
+3164,piano keys,BANJO,70s
+3165,vinyl_record,SAXOPHONE,90s
+3166,microphone,drums,70s
+3167,GUITAR,drums,80s
+3168,vinyl record,piano,50s
+3169,sheet music,electric guitar,50s
+3170,piano_keys,violin,90s
+3171,piano keys,piano,60s
+3172,cassette,saxophone,70s
+3173,Headphones,electric guitar,50s
+3174,sheet music,drums,90s
+3175,vinyl_record,violin,50s
+3176,music notes,ELECTRIC GUITAR,70s
+3177,turntable,BASS,60s
+3178,piano_keys,violin,60s
+3179,turntable,electric guitar,70s
+3180,turntable,Synth,60s
+3181,Microphone,piano,90s
+3182,sheet music,SYNTH,90s
+3183,piano keys,electric_guitar,90s
+3184,cassette,drums,60s
+3185,GUITAR,TRUMPET,50s
+3186,microphone,acoustic guitar,70s
+3187,TURNTABLE,drums,80s
+3188,headphones,acoustic guitar,50s
+3189,vinyl record,acoustic guitar,90s
+3190,turntable,acoustic guitar,modern
+3191,piano keys,VIOLIN,modern
+3192,turntable,synth,60s
+3193,MICROPHONE,BASS,80s
+3194,vinyl record,ELECTRIC GUITAR,modern
+3195,cassette,Saxophone,90s
+3196,amplifier,bass,70s
+3197,turntable,trumpet,90s
+3198,Sheet Music,acoustic guitar,70s
+3199,turntable,saxophone,modern
+3200,Music Notes,DRUMS,modern
+3201,cassette,saxophone,70s
+3202,Headphones,Synth,modern
+3203,headphones,electric guitar,modern
+3204,guitar,synth,60s
+3205,Amplifier,saxophone,80s
+3206,Turntable,bass,60s
+3207,music notes,synth,60s
+3208,PIANO KEYS,PIANO,60s
+3209,vinyl_record,violin,90s
+3210,cassette,Piano,80s
+3211,microphone,Violin,70s
+3212,VINYL RECORD,piano,90s
+3213,CASSETTE,bass,modern
+3214,sheet music,acoustic guitar,70s
+3215,VINYL RECORD,BASS,modern
+3216,music notes,TRUMPET,90s
+3217,cassette,bass,90s
+3218,cassette,bass,90s
+3219,Piano Keys,PIANO,80s
+3220,CASSETTE,SAXOPHONE,modern
+3221,piano_keys,banjo,60s
+3222,music notes,synth,80s
+3223,music notes,trumpet,50s
+3224,sheet_music,trumpet,80s
+3225,Guitar,violin,80s
+3226,guitar,synth,70s
+3227,TURNTABLE,violin,50s
+3228,cassette,saxophone,70s
+3229,Microphone,synth,80s
+3230,music notes,SAXOPHONE,50s
+3231,amplifier,banjo,modern
+3232,sheet music,Acoustic Guitar,90s
+3233,sheet_music,ACOUSTIC GUITAR,modern
+3234,CASSETTE,ELECTRIC GUITAR,80s
+3235,piano_keys,drums,70s
+3236,Music Notes,piano,modern
+3237,guitar,piano,70s
+3238,turntable,piano,70s
+3239,music_notes,banjo,90s
+3240,cassette,bass,60s
+3241,vinyl record,SAXOPHONE,50s
+3242,PIANO KEYS,ACOUSTIC GUITAR,90s
+3243,Piano Keys,ELECTRIC GUITAR,90s
+3244,amplifier,synth,90s
+3245,sheet music,Bass,60s
+3246,Vinyl Record,electric guitar,90s
+3247,VINYL RECORD,drums,80s
+3248,Headphones,ELECTRIC GUITAR,modern
+3249,guitar,bass,60s
+3250,headphones,Piano,80s
+3251,MICROPHONE,violin,60s
+3252,MICROPHONE,acoustic guitar,80s
+3253,Headphones,Acoustic Guitar,70s
+3254,PIANO KEYS,synth,70s
+3255,sheet music,electric_guitar,60s
+3256,microphone,drums,50s
+3257,GUITAR,acoustic_guitar,50s
+3258,MICROPHONE,trumpet,70s
+3259,VINYL RECORD,saxophone,50s
+3260,cassette,saxophone,80s
+3261,amplifier,saxophone,50s
+3262,turntable,saxophone,80s
+3263,Headphones,piano,50s
+3264,piano keys,electric guitar,60s
+3265,turntable,drums,modern
+3266,turntable,banjo,70s
+3267,CASSETTE,drums,50s
+3268,guitar,banjo,60s
+3269,turntable,banjo,50s
+3270,HEADPHONES,drums,60s
+3271,piano keys,VIOLIN,80s
+3272,vinyl record,Acoustic Guitar,50s
+3273,sheet music,banjo,90s
+3274,sheet music,piano,60s
+3275,sheet music,piano,70s
+3276,headphones,violin,50s
+3277,vinyl record,TRUMPET,70s
+3278,microphone,saxophone,modern
+3279,CASSETTE,VIOLIN,60s
+3280,amplifier,BASS,70s
+3281,TURNTABLE,violin,70s
+3282,PIANO KEYS,bass,60s
+3283,guitar,synth,modern
+3284,headphones,synth,modern
+3285,microphone,ACOUSTIC GUITAR,70s
+3286,guitar,Piano,modern
+3287,amplifier,piano,70s
+3288,piano keys,bass,80s
+3289,cassette,VIOLIN,80s
+3290,sheet_music,acoustic guitar,70s
+3291,amplifier,saxophone,modern
+3292,vinyl record,trumpet,80s
+3293,Turntable,banjo,90s
+3294,amplifier,PIANO,60s
+3295,TURNTABLE,bass,60s
+3296,Guitar,Violin,70s
+3297,Amplifier,banjo,60s
+3298,Cassette,drums,50s
+3299,PIANO KEYS,banjo,90s
+3300,music_notes,bass,80s
+3301,TURNTABLE,DRUMS,60s
+3302,Piano Keys,banjo,50s
+3303,Vinyl Record,acoustic guitar,modern
+3304,music notes,trumpet,90s
+3305,guitar,ELECTRIC GUITAR,60s
+3306,music notes,Synth,modern
+3307,music notes,trumpet,90s
+3308,SHEET MUSIC,drums,90s
+3309,piano keys,BANJO,90s
+3310,microphone,piano,modern
+3311,vinyl_record,acoustic guitar,60s
+3312,amplifier,piano,90s
+3313,music notes,Synth,modern
+3314,headphones,ACOUSTIC GUITAR,90s
+3315,guitar,banjo,50s
+3316,music notes,piano,80s
+3317,microphone,electric guitar,60s
+3318,vinyl record,electric guitar,90s
+3319,Guitar,bass,50s
+3320,guitar,acoustic guitar,50s
+3321,guitar,acoustic guitar,70s
+3322,SHEET MUSIC,synth,50s
+3323,vinyl record,violin,50s
+3324,cassette,Acoustic Guitar,modern
+3325,amplifier,banjo,70s
+3326,microphone,ACOUSTIC GUITAR,70s
+3327,headphones,violin,modern
+3328,SHEET MUSIC,saxophone,50s
+3329,Piano Keys,acoustic guitar,70s
+3330,Sheet Music,electric guitar,60s
+3331,music notes,SYNTH,90s
+3332,guitar,piano,50s
+3333,amplifier,saxophone,80s
+3334,cassette,acoustic guitar,modern
+3335,CASSETTE,drums,modern
+3336,Guitar,saxophone,70s
+3337,Guitar,drums,80s
+3338,Amplifier,drums,modern
+3339,headphones,Drums,60s
+3340,microphone,VIOLIN,80s
+3341,MICROPHONE,drums,80s
+3342,guitar,violin,60s
+3343,Turntable,acoustic guitar,50s
+3344,MICROPHONE,Trumpet,50s
+3345,cassette,trumpet,60s
+3346,microphone,electric_guitar,80s
+3347,Vinyl Record,banjo,modern
+3348,piano keys,banjo,modern
+3349,microphone,Banjo,70s
+3350,microphone,acoustic guitar,modern
+3351,amplifier,trumpet,70s
+3352,guitar,piano,50s
+3353,Vinyl Record,saxophone,80s
+3354,vinyl record,acoustic_guitar,70s
+3355,HEADPHONES,ACOUSTIC GUITAR,modern
+3356,headphones,violin,60s
+3357,piano keys,ACOUSTIC GUITAR,modern
+3358,guitar,banjo,modern
+3359,amplifier,PIANO,modern
+3360,guitar,piano,80s
+3361,MUSIC NOTES,violin,70s
+3362,HEADPHONES,electric guitar,modern
+3363,AMPLIFIER,bass,60s
+3364,GUITAR,ACOUSTIC GUITAR,60s
+3365,Vinyl Record,violin,70s
+3366,amplifier,drums,modern
+3367,amplifier,electric guitar,90s
+3368,guitar,violin,50s
+3369,amplifier,trumpet,60s
+3370,cassette,banjo,70s
+3371,Microphone,banjo,60s
+3372,PIANO KEYS,acoustic guitar,50s
+3373,MICROPHONE,drums,60s
+3374,HEADPHONES,bass,60s
+3375,piano keys,acoustic guitar,50s
+3376,amplifier,Bass,70s
+3377,AMPLIFIER,saxophone,80s
+3378,music notes,violin,90s
+3379,music notes,drums,60s
+3380,vinyl record,BANJO,50s
+3381,sheet music,acoustic guitar,80s
+3382,vinyl record,trumpet,80s
+3383,amplifier,Drums,60s
+3384,turntable,saxophone,modern
+3385,turntable,saxophone,modern
+3386,microphone,bass,70s
+3387,vinyl record,trumpet,50s
+3388,sheet_music,Trumpet,60s
+3389,piano keys,synth,50s
+3390,Sheet Music,drums,50s
+3391,piano keys,electric_guitar,60s
+3392,piano keys,Electric Guitar,60s
+3393,amplifier,saxophone,70s
+3394,amplifier,violin,70s
+3395,amplifier,banjo,70s
+3396,piano_keys,PIANO,60s
+3397,microphone,TRUMPET,90s
+3398,piano keys,synth,50s
+3399,turntable,TRUMPET,modern

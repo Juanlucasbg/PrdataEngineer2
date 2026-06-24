@@ -1,0 +1,2401 @@
+design_id,emotion,buyer_identity,visual_style,composition,color_count,text_present,source
+1000,chill,vinyl_collector,line_art,centered stack,4,True,generation_birth
+1001,rebellious,Vinyl Collector,bold graphic,scattered,3,True,generation_birth
+1002,funny,COUNTRY FAN,bold_graphic,centered stack,2,True,generation_birth
+1003,CHILL,guitarist,vintage,scattered,2,True,generation_birth
+1004,PROUD,CLASSICAL MUSICIAN,line art,full bleed,3,True,generation_birth
+1005,PROUD,saxophonist,watercolor,scattered,5,True,generation_birth
+1006,chill,Guitarist,watercolor,full bleed,4,True,generation_birth
+1007,Proud,guitarist,bold graphic,centered stack,4,False,generation_birth
+1008,nostalgic,classical musician,vintage,badge,2,False,generation_birth
+1009,Proud,drummer,retro,badge,5,True,generation_birth
+1010,Chill,classical musician,watercolor,badge,5,True,generation_birth
+1011,Proud,classical musician,watercolor,full bleed,4,True,generation_birth
+1012,REBELLIOUS,metalhead,vintage,badge,5,True,generation_birth
+1013,nostalgic,Producer,line art,badge,3,True,generation_birth
+1014,proud,saxophonist,Distressed,scattered,3,True,generation_birth
+1015,CHILL,producer,distressed,badge,5,True,generation_birth
+1016,chill,Classical Musician,vintage,full bleed,5,True,generation_birth
+1017,chill,drummer,Vintage,full bleed,4,True,generation_birth
+1018,proud,metalhead,watercolor,full bleed,6,True,generation_birth
+1019,funny,saxophonist,line art,full bleed,1,True,generation_birth
+1020,CHILL,classical musician,line art,badge,4,True,generation_birth
+1021,chill,country fan,line art,scattered,4,False,generation_birth
+1022,rebellious,guitarist,distressed,scattered,3,False,generation_birth
+1023,rebellious,producer,watercolor,centered stack,2,False,generation_birth
+1024,Chill,saxophonist,vintage,badge,2,True,generation_birth
+1025,Chill,GUITARIST,watercolor,full bleed,1,True,generation_birth
+1026,REBELLIOUS,country fan,line_art,badge,3,True,generation_birth
+1027,NOSTALGIC,vinyl collector,vintage,badge,5,False,generation_birth
+1028,REBELLIOUS,classical musician,line art,full bleed,3,True,generation_birth
+1029,PROUD,Classical Musician,vintage,centered stack,2,False,generation_birth
+1030,funny,drummer,Watercolor,full bleed,3,True,generation_birth
+1031,chill,producer,DISTRESSED,full bleed,3,True,generation_birth
+1032,nostalgic,Country Fan,Bold Graphic,centered stack,4,True,generation_birth
+1033,chill,saxophonist,vintage,scattered,4,True,generation_birth
+1034,funny,Saxophonist,Watercolor,badge,4,True,generation_birth
+1035,NOSTALGIC,metalhead,line art,centered stack,5,False,generation_birth
+1036,Rebellious,VINYL COLLECTOR,RETRO,badge,3,True,generation_birth
+1037,Proud,guitarist,line_art,badge,3,True,generation_birth
+1038,rebellious,vinyl collector,vintage,badge,2,False,generation_birth
+1039,nostalgic,COUNTRY FAN,Distressed,centered stack,2,True,generation_birth
+1040,chill,classical_musician,retro,scattered,6,False,generation_birth
+1041,nostalgic,Vinyl Collector,watercolor,centered stack,1,True,generation_birth
+1042,Proud,saxophonist,bold graphic,badge,6,False,generation_birth
+1043,rebellious,Drummer,Distressed,full bleed,4,True,generation_birth
+1044,funny,producer,Line Art,centered stack,4,True,generation_birth
+1045,nostalgic,Country Fan,WATERCOLOR,scattered,4,True,generation_birth
+1046,nostalgic,vinyl collector,watercolor,full bleed,6,True,generation_birth
+1047,proud,drummer,RETRO,full bleed,3,False,generation_birth
+1048,chill,COUNTRY FAN,Vintage,full bleed,2,True,generation_birth
+1049,funny,Drummer,Vintage,centered stack,3,True,generation_birth
+1050,rebellious,metalhead,Bold Graphic,full bleed,5,True,generation_birth
+1051,funny,Producer,DISTRESSED,badge,6,False,generation_birth
+1052,CHILL,drummer,watercolor,centered stack,2,True,generation_birth
+1053,chill,guitarist,Bold Graphic,centered stack,4,False,generation_birth
+1054,rebellious,PRODUCER,line art,centered stack,2,True,generation_birth
+1055,Nostalgic,metalhead,watercolor,badge,1,True,generation_birth
+1056,Chill,Country Fan,line art,centered stack,1,False,generation_birth
+1057,FUNNY,drummer,distressed,centered stack,3,True,generation_birth
+1058,proud,Country Fan,RETRO,scattered,2,True,generation_birth
+1059,Chill,guitarist,distressed,scattered,3,True,generation_birth
+1060,Rebellious,country fan,bold_graphic,full bleed,4,True,generation_birth
+1061,funny,metalhead,bold graphic,centered stack,5,True,generation_birth
+1062,Proud,classical musician,retro,centered stack,4,True,generation_birth
+1063,CHILL,metalhead,retro,badge,6,True,generation_birth
+1064,funny,guitarist,retro,full bleed,4,True,generation_birth
+1065,CHILL,metalhead,Line Art,scattered,3,True,generation_birth
+1066,chill,DRUMMER,watercolor,centered stack,3,False,generation_birth
+1067,rebellious,classical musician,line art,centered stack,6,True,generation_birth
+1068,nostalgic,Saxophonist,Bold Graphic,badge,6,True,generation_birth
+1069,Nostalgic,vinyl_collector,retro,full bleed,2,True,generation_birth
+1070,chill,saxophonist,WATERCOLOR,badge,2,True,generation_birth
+1071,Proud,producer,vintage,scattered,3,True,generation_birth
+1072,Funny,country fan,distressed,scattered,3,True,generation_birth
+1073,chill,classical musician,distressed,scattered,2,True,generation_birth
+1074,rebellious,CLASSICAL MUSICIAN,retro,centered stack,2,True,generation_birth
+1075,proud,vinyl collector,distressed,full bleed,5,True,generation_birth
+1076,proud,Metalhead,line art,scattered,3,True,generation_birth
+1077,rebellious,vinyl collector,vintage,centered stack,6,False,generation_birth
+1078,funny,Vinyl Collector,BOLD GRAPHIC,scattered,3,False,generation_birth
+1079,nostalgic,GUITARIST,retro,full bleed,5,False,generation_birth
+1080,nostalgic,vinyl_collector,watercolor,centered stack,2,False,generation_birth
+1081,chill,guitarist,VINTAGE,full bleed,4,True,generation_birth
+1082,funny,Producer,WATERCOLOR,centered stack,2,True,generation_birth
+1083,Funny,metalhead,bold graphic,full bleed,6,True,generation_birth
+1084,chill,classical musician,distressed,badge,4,True,generation_birth
+1085,funny,country fan,line art,centered stack,3,False,generation_birth
+1086,funny,drummer,watercolor,full bleed,2,True,generation_birth
+1087,Rebellious,COUNTRY FAN,bold graphic,full bleed,2,True,generation_birth
+1088,funny,saxophonist,bold graphic,badge,3,True,generation_birth
+1089,NOSTALGIC,producer,RETRO,badge,2,False,generation_birth
+1090,REBELLIOUS,metalhead,Vintage,badge,5,False,generation_birth
+1091,chill,CLASSICAL MUSICIAN,bold graphic,scattered,2,False,generation_birth
+1092,chill,country_fan,vintage,badge,4,False,generation_birth
+1093,proud,guitarist,retro,centered stack,3,False,generation_birth
+1094,FUNNY,drummer,distressed,centered stack,3,True,generation_birth
+1095,chill,country fan,retro,scattered,4,True,generation_birth
+1096,Proud,producer,BOLD GRAPHIC,badge,4,False,generation_birth
+1097,chill,GUITARIST,watercolor,centered stack,2,True,generation_birth
+1098,chill,SAXOPHONIST,line art,full bleed,2,True,generation_birth
+1099,funny,guitarist,bold graphic,scattered,6,False,generation_birth
+1100,funny,Country Fan,Bold Graphic,badge,3,True,generation_birth
+1101,funny,drummer,vintage,centered stack,2,True,generation_birth
+1102,chill,metalhead,vintage,badge,1,True,generation_birth
+1103,funny,guitarist,Vintage,badge,2,True,generation_birth
+1104,Rebellious,Guitarist,retro,centered stack,2,False,generation_birth
+1105,proud,vinyl collector,vintage,scattered,1,False,generation_birth
+1106,rebellious,producer,line_art,centered stack,3,True,generation_birth
+1107,Nostalgic,saxophonist,retro,full bleed,3,False,generation_birth
+1108,nostalgic,Drummer,watercolor,scattered,2,True,generation_birth
+1109,chill,drummer,Distressed,centered stack,2,True,generation_birth
+1110,rebellious,guitarist,line_art,badge,3,True,generation_birth
+1111,Chill,Saxophonist,Watercolor,badge,5,False,generation_birth
+1112,chill,CLASSICAL MUSICIAN,vintage,full bleed,3,True,generation_birth
+1113,proud,COUNTRY FAN,bold graphic,centered stack,3,True,generation_birth
+1114,chill,guitarist,watercolor,full bleed,4,True,generation_birth
+1115,proud,Country Fan,WATERCOLOR,scattered,3,True,generation_birth
+1116,Funny,COUNTRY FAN,VINTAGE,scattered,5,True,generation_birth
+1117,chill,drummer,vintage,full bleed,2,True,generation_birth
+1118,chill,classical musician,line art,centered stack,2,True,generation_birth
+1119,funny,metalhead,Watercolor,scattered,6,True,generation_birth
+1120,rebellious,guitarist,line art,centered stack,3,True,generation_birth
+1121,PROUD,GUITARIST,Vintage,scattered,2,True,generation_birth
+1122,rebellious,Metalhead,line art,full bleed,3,True,generation_birth
+1123,chill,metalhead,Line Art,full bleed,2,True,generation_birth
+1124,Nostalgic,METALHEAD,line art,centered stack,4,False,generation_birth
+1125,rebellious,VINYL COLLECTOR,line_art,centered stack,2,False,generation_birth
+1126,proud,guitarist,bold graphic,badge,3,False,generation_birth
+1127,PROUD,drummer,line art,scattered,4,False,generation_birth
+1128,rebellious,producer,BOLD GRAPHIC,centered stack,2,True,generation_birth
+1129,chill,Drummer,retro,badge,5,False,generation_birth
+1130,chill,saxophonist,retro,full bleed,4,True,generation_birth
+1131,funny,Saxophonist,watercolor,scattered,5,True,generation_birth
+1132,FUNNY,metalhead,BOLD GRAPHIC,centered stack,4,False,generation_birth
+1133,nostalgic,Producer,BOLD GRAPHIC,centered stack,2,True,generation_birth
+1134,proud,GUITARIST,distressed,full bleed,5,False,generation_birth
+1135,funny,classical_musician,vintage,centered stack,2,False,generation_birth
+1136,funny,metalhead,distressed,full bleed,3,True,generation_birth
+1137,nostalgic,COUNTRY FAN,line_art,badge,1,True,generation_birth
+1138,CHILL,country fan,Bold Graphic,centered stack,2,True,generation_birth
+1139,funny,guitarist,line art,scattered,3,True,generation_birth
+1140,Chill,country fan,distressed,full bleed,4,True,generation_birth
+1141,nostalgic,guitarist,bold graphic,badge,6,True,generation_birth
+1142,proud,Drummer,watercolor,badge,2,True,generation_birth
+1143,nostalgic,metalhead,vintage,badge,5,True,generation_birth
+1144,FUNNY,country fan,bold graphic,centered stack,6,True,generation_birth
+1145,funny,PRODUCER,distressed,scattered,2,True,generation_birth
+1146,proud,classical_musician,watercolor,badge,5,True,generation_birth
+1147,CHILL,country fan,retro,scattered,3,True,generation_birth
+1148,nostalgic,DRUMMER,watercolor,scattered,5,True,generation_birth
+1149,proud,SAXOPHONIST,line_art,badge,4,True,generation_birth
+1150,funny,metalhead,Distressed,badge,2,False,generation_birth
+1151,PROUD,Guitarist,vintage,badge,5,True,generation_birth
+1152,rebellious,drummer,watercolor,full bleed,6,True,generation_birth
+1153,funny,COUNTRY FAN,bold graphic,full bleed,4,True,generation_birth
+1154,chill,saxophonist,LINE ART,badge,2,True,generation_birth
+1155,rebellious,producer,LINE ART,scattered,6,True,generation_birth
+1156,nostalgic,metalhead,line_art,centered stack,4,False,generation_birth
+1157,nostalgic,producer,retro,badge,3,False,generation_birth
+1158,NOSTALGIC,country fan,bold graphic,centered stack,4,False,generation_birth
+1159,chill,GUITARIST,BOLD GRAPHIC,full bleed,2,True,generation_birth
+1160,rebellious,COUNTRY FAN,retro,badge,3,False,generation_birth
+1161,proud,PRODUCER,line art,full bleed,4,True,generation_birth
+1162,funny,saxophonist,distressed,scattered,6,False,generation_birth
+1163,nostalgic,country fan,Vintage,scattered,5,True,generation_birth
+1164,NOSTALGIC,producer,VINTAGE,full bleed,3,True,generation_birth
+1165,Nostalgic,drummer,VINTAGE,centered stack,2,True,generation_birth
+1166,proud,drummer,vintage,full bleed,6,False,generation_birth
+1167,NOSTALGIC,METALHEAD,vintage,centered stack,4,True,generation_birth
+1168,funny,vinyl_collector,Distressed,centered stack,3,True,generation_birth
+1169,chill,GUITARIST,distressed,scattered,2,True,generation_birth
+1170,nostalgic,Vinyl Collector,distressed,scattered,6,True,generation_birth
+1171,Proud,Metalhead,vintage,centered stack,3,True,generation_birth
+1172,nostalgic,metalhead,RETRO,full bleed,3,True,generation_birth
+1173,chill,producer,distressed,scattered,2,True,generation_birth
+1174,funny,GUITARIST,vintage,full bleed,6,True,generation_birth
+1175,funny,vinyl collector,bold graphic,scattered,3,True,generation_birth
+1176,Chill,GUITARIST,vintage,full bleed,2,True,generation_birth
+1177,proud,VINYL COLLECTOR,watercolor,badge,3,True,generation_birth
+1178,chill,metalhead,retro,full bleed,3,True,generation_birth
+1179,funny,vinyl collector,vintage,full bleed,5,True,generation_birth
+1180,rebellious,metalhead,line_art,badge,4,True,generation_birth
+1181,NOSTALGIC,COUNTRY FAN,distressed,full bleed,4,False,generation_birth
+1182,CHILL,COUNTRY FAN,VINTAGE,centered stack,3,False,generation_birth
+1183,proud,Country Fan,retro,scattered,3,True,generation_birth
+1184,proud,producer,retro,scattered,3,True,generation_birth
+1185,proud,PRODUCER,retro,full bleed,3,False,generation_birth
+1186,chill,classical musician,line art,full bleed,3,True,generation_birth
+1187,Proud,guitarist,BOLD GRAPHIC,centered stack,2,True,generation_birth
+1188,rebellious,metalhead,line art,scattered,3,True,generation_birth
+1189,proud,saxophonist,distressed,scattered,2,False,generation_birth
+1190,nostalgic,guitarist,line_art,full bleed,6,False,generation_birth
+1191,proud,Producer,line art,full bleed,1,True,generation_birth
+1192,FUNNY,classical musician,Line Art,full bleed,4,False,generation_birth
+1193,Chill,PRODUCER,distressed,scattered,4,True,generation_birth
+1194,proud,country fan,distressed,full bleed,4,False,generation_birth
+1195,PROUD,SAXOPHONIST,vintage,centered stack,5,True,generation_birth
+1196,nostalgic,producer,distressed,badge,4,False,generation_birth
+1197,nostalgic,Metalhead,retro,full bleed,2,True,generation_birth
+1198,rebellious,Drummer,bold graphic,centered stack,3,False,generation_birth
+1199,chill,guitarist,WATERCOLOR,scattered,5,True,generation_birth
+1200,funny,drummer,distressed,full bleed,5,True,generation_birth
+1201,PROUD,metalhead,line_art,badge,2,True,generation_birth
+1202,REBELLIOUS,Country Fan,distressed,scattered,3,True,generation_birth
+1203,FUNNY,saxophonist,DISTRESSED,full bleed,4,True,generation_birth
+1204,NOSTALGIC,SAXOPHONIST,Distressed,badge,6,False,generation_birth
+1205,rebellious,Country Fan,line_art,badge,1,False,generation_birth
+1206,Nostalgic,producer,vintage,full bleed,2,False,generation_birth
+1207,CHILL,vinyl_collector,watercolor,full bleed,3,False,generation_birth
+1208,chill,Guitarist,Vintage,scattered,4,True,generation_birth
+1209,nostalgic,metalhead,bold graphic,centered stack,5,False,generation_birth
+1210,Funny,classical musician,LINE ART,full bleed,3,True,generation_birth
+1211,nostalgic,guitarist,bold graphic,scattered,3,True,generation_birth
+1212,rebellious,COUNTRY FAN,bold_graphic,badge,3,True,generation_birth
+1213,PROUD,drummer,LINE ART,scattered,2,True,generation_birth
+1214,chill,country fan,distressed,badge,6,False,generation_birth
+1215,Nostalgic,guitarist,DISTRESSED,scattered,3,False,generation_birth
+1216,Rebellious,saxophonist,Retro,badge,3,True,generation_birth
+1217,PROUD,producer,watercolor,badge,2,True,generation_birth
+1218,nostalgic,VINYL COLLECTOR,vintage,badge,3,False,generation_birth
+1219,rebellious,producer,Retro,badge,2,True,generation_birth
+1220,Chill,VINYL COLLECTOR,watercolor,badge,2,True,generation_birth
+1221,nostalgic,Drummer,line art,full bleed,1,True,generation_birth
+1222,funny,Classical Musician,LINE ART,scattered,3,False,generation_birth
+1223,rebellious,drummer,VINTAGE,badge,3,True,generation_birth
+1224,proud,PRODUCER,retro,centered stack,3,True,generation_birth
+1225,Nostalgic,drummer,distressed,centered stack,3,True,generation_birth
+1226,Funny,country_fan,vintage,centered stack,2,True,generation_birth
+1227,nostalgic,classical musician,watercolor,badge,2,True,generation_birth
+1228,chill,Producer,line art,badge,2,False,generation_birth
+1229,proud,COUNTRY FAN,Line Art,badge,2,False,generation_birth
+1230,chill,guitarist,retro,badge,2,True,generation_birth
+1231,nostalgic,vinyl collector,line art,full bleed,4,True,generation_birth
+1232,Funny,SAXOPHONIST,retro,full bleed,5,True,generation_birth
+1233,Nostalgic,DRUMMER,bold_graphic,full bleed,2,True,generation_birth
+1234,Proud,vinyl_collector,Watercolor,scattered,5,False,generation_birth
+1235,funny,producer,BOLD GRAPHIC,scattered,2,True,generation_birth
+1236,CHILL,saxophonist,bold graphic,centered stack,3,True,generation_birth
+1237,funny,drummer,BOLD GRAPHIC,scattered,5,True,generation_birth
+1238,proud,drummer,BOLD GRAPHIC,full bleed,3,True,generation_birth
+1239,nostalgic,guitarist,retro,centered stack,2,True,generation_birth
+1240,nostalgic,vinyl_collector,watercolor,scattered,1,True,generation_birth
+1241,Rebellious,drummer,bold_graphic,scattered,2,True,generation_birth
+1242,NOSTALGIC,classical musician,Vintage,centered stack,4,False,generation_birth
+1243,chill,drummer,retro,badge,4,True,generation_birth
+1244,nostalgic,COUNTRY FAN,retro,full bleed,3,True,generation_birth
+1245,nostalgic,Metalhead,retro,centered stack,1,False,generation_birth
+1246,proud,country fan,bold graphic,centered stack,4,True,generation_birth
+1247,nostalgic,Classical Musician,line art,full bleed,3,False,generation_birth
+1248,chill,Guitarist,distressed,scattered,4,True,generation_birth
+1249,chill,Vinyl Collector,watercolor,full bleed,2,True,generation_birth
+1250,NOSTALGIC,vinyl_collector,retro,scattered,4,False,generation_birth
+1251,REBELLIOUS,country fan,distressed,scattered,3,False,generation_birth
+1252,FUNNY,classical musician,watercolor,scattered,3,False,generation_birth
+1253,chill,Metalhead,line_art,badge,3,True,generation_birth
+1254,funny,producer,distressed,centered stack,6,True,generation_birth
+1255,Chill,producer,line_art,full bleed,3,False,generation_birth
+1256,proud,guitarist,BOLD GRAPHIC,full bleed,2,True,generation_birth
+1257,rebellious,country fan,watercolor,full bleed,4,True,generation_birth
+1258,chill,country fan,retro,full bleed,2,True,generation_birth
+1259,chill,classical musician,line art,centered stack,3,True,generation_birth
+1260,nostalgic,producer,retro,badge,3,True,generation_birth
+1261,chill,vinyl collector,vintage,centered stack,2,True,generation_birth
+1262,nostalgic,PRODUCER,watercolor,full bleed,6,True,generation_birth
+1263,funny,Drummer,VINTAGE,centered stack,2,True,generation_birth
+1264,funny,vinyl collector,Watercolor,scattered,2,True,generation_birth
+1265,rebellious,drummer,Bold Graphic,badge,1,True,generation_birth
+1266,chill,Metalhead,Watercolor,scattered,2,True,generation_birth
+1267,Nostalgic,producer,distressed,badge,2,True,generation_birth
+1268,funny,DRUMMER,bold graphic,centered stack,4,True,generation_birth
+1269,PROUD,SAXOPHONIST,Watercolor,badge,3,False,generation_birth
+1270,Rebellious,COUNTRY FAN,watercolor,full bleed,6,False,generation_birth
+1271,nostalgic,CLASSICAL MUSICIAN,retro,full bleed,1,False,generation_birth
+1272,chill,Saxophonist,Watercolor,badge,3,True,generation_birth
+1273,funny,country_fan,Line Art,scattered,5,True,generation_birth
+1274,funny,drummer,WATERCOLOR,scattered,4,True,generation_birth
+1275,proud,country fan,line art,centered stack,6,True,generation_birth
+1276,PROUD,saxophonist,VINTAGE,full bleed,2,True,generation_birth
+1277,REBELLIOUS,country fan,VINTAGE,badge,4,True,generation_birth
+1278,nostalgic,producer,LINE ART,scattered,1,False,generation_birth
+1279,nostalgic,producer,watercolor,full bleed,2,True,generation_birth
+1280,chill,country_fan,line_art,scattered,4,False,generation_birth
+1281,rebellious,Saxophonist,distressed,scattered,6,True,generation_birth
+1282,Funny,saxophonist,watercolor,badge,4,True,generation_birth
+1283,Rebellious,vinyl collector,RETRO,centered stack,3,True,generation_birth
+1284,rebellious,Saxophonist,watercolor,scattered,2,True,generation_birth
+1285,funny,producer,line art,badge,5,True,generation_birth
+1286,proud,guitarist,distressed,centered stack,6,True,generation_birth
+1287,proud,classical_musician,vintage,scattered,2,True,generation_birth
+1288,Rebellious,saxophonist,bold graphic,badge,4,False,generation_birth
+1289,Proud,classical musician,DISTRESSED,badge,6,True,generation_birth
+1290,Nostalgic,drummer,distressed,full bleed,5,True,generation_birth
+1291,Proud,COUNTRY FAN,line art,badge,2,True,generation_birth
+1292,Rebellious,producer,bold graphic,full bleed,3,True,generation_birth
+1293,funny,Drummer,retro,scattered,2,True,generation_birth
+1294,rebellious,Classical Musician,Distressed,centered stack,3,True,generation_birth
+1295,Rebellious,metalhead,retro,centered stack,2,True,generation_birth
+1296,Rebellious,SAXOPHONIST,Retro,full bleed,2,True,generation_birth
+1297,rebellious,country fan,distressed,scattered,4,True,generation_birth
+1298,Proud,CLASSICAL MUSICIAN,BOLD GRAPHIC,badge,3,False,generation_birth
+1299,rebellious,metalhead,distressed,full bleed,2,True,generation_birth
+1300,funny,metalhead,retro,full bleed,2,True,generation_birth
+1301,Funny,COUNTRY FAN,vintage,centered stack,2,True,generation_birth
+1302,nostalgic,classical musician,line art,scattered,2,True,generation_birth
+1303,proud,drummer,RETRO,centered stack,5,False,generation_birth
+1304,proud,country fan,watercolor,centered stack,2,True,generation_birth
+1305,rebellious,vinyl collector,Watercolor,badge,3,True,generation_birth
+1306,Rebellious,COUNTRY FAN,line art,badge,1,False,generation_birth
+1307,Rebellious,VINYL COLLECTOR,line art,centered stack,2,True,generation_birth
+1308,FUNNY,saxophonist,Vintage,scattered,5,True,generation_birth
+1309,proud,country fan,RETRO,scattered,6,True,generation_birth
+1310,proud,saxophonist,DISTRESSED,scattered,4,True,generation_birth
+1311,funny,saxophonist,bold_graphic,centered stack,4,True,generation_birth
+1312,PROUD,country fan,retro,full bleed,6,True,generation_birth
+1313,proud,CLASSICAL MUSICIAN,vintage,centered stack,4,True,generation_birth
+1314,rebellious,metalhead,DISTRESSED,centered stack,4,False,generation_birth
+1315,proud,DRUMMER,WATERCOLOR,full bleed,3,True,generation_birth
+1316,chill,saxophonist,LINE ART,centered stack,4,True,generation_birth
+1317,chill,metalhead,LINE ART,centered stack,3,True,generation_birth
+1318,rebellious,metalhead,WATERCOLOR,centered stack,2,True,generation_birth
+1319,funny,guitarist,distressed,badge,3,True,generation_birth
+1320,PROUD,saxophonist,retro,full bleed,3,True,generation_birth
+1321,nostalgic,VINYL COLLECTOR,line art,centered stack,3,True,generation_birth
+1322,nostalgic,guitarist,line art,centered stack,4,True,generation_birth
+1323,Funny,producer,bold graphic,scattered,2,False,generation_birth
+1324,proud,vinyl collector,Distressed,centered stack,3,False,generation_birth
+1325,nostalgic,drummer,distressed,centered stack,3,True,generation_birth
+1326,nostalgic,Country Fan,BOLD GRAPHIC,badge,5,True,generation_birth
+1327,proud,Saxophonist,BOLD GRAPHIC,centered stack,4,False,generation_birth
+1328,proud,PRODUCER,distressed,scattered,4,True,generation_birth
+1329,rebellious,guitarist,bold_graphic,centered stack,2,True,generation_birth
+1330,funny,metalhead,WATERCOLOR,scattered,2,True,generation_birth
+1331,Proud,vinyl collector,line_art,badge,1,True,generation_birth
+1332,proud,country_fan,distressed,centered stack,2,False,generation_birth
+1333,REBELLIOUS,producer,Bold Graphic,scattered,2,True,generation_birth
+1334,chill,Metalhead,Distressed,centered stack,6,True,generation_birth
+1335,Proud,guitarist,watercolor,full bleed,3,False,generation_birth
+1336,chill,Saxophonist,Vintage,scattered,2,True,generation_birth
+1337,rebellious,country_fan,DISTRESSED,centered stack,4,False,generation_birth
+1338,funny,producer,vintage,scattered,4,False,generation_birth
+1339,FUNNY,metalhead,Vintage,badge,3,True,generation_birth
+1340,chill,producer,VINTAGE,scattered,2,False,generation_birth
+1341,REBELLIOUS,vinyl collector,watercolor,badge,2,True,generation_birth
+1342,proud,VINYL COLLECTOR,Bold Graphic,badge,4,False,generation_birth
+1343,nostalgic,VINYL COLLECTOR,line art,centered stack,3,True,generation_birth
+1344,Funny,producer,line art,full bleed,6,True,generation_birth
+1345,proud,SAXOPHONIST,bold graphic,full bleed,2,True,generation_birth
+1346,proud,PRODUCER,retro,scattered,2,True,generation_birth
+1347,nostalgic,saxophonist,bold_graphic,centered stack,4,True,generation_birth
+1348,funny,guitarist,distressed,full bleed,5,True,generation_birth
+1349,NOSTALGIC,guitarist,watercolor,full bleed,3,True,generation_birth
+1350,nostalgic,Classical Musician,line art,scattered,1,True,generation_birth
+1351,Nostalgic,classical musician,bold graphic,full bleed,5,False,generation_birth
+1352,nostalgic,PRODUCER,BOLD GRAPHIC,badge,2,True,generation_birth
+1353,rebellious,guitarist,Watercolor,centered stack,3,True,generation_birth
+1354,proud,classical musician,distressed,full bleed,4,True,generation_birth
+1355,funny,drummer,bold graphic,centered stack,3,True,generation_birth
+1356,Proud,guitarist,retro,scattered,4,True,generation_birth
+1357,FUNNY,producer,distressed,centered stack,5,True,generation_birth
+1358,nostalgic,Saxophonist,retro,badge,6,True,generation_birth
+1359,rebellious,producer,watercolor,full bleed,5,True,generation_birth
+1360,funny,guitarist,Vintage,scattered,5,True,generation_birth
+1361,rebellious,SAXOPHONIST,distressed,full bleed,2,True,generation_birth
+1362,proud,vinyl collector,vintage,full bleed,2,True,generation_birth
+1363,funny,COUNTRY FAN,bold graphic,centered stack,3,True,generation_birth
+1364,chill,producer,Watercolor,full bleed,2,True,generation_birth
+1365,nostalgic,drummer,vintage,full bleed,4,False,generation_birth
+1366,funny,Drummer,line art,centered stack,3,False,generation_birth
+1367,nostalgic,producer,WATERCOLOR,centered stack,4,False,generation_birth
+1368,Funny,metalhead,Retro,centered stack,4,False,generation_birth
+1369,nostalgic,country fan,vintage,scattered,3,True,generation_birth
+1370,chill,vinyl_collector,distressed,full bleed,4,True,generation_birth
+1371,chill,metalhead,watercolor,badge,2,True,generation_birth
+1372,Proud,country fan,retro,centered stack,5,True,generation_birth
+1373,chill,country_fan,Line Art,full bleed,3,True,generation_birth
+1374,CHILL,producer,retro,scattered,3,True,generation_birth
+1375,PROUD,producer,retro,centered stack,3,True,generation_birth
+1376,CHILL,VINYL COLLECTOR,Vintage,badge,4,False,generation_birth
+1377,nostalgic,drummer,line art,scattered,4,True,generation_birth
+1378,funny,country fan,line art,scattered,2,False,generation_birth
+1379,proud,Producer,DISTRESSED,badge,6,True,generation_birth
+1380,rebellious,classical musician,bold graphic,scattered,1,True,generation_birth
+1381,rebellious,Drummer,LINE ART,badge,3,True,generation_birth
+1382,NOSTALGIC,metalhead,BOLD GRAPHIC,full bleed,2,True,generation_birth
+1383,PROUD,Classical Musician,Vintage,centered stack,4,True,generation_birth
+1384,REBELLIOUS,GUITARIST,Watercolor,centered stack,1,True,generation_birth
+1385,proud,VINYL COLLECTOR,watercolor,scattered,4,True,generation_birth
+1386,NOSTALGIC,producer,bold_graphic,centered stack,5,True,generation_birth
+1387,proud,Metalhead,LINE ART,badge,4,True,generation_birth
+1388,nostalgic,producer,distressed,scattered,4,True,generation_birth
+1389,nostalgic,metalhead,vintage,centered stack,2,True,generation_birth
+1390,FUNNY,producer,watercolor,full bleed,3,False,generation_birth
+1391,funny,vinyl collector,BOLD GRAPHIC,full bleed,4,True,generation_birth
+1392,rebellious,DRUMMER,bold graphic,full bleed,1,True,generation_birth
+1393,chill,country fan,vintage,centered stack,2,False,generation_birth
+1394,chill,producer,line_art,badge,5,False,generation_birth
+1395,Rebellious,country fan,vintage,badge,3,True,generation_birth
+1396,rebellious,saxophonist,LINE ART,scattered,2,True,generation_birth
+1397,Nostalgic,vinyl collector,DISTRESSED,centered stack,4,True,generation_birth
+1398,Proud,vinyl collector,watercolor,badge,2,True,generation_birth
+1399,chill,drummer,line art,full bleed,4,True,generation_birth
+1400,Rebellious,metalhead,distressed,scattered,1,False,generation_birth
+1401,proud,drummer,retro,full bleed,6,False,generation_birth
+1402,nostalgic,metalhead,line art,badge,3,True,generation_birth
+1403,rebellious,SAXOPHONIST,vintage,full bleed,4,True,generation_birth
+1404,funny,SAXOPHONIST,distressed,scattered,2,True,generation_birth
+1405,proud,DRUMMER,BOLD GRAPHIC,full bleed,5,True,generation_birth
+1406,Proud,classical musician,bold graphic,badge,4,True,generation_birth
+1407,chill,GUITARIST,retro,badge,4,True,generation_birth
+1408,FUNNY,guitarist,Line Art,badge,5,False,generation_birth
+1409,funny,drummer,retro,badge,2,True,generation_birth
+1410,rebellious,GUITARIST,Bold Graphic,badge,3,False,generation_birth
+1411,NOSTALGIC,saxophonist,VINTAGE,full bleed,3,True,generation_birth
+1412,nostalgic,PRODUCER,distressed,badge,2,True,generation_birth
+1413,CHILL,country fan,distressed,badge,6,False,generation_birth
+1414,rebellious,SAXOPHONIST,retro,scattered,6,True,generation_birth
+1415,nostalgic,drummer,distressed,full bleed,1,True,generation_birth
+1416,funny,country fan,bold graphic,badge,2,True,generation_birth
+1417,funny,guitarist,distressed,badge,2,False,generation_birth
+1418,Nostalgic,Guitarist,watercolor,full bleed,5,True,generation_birth
+1419,Funny,vinyl_collector,Watercolor,centered stack,5,True,generation_birth
+1420,funny,COUNTRY FAN,vintage,scattered,5,True,generation_birth
+1421,proud,saxophonist,distressed,centered stack,3,True,generation_birth
+1422,nostalgic,metalhead,Watercolor,scattered,6,False,generation_birth
+1423,proud,guitarist,watercolor,full bleed,3,True,generation_birth
+1424,funny,METALHEAD,VINTAGE,full bleed,3,True,generation_birth
+1425,Proud,vinyl collector,watercolor,badge,1,True,generation_birth
+1426,proud,SAXOPHONIST,vintage,full bleed,5,True,generation_birth
+1427,rebellious,Country Fan,Vintage,centered stack,4,False,generation_birth
+1428,proud,METALHEAD,watercolor,full bleed,4,False,generation_birth
+1429,funny,producer,Vintage,centered stack,2,False,generation_birth
+1430,proud,classical musician,bold graphic,centered stack,5,True,generation_birth
+1431,chill,saxophonist,Line Art,full bleed,1,True,generation_birth
+1432,funny,saxophonist,retro,badge,2,True,generation_birth
+1433,funny,GUITARIST,LINE ART,centered stack,5,False,generation_birth
+1434,nostalgic,guitarist,line art,badge,4,True,generation_birth
+1435,proud,guitarist,vintage,badge,3,True,generation_birth
+1436,REBELLIOUS,CLASSICAL MUSICIAN,bold_graphic,centered stack,4,False,generation_birth
+1437,FUNNY,country fan,bold graphic,badge,2,False,generation_birth
+1438,chill,classical musician,distressed,full bleed,6,True,generation_birth
+1439,nostalgic,Vinyl Collector,watercolor,badge,4,True,generation_birth
+1440,proud,drummer,line art,badge,1,False,generation_birth
+1441,nostalgic,guitarist,line art,full bleed,5,True,generation_birth
+1442,rebellious,classical_musician,vintage,centered stack,4,False,generation_birth
+1443,proud,country fan,distressed,full bleed,2,True,generation_birth
+1444,Proud,country fan,retro,scattered,2,True,generation_birth
+1445,Rebellious,METALHEAD,Retro,centered stack,2,True,generation_birth
+1446,PROUD,country_fan,vintage,full bleed,6,True,generation_birth
+1447,rebellious,country fan,line art,scattered,2,True,generation_birth
+1448,funny,Producer,bold graphic,centered stack,6,False,generation_birth
+1449,proud,Saxophonist,WATERCOLOR,centered stack,2,True,generation_birth
+1450,chill,classical musician,distressed,badge,6,True,generation_birth
+1451,funny,COUNTRY FAN,retro,badge,3,False,generation_birth
+1452,proud,guitarist,vintage,scattered,4,True,generation_birth
+1453,NOSTALGIC,drummer,BOLD GRAPHIC,scattered,3,False,generation_birth
+1454,REBELLIOUS,producer,distressed,badge,5,True,generation_birth
+1455,chill,metalhead,LINE ART,scattered,5,True,generation_birth
+1456,proud,drummer,RETRO,centered stack,3,False,generation_birth
+1457,chill,metalhead,bold graphic,scattered,4,True,generation_birth
+1458,chill,METALHEAD,distressed,badge,2,True,generation_birth
+1459,REBELLIOUS,Drummer,retro,scattered,2,True,generation_birth
+1460,REBELLIOUS,CLASSICAL MUSICIAN,RETRO,full bleed,5,True,generation_birth
+1461,funny,drummer,watercolor,full bleed,3,True,generation_birth
+1462,chill,PRODUCER,Line Art,badge,2,False,generation_birth
+1463,Rebellious,VINYL COLLECTOR,distressed,centered stack,3,True,generation_birth
+1464,Nostalgic,vinyl collector,distressed,scattered,3,False,generation_birth
+1465,funny,Classical Musician,distressed,scattered,3,True,generation_birth
+1466,Rebellious,guitarist,vintage,badge,5,True,generation_birth
+1467,proud,classical musician,bold graphic,badge,2,True,generation_birth
+1468,rebellious,GUITARIST,line art,full bleed,4,True,generation_birth
+1469,Chill,metalhead,watercolor,scattered,6,True,generation_birth
+1470,CHILL,guitarist,LINE ART,badge,3,True,generation_birth
+1471,chill,PRODUCER,Bold Graphic,badge,1,True,generation_birth
+1472,chill,classical musician,watercolor,scattered,2,True,generation_birth
+1473,Funny,vinyl collector,RETRO,centered stack,5,True,generation_birth
+1474,REBELLIOUS,saxophonist,vintage,centered stack,5,True,generation_birth
+1475,chill,classical musician,BOLD GRAPHIC,scattered,3,True,generation_birth
+1476,chill,Drummer,distressed,scattered,5,False,generation_birth
+1477,funny,drummer,vintage,scattered,4,False,generation_birth
+1478,nostalgic,Guitarist,line_art,full bleed,4,True,generation_birth
+1479,REBELLIOUS,Saxophonist,watercolor,badge,2,True,generation_birth
+1480,proud,classical musician,retro,scattered,2,True,generation_birth
+1481,proud,vinyl collector,distressed,centered stack,5,True,generation_birth
+1482,rebellious,PRODUCER,line art,scattered,5,True,generation_birth
+1483,Nostalgic,metalhead,Watercolor,full bleed,2,True,generation_birth
+1484,Nostalgic,drummer,DISTRESSED,full bleed,3,True,generation_birth
+1485,Proud,Vinyl Collector,Watercolor,scattered,2,True,generation_birth
+1486,rebellious,DRUMMER,Watercolor,full bleed,3,True,generation_birth
+1487,nostalgic,metalhead,Watercolor,badge,4,False,generation_birth
+1488,nostalgic,Drummer,watercolor,badge,2,True,generation_birth
+1489,chill,classical musician,bold graphic,centered stack,3,True,generation_birth
+1490,chill,CLASSICAL MUSICIAN,retro,scattered,3,False,generation_birth
+1491,nostalgic,vinyl collector,VINTAGE,scattered,6,True,generation_birth
+1492,CHILL,SAXOPHONIST,distressed,scattered,3,True,generation_birth
+1493,chill,vinyl collector,vintage,badge,6,True,generation_birth
+1494,chill,Drummer,bold graphic,full bleed,6,False,generation_birth
+1495,funny,Metalhead,line art,centered stack,5,True,generation_birth
+1496,Chill,Producer,line_art,scattered,2,True,generation_birth
+1497,funny,guitarist,line art,centered stack,4,True,generation_birth
+1498,funny,saxophonist,retro,full bleed,2,False,generation_birth
+1499,chill,guitarist,LINE ART,full bleed,2,True,generation_birth
+1500,funny,COUNTRY FAN,line art,full bleed,6,False,generation_birth
+1501,nostalgic,country_fan,Line Art,full bleed,4,False,generation_birth
+1502,NOSTALGIC,PRODUCER,LINE ART,full bleed,5,True,generation_birth
+1503,Funny,classical_musician,retro,centered stack,3,True,generation_birth
+1504,nostalgic,PRODUCER,distressed,centered stack,5,True,generation_birth
+1505,PROUD,DRUMMER,Bold Graphic,centered stack,3,True,generation_birth
+1506,Chill,guitarist,retro,badge,3,True,generation_birth
+1507,nostalgic,saxophonist,watercolor,scattered,3,False,generation_birth
+1508,PROUD,PRODUCER,Line Art,centered stack,1,True,generation_birth
+1509,proud,country fan,Vintage,centered stack,2,True,generation_birth
+1510,Nostalgic,producer,bold graphic,scattered,2,False,generation_birth
+1511,rebellious,guitarist,bold_graphic,badge,6,False,generation_birth
+1512,Nostalgic,classical musician,WATERCOLOR,full bleed,5,False,generation_birth
+1513,rebellious,vinyl collector,vintage,centered stack,5,True,generation_birth
+1514,PROUD,producer,retro,scattered,1,True,generation_birth
+1515,proud,saxophonist,Distressed,centered stack,3,True,generation_birth
+1516,rebellious,Guitarist,vintage,centered stack,4,False,generation_birth
+1517,Funny,CLASSICAL MUSICIAN,RETRO,badge,1,True,generation_birth
+1518,funny,vinyl collector,Distressed,scattered,6,False,generation_birth
+1519,funny,Producer,line art,badge,2,True,generation_birth
+1520,Funny,SAXOPHONIST,bold graphic,centered stack,1,False,generation_birth
+1521,nostalgic,CLASSICAL MUSICIAN,Vintage,centered stack,3,True,generation_birth
+1522,nostalgic,SAXOPHONIST,watercolor,centered stack,2,True,generation_birth
+1523,Proud,vinyl collector,Line Art,full bleed,4,True,generation_birth
+1524,chill,guitarist,line_art,scattered,3,True,generation_birth
+1525,proud,country fan,BOLD GRAPHIC,full bleed,3,False,generation_birth
+1526,FUNNY,producer,BOLD GRAPHIC,scattered,4,True,generation_birth
+1527,chill,saxophonist,retro,centered stack,4,False,generation_birth
+1528,funny,country fan,VINTAGE,centered stack,3,True,generation_birth
+1529,proud,saxophonist,line art,full bleed,1,True,generation_birth
+1530,rebellious,producer,bold graphic,full bleed,6,False,generation_birth
+1531,chill,Classical Musician,bold_graphic,centered stack,3,False,generation_birth
+1532,NOSTALGIC,Saxophonist,vintage,badge,3,True,generation_birth
+1533,nostalgic,metalhead,vintage,badge,5,True,generation_birth
+1534,CHILL,METALHEAD,line art,badge,1,True,generation_birth
+1535,REBELLIOUS,METALHEAD,retro,centered stack,1,True,generation_birth
+1536,REBELLIOUS,country fan,watercolor,badge,3,True,generation_birth
+1537,Funny,saxophonist,retro,scattered,2,True,generation_birth
+1538,rebellious,producer,Watercolor,full bleed,6,True,generation_birth
+1539,Funny,vinyl collector,watercolor,full bleed,4,False,generation_birth
+1540,funny,country fan,bold graphic,full bleed,3,True,generation_birth
+1541,chill,producer,retro,full bleed,3,False,generation_birth
+1542,funny,guitarist,DISTRESSED,badge,3,False,generation_birth
+1543,proud,Vinyl Collector,distressed,badge,4,False,generation_birth
+1544,rebellious,COUNTRY FAN,Watercolor,full bleed,5,False,generation_birth
+1545,FUNNY,metalhead,distressed,centered stack,2,False,generation_birth
+1546,nostalgic,vinyl collector,distressed,badge,5,True,generation_birth
+1547,proud,CLASSICAL MUSICIAN,vintage,centered stack,3,False,generation_birth
+1548,nostalgic,saxophonist,retro,scattered,2,False,generation_birth
+1549,CHILL,classical_musician,vintage,badge,6,True,generation_birth
+1550,Proud,vinyl collector,Retro,badge,3,True,generation_birth
+1551,funny,PRODUCER,vintage,centered stack,3,True,generation_birth
+1552,chill,drummer,Retro,badge,3,True,generation_birth
+1553,chill,metalhead,Watercolor,badge,1,True,generation_birth
+1554,proud,COUNTRY FAN,distressed,badge,4,False,generation_birth
+1555,Funny,producer,LINE ART,badge,4,True,generation_birth
+1556,nostalgic,country_fan,distressed,scattered,5,True,generation_birth
+1557,rebellious,classical musician,Watercolor,full bleed,4,True,generation_birth
+1558,Proud,guitarist,bold graphic,centered stack,5,True,generation_birth
+1559,REBELLIOUS,metalhead,WATERCOLOR,full bleed,2,False,generation_birth
+1560,funny,classical musician,watercolor,centered stack,3,False,generation_birth
+1561,funny,PRODUCER,distressed,centered stack,2,False,generation_birth
+1562,chill,producer,line art,scattered,6,False,generation_birth
+1563,rebellious,drummer,distressed,centered stack,3,True,generation_birth
+1564,proud,guitarist,vintage,centered stack,3,True,generation_birth
+1565,CHILL,saxophonist,Retro,centered stack,5,False,generation_birth
+1566,REBELLIOUS,Guitarist,watercolor,scattered,5,True,generation_birth
+1567,chill,GUITARIST,line art,centered stack,2,True,generation_birth
+1568,Nostalgic,guitarist,watercolor,centered stack,2,True,generation_birth
+1569,Nostalgic,metalhead,watercolor,scattered,2,True,generation_birth
+1570,proud,guitarist,watercolor,centered stack,3,False,generation_birth
+1571,nostalgic,metalhead,bold graphic,centered stack,3,True,generation_birth
+1572,NOSTALGIC,SAXOPHONIST,vintage,full bleed,4,True,generation_birth
+1573,rebellious,vinyl_collector,vintage,scattered,2,True,generation_birth
+1574,Chill,CLASSICAL MUSICIAN,line art,centered stack,4,True,generation_birth
+1575,NOSTALGIC,SAXOPHONIST,watercolor,scattered,4,True,generation_birth
+1576,funny,producer,distressed,full bleed,6,True,generation_birth
+1577,REBELLIOUS,country fan,retro,badge,4,True,generation_birth
+1578,proud,drummer,line art,full bleed,4,True,generation_birth
+1579,rebellious,drummer,watercolor,centered stack,2,True,generation_birth
+1580,PROUD,GUITARIST,Vintage,centered stack,3,True,generation_birth
+1581,rebellious,country_fan,bold graphic,centered stack,2,True,generation_birth
+1582,nostalgic,VINYL COLLECTOR,WATERCOLOR,centered stack,2,True,generation_birth
+1583,funny,drummer,line art,scattered,6,True,generation_birth
+1584,FUNNY,vinyl collector,bold graphic,full bleed,1,True,generation_birth
+1585,funny,METALHEAD,bold graphic,badge,1,True,generation_birth
+1586,REBELLIOUS,COUNTRY FAN,retro,full bleed,2,False,generation_birth
+1587,chill,saxophonist,Watercolor,badge,5,True,generation_birth
+1588,Proud,COUNTRY FAN,bold graphic,badge,5,True,generation_birth
+1589,nostalgic,VINYL COLLECTOR,Bold Graphic,badge,2,True,generation_birth
+1590,chill,COUNTRY FAN,Watercolor,centered stack,6,True,generation_birth
+1591,rebellious,guitarist,line art,scattered,2,True,generation_birth
+1592,CHILL,metalhead,vintage,badge,3,True,generation_birth
+1593,funny,Guitarist,vintage,full bleed,3,True,generation_birth
+1594,rebellious,saxophonist,Bold Graphic,scattered,3,True,generation_birth
+1595,chill,metalhead,watercolor,full bleed,2,False,generation_birth
+1596,rebellious,classical_musician,vintage,badge,4,False,generation_birth
+1597,proud,producer,retro,badge,6,True,generation_birth
+1598,funny,Guitarist,line_art,scattered,2,True,generation_birth
+1599,rebellious,PRODUCER,distressed,full bleed,2,False,generation_birth
+1600,Nostalgic,Guitarist,Retro,centered stack,5,True,generation_birth
+1601,rebellious,Drummer,line_art,scattered,3,True,generation_birth
+1602,rebellious,Guitarist,Vintage,centered stack,5,False,generation_birth
+1603,proud,classical_musician,retro,full bleed,3,True,generation_birth
+1604,nostalgic,drummer,distressed,scattered,2,True,generation_birth
+1605,rebellious,producer,distressed,scattered,5,False,generation_birth
+1606,chill,metalhead,distressed,centered stack,2,False,generation_birth
+1607,PROUD,Producer,Vintage,scattered,3,True,generation_birth
+1608,nostalgic,metalhead,retro,badge,6,True,generation_birth
+1609,nostalgic,drummer,bold graphic,centered stack,2,True,generation_birth
+1610,rebellious,drummer,retro,scattered,6,True,generation_birth
+1611,proud,metalhead,vintage,scattered,5,False,generation_birth
+1612,proud,guitarist,BOLD GRAPHIC,full bleed,1,False,generation_birth
+1613,chill,Saxophonist,line art,scattered,2,True,generation_birth
+1614,funny,classical musician,Line Art,centered stack,2,True,generation_birth
+1615,nostalgic,metalhead,Watercolor,full bleed,2,True,generation_birth
+1616,funny,CLASSICAL MUSICIAN,Distressed,full bleed,4,True,generation_birth
+1617,rebellious,metalhead,bold graphic,scattered,2,True,generation_birth
+1618,proud,metalhead,distressed,scattered,4,False,generation_birth
+1619,nostalgic,metalhead,Vintage,scattered,6,True,generation_birth
+1620,chill,producer,line_art,badge,3,False,generation_birth
+1621,PROUD,drummer,watercolor,full bleed,4,False,generation_birth
+1622,nostalgic,classical musician,bold graphic,scattered,4,False,generation_birth
+1623,CHILL,DRUMMER,distressed,full bleed,3,False,generation_birth
+1624,chill,VINYL COLLECTOR,bold graphic,scattered,5,False,generation_birth
+1625,proud,drummer,vintage,full bleed,3,True,generation_birth
+1626,proud,producer,line_art,badge,3,True,generation_birth
+1627,rebellious,saxophonist,DISTRESSED,scattered,2,True,generation_birth
+1628,chill,GUITARIST,line art,full bleed,5,False,generation_birth
+1629,Chill,saxophonist,distressed,full bleed,2,True,generation_birth
+1630,nostalgic,vinyl collector,watercolor,centered stack,4,True,generation_birth
+1631,Rebellious,classical musician,distressed,badge,6,False,generation_birth
+1632,proud,metalhead,bold graphic,centered stack,6,False,generation_birth
+1633,chill,CLASSICAL MUSICIAN,line_art,full bleed,1,True,generation_birth
+1634,CHILL,vinyl collector,distressed,scattered,2,True,generation_birth
+1635,funny,guitarist,vintage,full bleed,4,True,generation_birth
+1636,FUNNY,drummer,line art,full bleed,4,True,generation_birth
+1637,NOSTALGIC,metalhead,vintage,scattered,2,False,generation_birth
+1638,PROUD,PRODUCER,retro,scattered,2,True,generation_birth
+1639,proud,producer,distressed,centered stack,3,True,generation_birth
+1640,Nostalgic,COUNTRY FAN,distressed,badge,5,True,generation_birth
+1641,chill,country_fan,WATERCOLOR,scattered,4,True,generation_birth
+1642,NOSTALGIC,metalhead,line art,centered stack,5,False,generation_birth
+1643,nostalgic,country fan,Watercolor,scattered,2,True,generation_birth
+1644,Proud,vinyl collector,line_art,badge,4,True,generation_birth
+1645,nostalgic,drummer,BOLD GRAPHIC,badge,3,False,generation_birth
+1646,chill,SAXOPHONIST,retro,full bleed,5,False,generation_birth
+1647,CHILL,SAXOPHONIST,watercolor,scattered,3,True,generation_birth
+1648,funny,COUNTRY FAN,distressed,full bleed,4,True,generation_birth
+1649,chill,saxophonist,retro,badge,2,True,generation_birth
+1650,funny,saxophonist,vintage,badge,5,True,generation_birth
+1651,proud,country fan,line art,full bleed,6,False,generation_birth
+1652,proud,producer,retro,centered stack,3,True,generation_birth
+1653,proud,vinyl collector,bold graphic,full bleed,3,True,generation_birth
+1654,REBELLIOUS,guitarist,VINTAGE,centered stack,5,True,generation_birth
+1655,proud,metalhead,retro,full bleed,3,True,generation_birth
+1656,funny,drummer,distressed,scattered,3,True,generation_birth
+1657,NOSTALGIC,vinyl collector,line art,scattered,6,True,generation_birth
+1658,nostalgic,drummer,retro,centered stack,3,True,generation_birth
+1659,nostalgic,classical musician,vintage,full bleed,3,True,generation_birth
+1660,nostalgic,Classical Musician,vintage,centered stack,2,True,generation_birth
+1661,proud,guitarist,Watercolor,full bleed,2,False,generation_birth
+1662,proud,vinyl collector,WATERCOLOR,scattered,4,True,generation_birth
+1663,PROUD,classical musician,line art,full bleed,4,True,generation_birth
+1664,chill,CLASSICAL MUSICIAN,distressed,centered stack,1,True,generation_birth
+1665,chill,saxophonist,WATERCOLOR,scattered,2,True,generation_birth
+1666,nostalgic,saxophonist,DISTRESSED,scattered,3,True,generation_birth
+1667,FUNNY,classical musician,vintage,full bleed,4,True,generation_birth
+1668,PROUD,COUNTRY FAN,RETRO,centered stack,1,False,generation_birth
+1669,Nostalgic,saxophonist,distressed,scattered,2,False,generation_birth
+1670,nostalgic,drummer,retro,scattered,5,True,generation_birth
+1671,nostalgic,drummer,line art,full bleed,4,True,generation_birth
+1672,CHILL,GUITARIST,LINE ART,centered stack,3,True,generation_birth
+1673,rebellious,vinyl collector,BOLD GRAPHIC,full bleed,2,False,generation_birth
+1674,REBELLIOUS,drummer,Distressed,centered stack,3,True,generation_birth
+1675,nostalgic,Producer,retro,scattered,1,True,generation_birth
+1676,Nostalgic,classical musician,vintage,centered stack,3,True,generation_birth
+1677,Funny,vinyl collector,Retro,centered stack,4,True,generation_birth
+1678,NOSTALGIC,classical musician,retro,centered stack,3,True,generation_birth
+1679,chill,guitarist,watercolor,badge,4,True,generation_birth
+1680,proud,guitarist,retro,full bleed,5,True,generation_birth
+1681,proud,producer,bold graphic,scattered,2,True,generation_birth
+1682,nostalgic,Metalhead,retro,full bleed,2,False,generation_birth
+1683,chill,METALHEAD,line art,centered stack,6,True,generation_birth
+1684,proud,guitarist,VINTAGE,scattered,3,True,generation_birth
+1685,proud,guitarist,vintage,scattered,3,True,generation_birth
+1686,nostalgic,classical musician,Bold Graphic,badge,3,True,generation_birth
+1687,rebellious,metalhead,line art,scattered,3,True,generation_birth
+1688,FUNNY,producer,watercolor,badge,2,False,generation_birth
+1689,nostalgic,producer,retro,scattered,6,False,generation_birth
+1690,nostalgic,producer,line art,badge,5,False,generation_birth
+1691,funny,Drummer,vintage,full bleed,3,True,generation_birth
+1692,proud,SAXOPHONIST,Line Art,full bleed,5,True,generation_birth
+1693,funny,Guitarist,Bold Graphic,badge,6,False,generation_birth
+1694,chill,METALHEAD,vintage,full bleed,5,False,generation_birth
+1695,Funny,vinyl_collector,WATERCOLOR,full bleed,1,False,generation_birth
+1696,REBELLIOUS,saxophonist,line_art,scattered,4,True,generation_birth
+1697,FUNNY,saxophonist,Retro,full bleed,6,True,generation_birth
+1698,Chill,drummer,watercolor,full bleed,3,False,generation_birth
+1699,funny,country_fan,DISTRESSED,full bleed,3,True,generation_birth
+1700,funny,metalhead,watercolor,centered stack,4,True,generation_birth
+1701,rebellious,saxophonist,bold graphic,scattered,5,False,generation_birth
+1702,Rebellious,drummer,watercolor,scattered,5,True,generation_birth
+1703,proud,guitarist,vintage,scattered,3,True,generation_birth
+1704,proud,guitarist,BOLD GRAPHIC,badge,2,True,generation_birth
+1705,nostalgic,saxophonist,distressed,full bleed,4,False,generation_birth
+1706,chill,SAXOPHONIST,watercolor,badge,2,True,generation_birth
+1707,rebellious,producer,distressed,full bleed,4,True,generation_birth
+1708,chill,PRODUCER,bold graphic,scattered,4,False,generation_birth
+1709,proud,country fan,line art,centered stack,2,True,generation_birth
+1710,proud,PRODUCER,Retro,full bleed,5,False,generation_birth
+1711,rebellious,metalhead,Distressed,full bleed,4,False,generation_birth
+1712,Nostalgic,drummer,DISTRESSED,badge,4,True,generation_birth
+1713,rebellious,Guitarist,distressed,scattered,5,True,generation_birth
+1714,Nostalgic,classical musician,watercolor,badge,4,False,generation_birth
+1715,rebellious,country fan,WATERCOLOR,scattered,3,True,generation_birth
+1716,Nostalgic,vinyl_collector,WATERCOLOR,scattered,6,False,generation_birth
+1717,CHILL,Classical Musician,retro,full bleed,2,True,generation_birth
+1718,rebellious,producer,vintage,centered stack,2,True,generation_birth
+1719,chill,vinyl collector,watercolor,scattered,3,True,generation_birth
+1720,NOSTALGIC,VINYL COLLECTOR,Bold Graphic,full bleed,5,True,generation_birth
+1721,funny,vinyl_collector,BOLD GRAPHIC,scattered,4,True,generation_birth
+1722,Rebellious,Metalhead,vintage,full bleed,3,True,generation_birth
+1723,chill,metalhead,line art,full bleed,6,True,generation_birth
+1724,proud,Vinyl Collector,line art,badge,2,True,generation_birth
+1725,chill,CLASSICAL MUSICIAN,Line Art,centered stack,6,True,generation_birth
+1726,Proud,classical musician,vintage,scattered,2,True,generation_birth
+1727,funny,guitarist,retro,centered stack,4,True,generation_birth
+1728,CHILL,saxophonist,vintage,centered stack,3,True,generation_birth
+1729,funny,producer,Retro,scattered,4,True,generation_birth
+1730,Funny,guitarist,VINTAGE,scattered,2,False,generation_birth
+1731,nostalgic,vinyl collector,retro,centered stack,4,False,generation_birth
+1732,proud,guitarist,watercolor,badge,5,True,generation_birth
+1733,Nostalgic,GUITARIST,bold graphic,scattered,4,False,generation_birth
+1734,funny,Producer,LINE ART,scattered,2,True,generation_birth
+1735,chill,Producer,line_art,badge,2,False,generation_birth
+1736,NOSTALGIC,drummer,watercolor,full bleed,2,False,generation_birth
+1737,proud,guitarist,line_art,centered stack,4,True,generation_birth
+1738,chill,drummer,retro,badge,4,False,generation_birth
+1739,Rebellious,VINYL COLLECTOR,distressed,full bleed,4,True,generation_birth
+1740,rebellious,metalhead,RETRO,full bleed,2,True,generation_birth
+1741,proud,Drummer,vintage,scattered,5,False,generation_birth
+1742,FUNNY,Metalhead,line art,full bleed,2,True,generation_birth
+1743,rebellious,CLASSICAL MUSICIAN,distressed,centered stack,3,True,generation_birth
+1744,chill,guitarist,RETRO,centered stack,3,False,generation_birth
+1745,funny,saxophonist,distressed,centered stack,3,True,generation_birth
+1746,funny,guitarist,watercolor,centered stack,3,True,generation_birth
+1747,proud,producer,distressed,badge,4,True,generation_birth
+1748,FUNNY,country fan,Bold Graphic,centered stack,4,True,generation_birth
+1749,proud,guitarist,Vintage,scattered,5,True,generation_birth
+1750,proud,drummer,Vintage,scattered,4,False,generation_birth
+1751,PROUD,Guitarist,line art,full bleed,3,False,generation_birth
+1752,funny,saxophonist,WATERCOLOR,badge,4,False,generation_birth
+1753,funny,classical musician,line art,badge,2,True,generation_birth
+1754,PROUD,Vinyl Collector,BOLD GRAPHIC,scattered,4,True,generation_birth
+1755,CHILL,country fan,watercolor,badge,3,True,generation_birth
+1756,funny,guitarist,line art,scattered,1,True,generation_birth
+1757,chill,GUITARIST,Watercolor,full bleed,6,True,generation_birth
+1758,nostalgic,COUNTRY FAN,BOLD GRAPHIC,full bleed,6,True,generation_birth
+1759,rebellious,saxophonist,retro,badge,3,True,generation_birth
+1760,Nostalgic,Metalhead,distressed,full bleed,3,True,generation_birth
+1761,rebellious,saxophonist,LINE ART,badge,3,True,generation_birth
+1762,nostalgic,drummer,Watercolor,scattered,2,True,generation_birth
+1763,PROUD,drummer,distressed,badge,2,False,generation_birth
+1764,nostalgic,metalhead,Watercolor,full bleed,3,False,generation_birth
+1765,funny,SAXOPHONIST,line_art,badge,5,True,generation_birth
+1766,rebellious,metalhead,Retro,badge,2,False,generation_birth
+1767,proud,classical_musician,watercolor,scattered,5,True,generation_birth
+1768,rebellious,vinyl collector,vintage,full bleed,4,True,generation_birth
+1769,chill,saxophonist,line art,badge,2,True,generation_birth
+1770,funny,Vinyl Collector,bold graphic,badge,2,True,generation_birth
+1771,REBELLIOUS,Country Fan,Bold Graphic,badge,6,False,generation_birth
+1772,rebellious,drummer,Watercolor,scattered,5,True,generation_birth
+1773,funny,metalhead,Bold Graphic,full bleed,6,True,generation_birth
+1774,NOSTALGIC,Drummer,bold graphic,centered stack,5,True,generation_birth
+1775,Proud,Country Fan,WATERCOLOR,badge,2,False,generation_birth
+1776,proud,drummer,retro,scattered,2,True,generation_birth
+1777,Nostalgic,Drummer,vintage,badge,2,True,generation_birth
+1778,funny,Metalhead,retro,centered stack,4,True,generation_birth
+1779,chill,DRUMMER,retro,scattered,2,True,generation_birth
+1780,REBELLIOUS,SAXOPHONIST,vintage,scattered,3,True,generation_birth
+1781,CHILL,saxophonist,VINTAGE,badge,3,True,generation_birth
+1782,proud,producer,bold graphic,scattered,1,True,generation_birth
+1783,proud,country fan,watercolor,full bleed,3,True,generation_birth
+1784,Rebellious,guitarist,distressed,scattered,4,True,generation_birth
+1785,REBELLIOUS,Vinyl Collector,Vintage,full bleed,3,True,generation_birth
+1786,proud,vinyl collector,Watercolor,badge,3,False,generation_birth
+1787,funny,Metalhead,watercolor,badge,6,True,generation_birth
+1788,rebellious,guitarist,line_art,badge,4,True,generation_birth
+1789,rebellious,CLASSICAL MUSICIAN,line art,scattered,6,True,generation_birth
+1790,chill,saxophonist,WATERCOLOR,badge,4,True,generation_birth
+1791,chill,vinyl collector,vintage,full bleed,3,True,generation_birth
+1792,nostalgic,metalhead,line art,full bleed,4,False,generation_birth
+1793,CHILL,vinyl collector,WATERCOLOR,full bleed,5,True,generation_birth
+1794,REBELLIOUS,guitarist,Watercolor,full bleed,6,True,generation_birth
+1795,REBELLIOUS,vinyl_collector,vintage,centered stack,6,True,generation_birth
+1796,proud,saxophonist,bold graphic,badge,4,True,generation_birth
+1797,Rebellious,vinyl collector,distressed,full bleed,4,True,generation_birth
+1798,Proud,vinyl collector,distressed,centered stack,5,False,generation_birth
+1799,chill,country fan,distressed,centered stack,6,False,generation_birth
+1800,rebellious,guitarist,bold graphic,scattered,3,True,generation_birth
+1801,Rebellious,PRODUCER,distressed,centered stack,2,True,generation_birth
+1802,proud,Classical Musician,distressed,badge,5,False,generation_birth
+1803,nostalgic,SAXOPHONIST,Watercolor,scattered,3,True,generation_birth
+1804,NOSTALGIC,COUNTRY FAN,line_art,scattered,6,False,generation_birth
+1805,Proud,GUITARIST,line_art,scattered,1,True,generation_birth
+1806,Chill,guitarist,line art,centered stack,3,True,generation_birth
+1807,Proud,country fan,Line Art,centered stack,4,True,generation_birth
+1808,chill,saxophonist,VINTAGE,badge,5,True,generation_birth
+1809,chill,guitarist,distressed,full bleed,2,True,generation_birth
+1810,funny,Drummer,bold graphic,centered stack,4,True,generation_birth
+1811,rebellious,guitarist,bold graphic,scattered,5,True,generation_birth
+1812,chill,saxophonist,line art,centered stack,1,True,generation_birth
+1813,NOSTALGIC,Vinyl Collector,DISTRESSED,full bleed,3,True,generation_birth
+1814,nostalgic,Drummer,watercolor,badge,4,False,generation_birth
+1815,rebellious,classical musician,vintage,badge,3,False,generation_birth
+1816,proud,producer,distressed,scattered,4,True,generation_birth
+1817,Funny,metalhead,line_art,centered stack,6,False,generation_birth
+1818,chill,drummer,bold graphic,badge,3,True,generation_birth
+1819,Proud,guitarist,bold graphic,centered stack,6,True,generation_birth
+1820,nostalgic,saxophonist,watercolor,scattered,2,True,generation_birth
+1821,proud,Vinyl Collector,watercolor,centered stack,3,True,generation_birth
+1822,rebellious,classical musician,LINE ART,centered stack,4,False,generation_birth
+1823,chill,classical musician,watercolor,badge,1,True,generation_birth
+1824,nostalgic,Metalhead,DISTRESSED,badge,3,True,generation_birth
+1825,funny,metalhead,vintage,full bleed,4,False,generation_birth
+1826,proud,drummer,vintage,scattered,1,True,generation_birth
+1827,funny,drummer,bold graphic,centered stack,2,False,generation_birth
+1828,Rebellious,classical musician,distressed,badge,4,False,generation_birth
+1829,rebellious,producer,retro,full bleed,2,True,generation_birth
+1830,funny,producer,distressed,badge,2,True,generation_birth
+1831,rebellious,Producer,retro,full bleed,5,False,generation_birth
+1832,chill,drummer,DISTRESSED,centered stack,3,True,generation_birth
+1833,Rebellious,Drummer,Vintage,scattered,3,True,generation_birth
+1834,Nostalgic,classical musician,Line Art,badge,3,True,generation_birth
+1835,funny,Metalhead,bold graphic,badge,3,True,generation_birth
+1836,nostalgic,metalhead,line_art,full bleed,3,True,generation_birth
+1837,chill,producer,bold graphic,full bleed,4,True,generation_birth
+1838,chill,Vinyl Collector,watercolor,full bleed,4,False,generation_birth
+1839,chill,Saxophonist,Line Art,full bleed,6,False,generation_birth
+1840,chill,DRUMMER,retro,badge,2,True,generation_birth
+1841,nostalgic,guitarist,line_art,centered stack,2,True,generation_birth
+1842,proud,Metalhead,RETRO,full bleed,5,False,generation_birth
+1843,REBELLIOUS,classical_musician,line art,badge,2,True,generation_birth
+1844,chill,PRODUCER,vintage,badge,2,True,generation_birth
+1845,funny,vinyl collector,line_art,full bleed,3,True,generation_birth
+1846,nostalgic,drummer,distressed,full bleed,2,False,generation_birth
+1847,Funny,Saxophonist,distressed,badge,4,True,generation_birth
+1848,funny,SAXOPHONIST,distressed,badge,5,True,generation_birth
+1849,rebellious,producer,line art,badge,2,False,generation_birth
+1850,Proud,Drummer,bold graphic,badge,5,True,generation_birth
+1851,chill,country fan,line art,centered stack,3,False,generation_birth
+1852,proud,producer,DISTRESSED,scattered,3,False,generation_birth
+1853,rebellious,SAXOPHONIST,retro,scattered,4,True,generation_birth
+1854,funny,country fan,watercolor,badge,6,False,generation_birth
+1855,chill,CLASSICAL MUSICIAN,Retro,full bleed,3,True,generation_birth
+1856,Rebellious,vinyl collector,line art,centered stack,6,True,generation_birth
+1857,Proud,PRODUCER,RETRO,centered stack,1,False,generation_birth
+1858,rebellious,GUITARIST,watercolor,centered stack,5,False,generation_birth
+1859,Proud,country fan,LINE ART,badge,1,True,generation_birth
+1860,funny,vinyl collector,LINE ART,full bleed,6,False,generation_birth
+1861,Nostalgic,metalhead,Retro,full bleed,6,True,generation_birth
+1862,Funny,metalhead,watercolor,scattered,4,False,generation_birth
+1863,funny,saxophonist,line art,centered stack,2,False,generation_birth
+1864,Funny,guitarist,line art,scattered,2,True,generation_birth
+1865,chill,drummer,LINE ART,scattered,2,True,generation_birth
+1866,proud,CLASSICAL MUSICIAN,watercolor,full bleed,2,True,generation_birth
+1867,rebellious,country_fan,distressed,scattered,4,False,generation_birth
+1868,proud,saxophonist,vintage,badge,3,True,generation_birth
+1869,funny,Vinyl Collector,retro,full bleed,2,True,generation_birth
+1870,funny,guitarist,watercolor,badge,2,False,generation_birth
+1871,rebellious,classical_musician,line_art,centered stack,2,False,generation_birth
+1872,funny,metalhead,watercolor,centered stack,2,True,generation_birth
+1873,nostalgic,vinyl collector,Vintage,scattered,4,True,generation_birth
+1874,nostalgic,guitarist,BOLD GRAPHIC,badge,4,True,generation_birth
+1875,REBELLIOUS,guitarist,BOLD GRAPHIC,scattered,6,True,generation_birth
+1876,chill,vinyl collector,Retro,scattered,5,True,generation_birth
+1877,Rebellious,metalhead,bold graphic,scattered,4,False,generation_birth
+1878,proud,classical musician,LINE ART,badge,1,False,generation_birth
+1879,nostalgic,SAXOPHONIST,line art,scattered,3,True,generation_birth
+1880,chill,drummer,watercolor,full bleed,5,False,generation_birth
+1881,Proud,vinyl collector,retro,full bleed,2,True,generation_birth
+1882,NOSTALGIC,guitarist,bold graphic,full bleed,3,False,generation_birth
+1883,rebellious,producer,DISTRESSED,scattered,3,False,generation_birth
+1884,funny,guitarist,Watercolor,scattered,3,True,generation_birth
+1885,PROUD,classical musician,distressed,scattered,6,True,generation_birth
+1886,Funny,VINYL COLLECTOR,retro,scattered,5,True,generation_birth
+1887,proud,producer,line art,full bleed,3,True,generation_birth
+1888,chill,DRUMMER,bold graphic,full bleed,6,True,generation_birth
+1889,PROUD,drummer,retro,full bleed,2,True,generation_birth
+1890,rebellious,producer,Line Art,full bleed,5,False,generation_birth
+1891,funny,Country Fan,vintage,scattered,3,True,generation_birth
+1892,rebellious,saxophonist,retro,badge,2,True,generation_birth
+1893,nostalgic,guitarist,VINTAGE,badge,3,False,generation_birth
+1894,rebellious,metalhead,Bold Graphic,badge,2,True,generation_birth
+1895,Rebellious,PRODUCER,vintage,full bleed,4,True,generation_birth
+1896,FUNNY,saxophonist,retro,scattered,5,False,generation_birth
+1897,Chill,saxophonist,Bold Graphic,scattered,3,True,generation_birth
+1898,Rebellious,drummer,Vintage,centered stack,5,True,generation_birth
+1899,Proud,classical_musician,vintage,centered stack,4,True,generation_birth
+1900,PROUD,saxophonist,retro,badge,5,True,generation_birth
+1901,nostalgic,GUITARIST,DISTRESSED,centered stack,3,False,generation_birth
+1902,rebellious,SAXOPHONIST,vintage,badge,6,True,generation_birth
+1903,chill,METALHEAD,RETRO,badge,1,True,generation_birth
+1904,NOSTALGIC,drummer,line_art,scattered,2,True,generation_birth
+1905,nostalgic,Classical Musician,RETRO,scattered,6,True,generation_birth
+1906,chill,vinyl collector,retro,scattered,6,True,generation_birth
+1907,nostalgic,classical musician,vintage,centered stack,2,False,generation_birth
+1908,nostalgic,vinyl collector,BOLD GRAPHIC,full bleed,2,True,generation_birth
+1909,funny,country fan,line_art,centered stack,5,True,generation_birth
+1910,nostalgic,classical musician,VINTAGE,badge,6,True,generation_birth
+1911,chill,Producer,watercolor,badge,3,True,generation_birth
+1912,funny,vinyl collector,distressed,badge,4,True,generation_birth
+1913,proud,guitarist,DISTRESSED,centered stack,4,False,generation_birth
+1914,funny,country fan,RETRO,full bleed,5,True,generation_birth
+1915,rebellious,guitarist,Watercolor,full bleed,5,False,generation_birth
+1916,rebellious,guitarist,bold graphic,badge,2,True,generation_birth
+1917,PROUD,country fan,Line Art,full bleed,4,True,generation_birth
+1918,chill,metalhead,vintage,centered stack,6,True,generation_birth
+1919,chill,classical musician,LINE ART,badge,5,False,generation_birth
+1920,CHILL,country_fan,Retro,full bleed,6,False,generation_birth
+1921,FUNNY,classical musician,watercolor,scattered,6,True,generation_birth
+1922,nostalgic,metalhead,vintage,scattered,4,True,generation_birth
+1923,REBELLIOUS,guitarist,watercolor,badge,6,True,generation_birth
+1924,funny,country fan,LINE ART,badge,2,False,generation_birth
+1925,funny,saxophonist,watercolor,scattered,4,True,generation_birth
+1926,Rebellious,vinyl collector,retro,centered stack,2,True,generation_birth
+1927,rebellious,metalhead,retro,badge,4,True,generation_birth
+1928,proud,guitarist,watercolor,full bleed,3,True,generation_birth
+1929,proud,SAXOPHONIST,BOLD GRAPHIC,scattered,3,True,generation_birth
+1930,nostalgic,drummer,VINTAGE,full bleed,6,True,generation_birth
+1931,rebellious,PRODUCER,line art,badge,5,True,generation_birth
+1932,PROUD,guitarist,distressed,scattered,4,True,generation_birth
+1933,CHILL,classical musician,retro,scattered,6,False,generation_birth
+1934,chill,classical_musician,VINTAGE,centered stack,4,True,generation_birth
+1935,rebellious,saxophonist,vintage,badge,4,True,generation_birth
+1936,nostalgic,guitarist,distressed,centered stack,2,False,generation_birth
+1937,funny,saxophonist,watercolor,scattered,1,True,generation_birth
+1938,rebellious,saxophonist,distressed,full bleed,4,True,generation_birth
+1939,NOSTALGIC,vinyl collector,RETRO,centered stack,3,True,generation_birth
+1940,REBELLIOUS,metalhead,watercolor,scattered,6,True,generation_birth
+1941,Rebellious,guitarist,bold_graphic,badge,5,False,generation_birth
+1942,proud,drummer,distressed,full bleed,2,True,generation_birth
+1943,FUNNY,guitarist,line_art,full bleed,4,False,generation_birth
+1944,chill,producer,distressed,badge,6,False,generation_birth
+1945,Funny,classical musician,BOLD GRAPHIC,full bleed,4,False,generation_birth
+1946,Funny,guitarist,VINTAGE,centered stack,2,True,generation_birth
+1947,nostalgic,COUNTRY FAN,WATERCOLOR,badge,3,True,generation_birth
+1948,nostalgic,country fan,Bold Graphic,scattered,3,True,generation_birth
+1949,Proud,classical musician,line art,full bleed,5,True,generation_birth
+1950,funny,Saxophonist,Retro,scattered,6,True,generation_birth
+1951,nostalgic,drummer,vintage,badge,3,False,generation_birth
+1952,chill,vinyl collector,line_art,centered stack,4,True,generation_birth
+1953,chill,producer,VINTAGE,full bleed,2,True,generation_birth
+1954,Proud,guitarist,retro,badge,2,True,generation_birth
+1955,funny,producer,distressed,scattered,5,False,generation_birth
+1956,funny,drummer,vintage,full bleed,3,True,generation_birth
+1957,chill,drummer,bold graphic,full bleed,4,False,generation_birth
+1958,nostalgic,country fan,Distressed,centered stack,3,True,generation_birth
+1959,funny,guitarist,retro,full bleed,6,False,generation_birth
+1960,proud,saxophonist,distressed,centered stack,3,False,generation_birth
+1961,proud,saxophonist,LINE ART,full bleed,4,True,generation_birth
+1962,nostalgic,GUITARIST,Line Art,scattered,3,False,generation_birth
+1963,proud,country fan,watercolor,centered stack,3,False,generation_birth
+1964,PROUD,GUITARIST,WATERCOLOR,full bleed,6,False,generation_birth
+1965,rebellious,country fan,RETRO,centered stack,4,True,generation_birth
+1966,FUNNY,classical musician,line_art,full bleed,4,False,generation_birth
+1967,FUNNY,VINYL COLLECTOR,line art,centered stack,4,False,generation_birth
+1968,FUNNY,COUNTRY FAN,retro,full bleed,3,False,generation_birth
+1969,proud,country fan,Retro,scattered,2,True,generation_birth
+1970,chill,Producer,retro,badge,6,False,generation_birth
+1971,funny,saxophonist,vintage,full bleed,2,True,generation_birth
+1972,proud,metalhead,watercolor,full bleed,3,False,generation_birth
+1973,funny,drummer,Distressed,badge,3,True,generation_birth
+1974,chill,country fan,Vintage,centered stack,5,True,generation_birth
+1975,proud,SAXOPHONIST,distressed,scattered,3,True,generation_birth
+1976,Chill,guitarist,Vintage,scattered,4,True,generation_birth
+1977,REBELLIOUS,producer,vintage,scattered,5,True,generation_birth
+1978,chill,Metalhead,DISTRESSED,full bleed,6,False,generation_birth
+1979,funny,vinyl_collector,Line Art,scattered,5,False,generation_birth
+1980,proud,classical musician,vintage,scattered,6,True,generation_birth
+1981,rebellious,vinyl collector,retro,scattered,2,True,generation_birth
+1982,proud,country fan,retro,centered stack,4,True,generation_birth
+1983,Funny,COUNTRY FAN,Watercolor,centered stack,2,True,generation_birth
+1984,funny,guitarist,bold_graphic,centered stack,6,True,generation_birth
+1985,Rebellious,Drummer,line art,scattered,3,True,generation_birth
+1986,chill,DRUMMER,Retro,badge,4,False,generation_birth
+1987,proud,Guitarist,WATERCOLOR,centered stack,3,True,generation_birth
+1988,funny,PRODUCER,WATERCOLOR,badge,4,False,generation_birth
+1989,Nostalgic,classical musician,line art,scattered,1,False,generation_birth
+1990,proud,METALHEAD,VINTAGE,full bleed,4,False,generation_birth
+1991,chill,producer,line_art,scattered,6,False,generation_birth
+1992,nostalgic,Vinyl Collector,RETRO,full bleed,3,False,generation_birth
+1993,nostalgic,classical musician,line art,badge,2,True,generation_birth
+1994,proud,GUITARIST,Vintage,badge,3,True,generation_birth
+1995,rebellious,Producer,distressed,full bleed,3,False,generation_birth
+1996,Funny,saxophonist,VINTAGE,badge,4,True,generation_birth
+1997,funny,Saxophonist,line art,badge,4,True,generation_birth
+1998,funny,metalhead,distressed,centered stack,3,False,generation_birth
+1999,rebellious,METALHEAD,line art,scattered,4,False,generation_birth
+2000,nostalgic,country fan,retro,scattered,5,True,generation_birth
+2001,rebellious,producer,line art,scattered,3,True,generation_birth
+2002,funny,GUITARIST,line art,badge,2,True,generation_birth
+2003,chill,country_fan,distressed,full bleed,3,True,generation_birth
+2004,rebellious,guitarist,retro,full bleed,3,True,generation_birth
+2005,funny,classical musician,bold graphic,full bleed,3,True,generation_birth
+2006,Proud,COUNTRY FAN,Watercolor,centered stack,4,False,generation_birth
+2007,Rebellious,country_fan,distressed,badge,5,False,generation_birth
+2008,PROUD,classical_musician,distressed,full bleed,5,True,generation_birth
+2009,chill,saxophonist,BOLD GRAPHIC,badge,1,True,generation_birth
+2010,Rebellious,saxophonist,watercolor,full bleed,2,False,generation_birth
+2011,nostalgic,saxophonist,line art,badge,3,True,generation_birth
+2012,funny,drummer,watercolor,badge,4,True,generation_birth
+2013,proud,Saxophonist,VINTAGE,scattered,4,True,generation_birth
+2014,Nostalgic,saxophonist,distressed,badge,2,True,generation_birth
+2015,chill,saxophonist,line art,centered stack,3,True,generation_birth
+2016,CHILL,producer,WATERCOLOR,full bleed,4,True,generation_birth
+2017,chill,guitarist,BOLD GRAPHIC,centered stack,5,True,generation_birth
+2018,proud,DRUMMER,Watercolor,scattered,1,True,generation_birth
+2019,Nostalgic,country fan,line art,full bleed,1,True,generation_birth
+2020,chill,Saxophonist,distressed,scattered,4,True,generation_birth
+2021,proud,guitarist,distressed,badge,3,True,generation_birth
+2022,nostalgic,Classical Musician,Vintage,centered stack,6,False,generation_birth
+2023,funny,Guitarist,line_art,centered stack,4,True,generation_birth
+2024,chill,metalhead,watercolor,full bleed,3,False,generation_birth
+2025,Rebellious,saxophonist,WATERCOLOR,badge,3,True,generation_birth
+2026,rebellious,METALHEAD,retro,centered stack,3,True,generation_birth
+2027,proud,Saxophonist,Vintage,full bleed,4,False,generation_birth
+2028,PROUD,guitarist,watercolor,badge,2,True,generation_birth
+2029,rebellious,drummer,Distressed,badge,4,False,generation_birth
+2030,rebellious,country fan,retro,centered stack,4,True,generation_birth
+2031,rebellious,Metalhead,LINE ART,full bleed,2,True,generation_birth
+2032,proud,Producer,watercolor,centered stack,2,False,generation_birth
+2033,proud,drummer,distressed,scattered,5,True,generation_birth
+2034,chill,SAXOPHONIST,watercolor,centered stack,4,True,generation_birth
+2035,NOSTALGIC,DRUMMER,DISTRESSED,centered stack,6,True,generation_birth
+2036,chill,Guitarist,bold_graphic,full bleed,4,True,generation_birth
+2037,nostalgic,Metalhead,watercolor,scattered,2,False,generation_birth
+2038,REBELLIOUS,guitarist,bold graphic,full bleed,1,True,generation_birth
+2039,FUNNY,country fan,BOLD GRAPHIC,scattered,6,False,generation_birth
+2040,rebellious,guitarist,LINE ART,full bleed,5,True,generation_birth
+2041,proud,Vinyl Collector,watercolor,full bleed,2,True,generation_birth
+2042,Rebellious,guitarist,watercolor,scattered,4,False,generation_birth
+2043,chill,Country Fan,distressed,centered stack,5,True,generation_birth
+2044,NOSTALGIC,VINYL COLLECTOR,line art,full bleed,5,True,generation_birth
+2045,funny,country_fan,Watercolor,full bleed,3,False,generation_birth
+2046,rebellious,VINYL COLLECTOR,vintage,badge,4,True,generation_birth
+2047,CHILL,metalhead,WATERCOLOR,scattered,4,False,generation_birth
+2048,rebellious,vinyl collector,vintage,badge,4,True,generation_birth
+2049,nostalgic,saxophonist,VINTAGE,badge,4,True,generation_birth
+2050,chill,vinyl collector,retro,scattered,4,True,generation_birth
+2051,PROUD,country fan,retro,full bleed,2,True,generation_birth
+2052,Funny,Vinyl Collector,retro,badge,2,True,generation_birth
+2053,REBELLIOUS,saxophonist,vintage,full bleed,2,True,generation_birth
+2054,rebellious,Country Fan,watercolor,scattered,3,True,generation_birth
+2055,funny,classical_musician,Retro,centered stack,1,True,generation_birth
+2056,proud,vinyl_collector,vintage,centered stack,5,False,generation_birth
+2057,chill,GUITARIST,LINE ART,full bleed,2,True,generation_birth
+2058,FUNNY,classical_musician,bold graphic,scattered,1,True,generation_birth
+2059,rebellious,DRUMMER,distressed,scattered,4,False,generation_birth
+2060,Rebellious,vinyl collector,vintage,scattered,3,True,generation_birth
+2061,nostalgic,metalhead,WATERCOLOR,badge,2,False,generation_birth
+2062,proud,metalhead,retro,scattered,2,False,generation_birth
+2063,chill,saxophonist,LINE ART,full bleed,2,False,generation_birth
+2064,proud,vinyl collector,vintage,full bleed,5,True,generation_birth
+2065,proud,saxophonist,distressed,scattered,3,True,generation_birth
+2066,proud,producer,bold graphic,scattered,3,True,generation_birth
+2067,Rebellious,drummer,bold graphic,scattered,3,True,generation_birth
+2068,proud,producer,distressed,scattered,4,False,generation_birth
+2069,rebellious,metalhead,LINE ART,scattered,6,True,generation_birth
+2070,FUNNY,country fan,Bold Graphic,badge,4,False,generation_birth
+2071,nostalgic,classical musician,watercolor,badge,5,False,generation_birth
+2072,rebellious,saxophonist,line art,badge,4,True,generation_birth
+2073,rebellious,vinyl collector,Retro,badge,2,False,generation_birth
+2074,chill,drummer,retro,badge,3,False,generation_birth
+2075,nostalgic,country_fan,bold graphic,scattered,5,True,generation_birth
+2076,proud,Vinyl Collector,line art,full bleed,1,True,generation_birth
+2077,nostalgic,vinyl collector,LINE ART,scattered,6,True,generation_birth
+2078,rebellious,drummer,retro,centered stack,4,False,generation_birth
+2079,chill,country_fan,distressed,full bleed,3,True,generation_birth
+2080,nostalgic,guitarist,Line Art,badge,5,True,generation_birth
+2081,CHILL,classical musician,RETRO,centered stack,2,True,generation_birth
+2082,CHILL,country fan,bold graphic,scattered,5,False,generation_birth
+2083,rebellious,producer,Watercolor,scattered,3,False,generation_birth
+2084,nostalgic,metalhead,LINE ART,scattered,6,True,generation_birth
+2085,funny,METALHEAD,watercolor,full bleed,6,True,generation_birth
+2086,NOSTALGIC,Producer,retro,centered stack,3,True,generation_birth
+2087,funny,saxophonist,line_art,scattered,5,True,generation_birth
+2088,Rebellious,vinyl collector,DISTRESSED,scattered,2,False,generation_birth
+2089,proud,Saxophonist,line art,scattered,4,True,generation_birth
+2090,rebellious,classical_musician,bold_graphic,badge,5,True,generation_birth
+2091,rebellious,vinyl collector,BOLD GRAPHIC,full bleed,6,True,generation_birth
+2092,nostalgic,metalhead,retro,centered stack,3,False,generation_birth
+2093,chill,saxophonist,bold graphic,badge,6,True,generation_birth
+2094,nostalgic,producer,bold_graphic,centered stack,2,True,generation_birth
+2095,CHILL,guitarist,BOLD GRAPHIC,full bleed,2,True,generation_birth
+2096,nostalgic,saxophonist,bold graphic,scattered,3,False,generation_birth
+2097,Rebellious,guitarist,Watercolor,full bleed,1,False,generation_birth
+2098,rebellious,country fan,Distressed,centered stack,2,True,generation_birth
+2099,funny,classical musician,vintage,centered stack,4,True,generation_birth
+2100,funny,metalhead,LINE ART,badge,3,False,generation_birth
+2101,REBELLIOUS,vinyl collector,distressed,full bleed,6,True,generation_birth
+2102,proud,producer,watercolor,badge,2,False,generation_birth
+2103,rebellious,METALHEAD,distressed,scattered,2,False,generation_birth
+2104,rebellious,classical musician,vintage,full bleed,2,True,generation_birth
+2105,proud,saxophonist,bold graphic,badge,4,True,generation_birth
+2106,proud,producer,bold_graphic,badge,6,True,generation_birth
+2107,chill,vinyl collector,bold_graphic,badge,6,True,generation_birth
+2108,chill,producer,retro,centered stack,2,True,generation_birth
+2109,chill,Metalhead,RETRO,scattered,4,True,generation_birth
+2110,Nostalgic,PRODUCER,distressed,centered stack,4,False,generation_birth
+2111,NOSTALGIC,COUNTRY FAN,line art,full bleed,5,True,generation_birth
+2112,FUNNY,saxophonist,retro,full bleed,3,False,generation_birth
+2113,proud,Drummer,Distressed,full bleed,1,True,generation_birth
+2114,proud,Drummer,vintage,centered stack,2,True,generation_birth
+2115,funny,drummer,LINE ART,full bleed,4,True,generation_birth
+2116,proud,drummer,vintage,full bleed,3,True,generation_birth
+2117,nostalgic,vinyl_collector,retro,badge,6,False,generation_birth
+2118,proud,GUITARIST,watercolor,badge,3,False,generation_birth
+2119,funny,guitarist,WATERCOLOR,centered stack,1,False,generation_birth
+2120,Nostalgic,Saxophonist,watercolor,badge,4,False,generation_birth
+2121,funny,metalhead,watercolor,full bleed,2,True,generation_birth
+2122,PROUD,drummer,retro,badge,3,True,generation_birth
+2123,proud,producer,retro,badge,6,True,generation_birth
+2124,PROUD,producer,distressed,badge,3,False,generation_birth
+2125,funny,Classical Musician,WATERCOLOR,badge,3,False,generation_birth
+2126,nostalgic,Classical Musician,vintage,full bleed,5,True,generation_birth
+2127,chill,producer,watercolor,full bleed,3,True,generation_birth
+2128,PROUD,CLASSICAL MUSICIAN,retro,full bleed,6,False,generation_birth
+2129,proud,saxophonist,bold graphic,full bleed,2,True,generation_birth
+2130,CHILL,guitarist,vintage,scattered,2,True,generation_birth
+2131,NOSTALGIC,metalhead,retro,scattered,6,False,generation_birth
+2132,nostalgic,Vinyl Collector,vintage,full bleed,1,True,generation_birth
+2133,proud,metalhead,retro,full bleed,2,True,generation_birth
+2134,rebellious,Saxophonist,line art,scattered,5,True,generation_birth
+2135,Nostalgic,METALHEAD,LINE ART,centered stack,6,True,generation_birth
+2136,FUNNY,vinyl collector,line art,full bleed,4,False,generation_birth
+2137,funny,Country Fan,retro,badge,2,True,generation_birth
+2138,proud,producer,Distressed,full bleed,3,True,generation_birth
+2139,nostalgic,metalhead,watercolor,scattered,5,False,generation_birth
+2140,proud,drummer,vintage,scattered,3,True,generation_birth
+2141,PROUD,classical_musician,retro,full bleed,4,True,generation_birth
+2142,nostalgic,vinyl collector,bold graphic,badge,3,True,generation_birth
+2143,nostalgic,Drummer,VINTAGE,scattered,2,False,generation_birth
+2144,proud,country fan,line art,scattered,5,False,generation_birth
+2145,nostalgic,guitarist,retro,scattered,3,True,generation_birth
+2146,proud,CLASSICAL MUSICIAN,watercolor,full bleed,4,True,generation_birth
+2147,NOSTALGIC,guitarist,Retro,badge,2,False,generation_birth
+2148,CHILL,country fan,vintage,badge,6,True,generation_birth
+2149,proud,country fan,vintage,full bleed,2,True,generation_birth
+2150,rebellious,GUITARIST,distressed,centered stack,2,True,generation_birth
+2151,PROUD,classical musician,line art,centered stack,4,False,generation_birth
+2152,funny,country fan,vintage,badge,5,True,generation_birth
+2153,REBELLIOUS,guitarist,vintage,badge,4,False,generation_birth
+2154,proud,drummer,bold_graphic,scattered,2,False,generation_birth
+2155,FUNNY,drummer,retro,full bleed,4,True,generation_birth
+2156,rebellious,drummer,vintage,full bleed,4,True,generation_birth
+2157,nostalgic,drummer,line art,full bleed,4,True,generation_birth
+2158,nostalgic,guitarist,retro,badge,1,True,generation_birth
+2159,proud,CLASSICAL MUSICIAN,Retro,scattered,1,True,generation_birth
+2160,Chill,saxophonist,distressed,scattered,3,True,generation_birth
+2161,proud,vinyl collector,line art,badge,3,True,generation_birth
+2162,funny,country fan,distressed,full bleed,4,True,generation_birth
+2163,chill,saxophonist,distressed,badge,4,False,generation_birth
+2164,Chill,metalhead,vintage,centered stack,2,True,generation_birth
+2165,FUNNY,Vinyl Collector,watercolor,full bleed,3,True,generation_birth
+2166,proud,metalhead,vintage,full bleed,4,False,generation_birth
+2167,rebellious,guitarist,retro,scattered,4,True,generation_birth
+2168,rebellious,country fan,watercolor,scattered,5,True,generation_birth
+2169,chill,Producer,Distressed,scattered,4,True,generation_birth
+2170,proud,producer,distressed,badge,2,False,generation_birth
+2171,proud,COUNTRY FAN,WATERCOLOR,scattered,4,True,generation_birth
+2172,CHILL,metalhead,distressed,scattered,5,False,generation_birth
+2173,funny,drummer,Distressed,scattered,3,True,generation_birth
+2174,rebellious,GUITARIST,BOLD GRAPHIC,centered stack,4,True,generation_birth
+2175,Chill,metalhead,line art,badge,2,True,generation_birth
+2176,proud,saxophonist,line art,badge,2,True,generation_birth
+2177,CHILL,Classical Musician,vintage,scattered,2,False,generation_birth
+2178,Rebellious,classical musician,Vintage,full bleed,2,True,generation_birth
+2179,PROUD,METALHEAD,bold graphic,scattered,2,True,generation_birth
+2180,rebellious,Metalhead,line art,full bleed,2,False,generation_birth
+2181,REBELLIOUS,classical musician,RETRO,full bleed,3,True,generation_birth
+2182,chill,VINYL COLLECTOR,DISTRESSED,full bleed,6,True,generation_birth
+2183,funny,saxophonist,Distressed,badge,5,True,generation_birth
+2184,FUNNY,CLASSICAL MUSICIAN,vintage,centered stack,6,False,generation_birth
+2185,NOSTALGIC,vinyl collector,distressed,centered stack,4,True,generation_birth
+2186,funny,CLASSICAL MUSICIAN,Vintage,full bleed,4,True,generation_birth
+2187,NOSTALGIC,Guitarist,DISTRESSED,badge,4,True,generation_birth
+2188,funny,country_fan,LINE ART,full bleed,3,True,generation_birth
+2189,chill,drummer,distressed,full bleed,3,True,generation_birth
+2190,REBELLIOUS,Drummer,bold graphic,full bleed,3,True,generation_birth
+2191,funny,guitarist,watercolor,badge,6,True,generation_birth
+2192,nostalgic,guitarist,RETRO,centered stack,5,False,generation_birth
+2193,Nostalgic,producer,RETRO,full bleed,4,False,generation_birth
+2194,REBELLIOUS,Producer,vintage,badge,2,False,generation_birth
+2195,Funny,metalhead,DISTRESSED,badge,3,True,generation_birth
+2196,NOSTALGIC,Producer,vintage,centered stack,4,True,generation_birth
+2197,nostalgic,metalhead,bold graphic,scattered,4,True,generation_birth
+2198,funny,vinyl_collector,line art,centered stack,4,True,generation_birth
+2199,Funny,producer,line_art,full bleed,4,False,generation_birth
+2200,nostalgic,Vinyl Collector,LINE ART,centered stack,3,False,generation_birth
+2201,rebellious,vinyl collector,distressed,scattered,3,True,generation_birth
+2202,FUNNY,Metalhead,line_art,badge,2,True,generation_birth
+2203,rebellious,PRODUCER,BOLD GRAPHIC,badge,3,True,generation_birth
+2204,Chill,vinyl collector,WATERCOLOR,full bleed,5,True,generation_birth
+2205,proud,vinyl collector,Distressed,badge,3,True,generation_birth
+2206,Rebellious,VINYL COLLECTOR,bold_graphic,scattered,1,True,generation_birth
+2207,proud,guitarist,watercolor,scattered,4,True,generation_birth
+2208,funny,Producer,Line Art,full bleed,3,False,generation_birth
+2209,Rebellious,Saxophonist,distressed,badge,5,False,generation_birth
+2210,funny,producer,distressed,scattered,5,True,generation_birth
+2211,chill,metalhead,vintage,centered stack,5,True,generation_birth
+2212,rebellious,GUITARIST,bold graphic,centered stack,2,True,generation_birth
+2213,funny,GUITARIST,watercolor,centered stack,3,True,generation_birth
+2214,NOSTALGIC,DRUMMER,line art,full bleed,3,True,generation_birth
+2215,nostalgic,classical musician,Distressed,scattered,5,True,generation_birth
+2216,chill,METALHEAD,distressed,full bleed,6,True,generation_birth
+2217,nostalgic,drummer,Bold Graphic,full bleed,5,False,generation_birth
+2218,funny,saxophonist,distressed,badge,4,False,generation_birth
+2219,REBELLIOUS,METALHEAD,watercolor,centered stack,3,True,generation_birth
+2220,Nostalgic,Guitarist,distressed,badge,3,True,generation_birth
+2221,rebellious,guitarist,watercolor,full bleed,6,True,generation_birth
+2222,REBELLIOUS,metalhead,bold graphic,centered stack,3,False,generation_birth
+2223,proud,saxophonist,bold graphic,badge,3,False,generation_birth
+2224,proud,drummer,line art,badge,2,True,generation_birth
+2225,funny,CLASSICAL MUSICIAN,line art,badge,3,True,generation_birth
+2226,NOSTALGIC,guitarist,BOLD GRAPHIC,full bleed,3,False,generation_birth
+2227,nostalgic,vinyl_collector,retro,badge,1,True,generation_birth
+2228,rebellious,producer,bold graphic,full bleed,2,True,generation_birth
+2229,funny,country fan,retro,badge,2,True,generation_birth
+2230,chill,Metalhead,bold graphic,full bleed,3,False,generation_birth
+2231,nostalgic,guitarist,Line Art,badge,4,False,generation_birth
+2232,chill,producer,Bold Graphic,scattered,3,True,generation_birth
+2233,rebellious,producer,Bold Graphic,badge,3,True,generation_birth
+2234,FUNNY,Classical Musician,bold graphic,full bleed,5,True,generation_birth
+2235,funny,Producer,vintage,centered stack,1,True,generation_birth
+2236,Chill,producer,watercolor,centered stack,6,False,generation_birth
+2237,nostalgic,classical musician,distressed,full bleed,3,False,generation_birth
+2238,funny,drummer,VINTAGE,badge,2,False,generation_birth
+2239,nostalgic,vinyl_collector,bold graphic,badge,3,True,generation_birth
+2240,proud,guitarist,retro,badge,1,True,generation_birth
+2241,nostalgic,producer,LINE ART,badge,5,False,generation_birth
+2242,funny,classical musician,DISTRESSED,scattered,2,True,generation_birth
+2243,proud,saxophonist,watercolor,scattered,4,True,generation_birth
+2244,proud,metalhead,BOLD GRAPHIC,badge,2,True,generation_birth
+2245,Proud,producer,Line Art,badge,2,True,generation_birth
+2246,nostalgic,GUITARIST,line art,scattered,3,False,generation_birth
+2247,Proud,saxophonist,watercolor,centered stack,2,True,generation_birth
+2248,chill,metalhead,retro,badge,2,False,generation_birth
+2249,rebellious,saxophonist,vintage,full bleed,4,True,generation_birth
+2250,nostalgic,metalhead,watercolor,badge,4,False,generation_birth
+2251,funny,drummer,watercolor,scattered,3,False,generation_birth
+2252,NOSTALGIC,vinyl collector,Watercolor,full bleed,5,False,generation_birth
+2253,proud,Guitarist,retro,full bleed,6,True,generation_birth
+2254,rebellious,country fan,VINTAGE,full bleed,4,True,generation_birth
+2255,rebellious,Metalhead,bold_graphic,centered stack,6,False,generation_birth
+2256,chill,drummer,distressed,badge,5,False,generation_birth
+2257,Proud,COUNTRY FAN,distressed,badge,5,False,generation_birth
+2258,proud,producer,watercolor,full bleed,4,True,generation_birth
+2259,rebellious,CLASSICAL MUSICIAN,line_art,full bleed,1,True,generation_birth
+2260,funny,vinyl collector,retro,centered stack,4,True,generation_birth
+2261,Rebellious,guitarist,LINE ART,full bleed,1,False,generation_birth
+2262,funny,VINYL COLLECTOR,RETRO,badge,2,True,generation_birth
+2263,Funny,COUNTRY FAN,bold graphic,full bleed,5,True,generation_birth
+2264,REBELLIOUS,drummer,RETRO,scattered,6,False,generation_birth
+2265,chill,drummer,Retro,scattered,3,True,generation_birth
+2266,PROUD,country_fan,Distressed,scattered,3,True,generation_birth
+2267,funny,drummer,watercolor,full bleed,4,True,generation_birth
+2268,funny,Guitarist,distressed,full bleed,4,True,generation_birth
+2269,PROUD,producer,watercolor,scattered,4,True,generation_birth
+2270,proud,VINYL COLLECTOR,vintage,full bleed,6,True,generation_birth
+2271,CHILL,Guitarist,distressed,full bleed,4,True,generation_birth
+2272,nostalgic,Country Fan,Bold Graphic,scattered,2,False,generation_birth
+2273,proud,country fan,retro,badge,1,False,generation_birth
+2274,proud,Producer,retro,centered stack,5,True,generation_birth
+2275,nostalgic,producer,retro,centered stack,3,False,generation_birth
+2276,rebellious,drummer,VINTAGE,scattered,3,False,generation_birth
+2277,funny,METALHEAD,vintage,full bleed,3,False,generation_birth
+2278,proud,SAXOPHONIST,RETRO,centered stack,3,True,generation_birth
+2279,proud,Country Fan,line art,centered stack,3,True,generation_birth
+2280,funny,vinyl collector,vintage,full bleed,4,False,generation_birth
+2281,funny,PRODUCER,line art,scattered,3,True,generation_birth
+2282,chill,VINYL COLLECTOR,Line Art,centered stack,3,False,generation_birth
+2283,funny,saxophonist,distressed,scattered,3,True,generation_birth
+2284,Chill,producer,bold graphic,centered stack,2,True,generation_birth
+2285,rebellious,drummer,bold graphic,scattered,1,True,generation_birth
+2286,funny,guitarist,retro,centered stack,3,True,generation_birth
+2287,CHILL,producer,watercolor,badge,5,True,generation_birth
+2288,funny,CLASSICAL MUSICIAN,line art,scattered,3,True,generation_birth
+2289,funny,Drummer,distressed,badge,3,False,generation_birth
+2290,chill,producer,Bold Graphic,badge,1,True,generation_birth
+2291,rebellious,country_fan,retro,badge,2,True,generation_birth
+2292,Funny,Vinyl Collector,bold graphic,centered stack,6,True,generation_birth
+2293,rebellious,Producer,retro,centered stack,6,True,generation_birth
+2294,funny,metalhead,line art,scattered,3,True,generation_birth
+2295,rebellious,producer,distressed,scattered,4,True,generation_birth
+2296,nostalgic,saxophonist,VINTAGE,badge,2,True,generation_birth
+2297,chill,producer,vintage,scattered,3,True,generation_birth
+2298,proud,PRODUCER,RETRO,full bleed,2,False,generation_birth
+2299,FUNNY,producer,bold graphic,badge,1,True,generation_birth
+2300,funny,classical musician,BOLD GRAPHIC,centered stack,6,False,generation_birth
+2301,REBELLIOUS,Producer,line_art,scattered,3,True,generation_birth
+2302,proud,saxophonist,vintage,full bleed,3,False,generation_birth
+2303,Funny,country fan,vintage,full bleed,1,True,generation_birth
+2304,rebellious,classical musician,line art,scattered,4,False,generation_birth
+2305,proud,vinyl collector,DISTRESSED,centered stack,2,False,generation_birth
+2306,Nostalgic,country fan,watercolor,full bleed,1,True,generation_birth
+2307,rebellious,guitarist,distressed,centered stack,3,False,generation_birth
+2308,nostalgic,METALHEAD,VINTAGE,badge,3,False,generation_birth
+2309,proud,guitarist,bold graphic,full bleed,6,True,generation_birth
+2310,funny,Guitarist,watercolor,centered stack,5,True,generation_birth
+2311,Proud,classical musician,Line Art,badge,5,True,generation_birth
+2312,funny,classical musician,Bold Graphic,centered stack,2,True,generation_birth
+2313,Rebellious,PRODUCER,vintage,badge,6,True,generation_birth
+2314,Chill,vinyl_collector,bold graphic,centered stack,3,True,generation_birth
+2315,NOSTALGIC,drummer,Retro,full bleed,4,False,generation_birth
+2316,proud,guitarist,line art,full bleed,3,True,generation_birth
+2317,rebellious,COUNTRY FAN,vintage,badge,2,False,generation_birth
+2318,chill,guitarist,line art,full bleed,4,False,generation_birth
+2319,nostalgic,producer,bold_graphic,centered stack,5,False,generation_birth
+2320,Funny,vinyl collector,bold graphic,badge,4,True,generation_birth
+2321,nostalgic,classical_musician,Retro,full bleed,5,True,generation_birth
+2322,Chill,saxophonist,watercolor,scattered,3,False,generation_birth
+2323,rebellious,guitarist,Retro,centered stack,5,True,generation_birth
+2324,Rebellious,country fan,distressed,badge,4,False,generation_birth
+2325,chill,Classical Musician,watercolor,scattered,5,True,generation_birth
+2326,nostalgic,country fan,bold graphic,full bleed,6,True,generation_birth
+2327,PROUD,Producer,RETRO,centered stack,1,False,generation_birth
+2328,funny,metalhead,Distressed,full bleed,3,True,generation_birth
+2329,REBELLIOUS,country_fan,vintage,scattered,3,False,generation_birth
+2330,nostalgic,Classical Musician,Retro,badge,4,True,generation_birth
+2331,nostalgic,vinyl collector,vintage,badge,3,True,generation_birth
+2332,funny,Saxophonist,retro,centered stack,6,True,generation_birth
+2333,nostalgic,guitarist,vintage,centered stack,3,True,generation_birth
+2334,NOSTALGIC,drummer,watercolor,full bleed,5,True,generation_birth
+2335,rebellious,guitarist,vintage,centered stack,5,True,generation_birth
+2336,chill,classical musician,bold graphic,full bleed,5,True,generation_birth
+2337,proud,VINYL COLLECTOR,retro,scattered,3,True,generation_birth
+2338,Proud,Vinyl Collector,distressed,centered stack,3,False,generation_birth
+2339,FUNNY,SAXOPHONIST,Line Art,centered stack,5,True,generation_birth
+2340,chill,classical musician,retro,full bleed,3,True,generation_birth
+2341,proud,Metalhead,line art,centered stack,4,False,generation_birth
+2342,funny,GUITARIST,WATERCOLOR,centered stack,4,True,generation_birth
+2343,proud,METALHEAD,line art,centered stack,4,False,generation_birth
+2344,proud,classical musician,DISTRESSED,full bleed,2,True,generation_birth
+2345,REBELLIOUS,metalhead,line art,badge,3,True,generation_birth
+2346,nostalgic,saxophonist,line art,centered stack,2,False,generation_birth
+2347,funny,saxophonist,distressed,centered stack,3,False,generation_birth
+2348,Chill,VINYL COLLECTOR,line art,centered stack,2,False,generation_birth
+2349,funny,drummer,bold graphic,full bleed,1,True,generation_birth
+2350,Funny,PRODUCER,Line Art,centered stack,3,True,generation_birth
+2351,chill,classical musician,BOLD GRAPHIC,full bleed,3,True,generation_birth
+2352,funny,vinyl collector,RETRO,centered stack,3,False,generation_birth
+2353,proud,classical musician,vintage,centered stack,2,True,generation_birth
+2354,Funny,producer,Bold Graphic,full bleed,2,True,generation_birth
+2355,proud,vinyl collector,Retro,centered stack,5,True,generation_birth
+2356,proud,classical musician,Vintage,badge,2,False,generation_birth
+2357,proud,SAXOPHONIST,LINE ART,scattered,2,False,generation_birth
+2358,proud,classical_musician,line art,scattered,5,True,generation_birth
+2359,nostalgic,Classical Musician,retro,centered stack,3,True,generation_birth
+2360,chill,producer,retro,badge,2,True,generation_birth
+2361,REBELLIOUS,PRODUCER,bold_graphic,full bleed,2,True,generation_birth
+2362,nostalgic,GUITARIST,WATERCOLOR,badge,2,True,generation_birth
+2363,funny,Classical Musician,BOLD GRAPHIC,centered stack,5,True,generation_birth
+2364,REBELLIOUS,saxophonist,bold graphic,full bleed,2,True,generation_birth
+2365,Funny,guitarist,VINTAGE,full bleed,4,True,generation_birth
+2366,funny,producer,bold graphic,full bleed,1,True,generation_birth
+2367,chill,COUNTRY FAN,vintage,full bleed,5,False,generation_birth
+2368,chill,classical_musician,vintage,full bleed,3,False,generation_birth
+2369,proud,Vinyl Collector,retro,badge,4,True,generation_birth
+2370,chill,Guitarist,retro,scattered,6,True,generation_birth
+2371,proud,classical musician,retro,full bleed,1,False,generation_birth
+2372,NOSTALGIC,VINYL COLLECTOR,line_art,centered stack,6,False,generation_birth
+2373,Nostalgic,drummer,line art,full bleed,3,True,generation_birth
+2374,chill,CLASSICAL MUSICIAN,distressed,badge,5,True,generation_birth
+2375,funny,classical musician,VINTAGE,centered stack,3,True,generation_birth
+2376,nostalgic,Producer,distressed,scattered,3,True,generation_birth
+2377,CHILL,classical_musician,watercolor,full bleed,4,False,generation_birth
+2378,funny,saxophonist,Vintage,full bleed,5,True,generation_birth
+2379,REBELLIOUS,Classical Musician,vintage,scattered,5,True,generation_birth
+2380,rebellious,metalhead,vintage,badge,4,True,generation_birth
+2381,rebellious,saxophonist,vintage,scattered,4,False,generation_birth
+2382,proud,producer,DISTRESSED,centered stack,6,False,generation_birth
+2383,Chill,guitarist,DISTRESSED,centered stack,4,True,generation_birth
+2384,Proud,classical musician,Distressed,scattered,2,True,generation_birth
+2385,PROUD,metalhead,distressed,centered stack,5,True,generation_birth
+2386,chill,country fan,Vintage,badge,2,False,generation_birth
+2387,proud,Metalhead,watercolor,full bleed,2,True,generation_birth
+2388,funny,classical musician,bold graphic,full bleed,4,True,generation_birth
+2389,rebellious,country fan,watercolor,badge,5,True,generation_birth
+2390,Funny,guitarist,retro,badge,5,True,generation_birth
+2391,FUNNY,metalhead,watercolor,full bleed,3,True,generation_birth
+2392,PROUD,Metalhead,distressed,full bleed,4,False,generation_birth
+2393,nostalgic,classical_musician,DISTRESSED,centered stack,1,True,generation_birth
+2394,nostalgic,COUNTRY FAN,WATERCOLOR,centered stack,4,True,generation_birth
+2395,proud,SAXOPHONIST,WATERCOLOR,badge,3,False,generation_birth
+2396,chill,Country Fan,DISTRESSED,scattered,5,False,generation_birth
+2397,chill,classical musician,LINE ART,scattered,4,True,generation_birth
+2398,chill,Guitarist,watercolor,badge,3,True,generation_birth
+2399,FUNNY,Vinyl Collector,retro,scattered,4,True,generation_birth
+2400,nostalgic,Country Fan,vintage,centered stack,3,False,generation_birth
+2401,proud,DRUMMER,Vintage,centered stack,4,True,generation_birth
+2402,rebellious,Drummer,Watercolor,scattered,2,True,generation_birth
+2403,funny,GUITARIST,Retro,badge,2,False,generation_birth
+2404,Proud,vinyl collector,vintage,full bleed,3,False,generation_birth
+2405,proud,vinyl collector,BOLD GRAPHIC,full bleed,5,False,generation_birth
+2406,chill,producer,retro,centered stack,4,False,generation_birth
+2407,nostalgic,vinyl_collector,bold graphic,full bleed,2,True,generation_birth
+2408,CHILL,metalhead,retro,full bleed,5,False,generation_birth
+2409,chill,Metalhead,Vintage,full bleed,2,True,generation_birth
+2410,funny,classical musician,retro,scattered,4,True,generation_birth
+2411,nostalgic,saxophonist,bold graphic,scattered,3,True,generation_birth
+2412,REBELLIOUS,guitarist,bold graphic,centered stack,2,True,generation_birth
+2413,nostalgic,country fan,bold_graphic,centered stack,4,False,generation_birth
+2414,nostalgic,drummer,WATERCOLOR,badge,6,True,generation_birth
+2415,chill,saxophonist,vintage,full bleed,5,True,generation_birth
+2416,chill,metalhead,Bold Graphic,full bleed,4,True,generation_birth
+2417,chill,Classical Musician,line art,scattered,4,True,generation_birth
+2418,NOSTALGIC,VINYL COLLECTOR,watercolor,badge,2,True,generation_birth
+2419,nostalgic,Vinyl Collector,retro,badge,4,False,generation_birth
+2420,nostalgic,classical musician,BOLD GRAPHIC,badge,2,True,generation_birth
+2421,funny,saxophonist,distressed,badge,6,True,generation_birth
+2422,rebellious,country fan,line art,badge,2,False,generation_birth
+2423,funny,saxophonist,BOLD GRAPHIC,scattered,5,True,generation_birth
+2424,chill,drummer,retro,full bleed,2,True,generation_birth
+2425,Rebellious,DRUMMER,LINE ART,badge,2,False,generation_birth
+2426,Nostalgic,metalhead,Bold Graphic,scattered,5,False,generation_birth
+2427,rebellious,metalhead,watercolor,badge,3,True,generation_birth
+2428,chill,guitarist,line_art,full bleed,3,True,generation_birth
+2429,PROUD,drummer,watercolor,badge,5,False,generation_birth
+2430,nostalgic,vinyl_collector,bold graphic,scattered,4,True,generation_birth
+2431,rebellious,country fan,bold graphic,full bleed,5,False,generation_birth
+2432,CHILL,classical musician,watercolor,scattered,4,True,generation_birth
+2433,rebellious,guitarist,Line Art,badge,5,False,generation_birth
+2434,FUNNY,classical musician,WATERCOLOR,full bleed,2,False,generation_birth
+2435,proud,guitarist,vintage,centered stack,2,True,generation_birth
+2436,chill,Country Fan,vintage,centered stack,3,True,generation_birth
+2437,rebellious,producer,distressed,scattered,3,True,generation_birth
+2438,funny,saxophonist,Bold Graphic,scattered,2,True,generation_birth
+2439,rebellious,GUITARIST,distressed,full bleed,6,True,generation_birth
+2440,REBELLIOUS,country fan,VINTAGE,full bleed,5,True,generation_birth
+2441,FUNNY,producer,vintage,scattered,4,False,generation_birth
+2442,nostalgic,Metalhead,bold graphic,full bleed,6,False,generation_birth
+2443,REBELLIOUS,Drummer,Vintage,centered stack,5,True,generation_birth
+2444,nostalgic,vinyl_collector,retro,scattered,4,True,generation_birth
+2445,PROUD,Producer,line art,badge,4,True,generation_birth
+2446,funny,COUNTRY FAN,bold graphic,full bleed,6,True,generation_birth
+2447,nostalgic,classical musician,retro,scattered,2,True,generation_birth
+2448,proud,classical musician,watercolor,full bleed,1,False,generation_birth
+2449,PROUD,GUITARIST,bold graphic,scattered,5,False,generation_birth
+2450,Funny,guitarist,Vintage,centered stack,2,True,generation_birth
+2451,Nostalgic,Drummer,retro,centered stack,4,True,generation_birth
+2452,FUNNY,metalhead,watercolor,scattered,4,True,generation_birth
+2453,funny,Guitarist,line art,badge,5,False,generation_birth
+2454,chill,Vinyl Collector,BOLD GRAPHIC,full bleed,3,True,generation_birth
+2455,funny,drummer,vintage,full bleed,2,True,generation_birth
+2456,Nostalgic,producer,distressed,centered stack,5,True,generation_birth
+2457,nostalgic,GUITARIST,RETRO,badge,1,True,generation_birth
+2458,chill,drummer,vintage,full bleed,6,True,generation_birth
+2459,nostalgic,vinyl_collector,distressed,centered stack,2,True,generation_birth
+2460,funny,country fan,distressed,centered stack,5,False,generation_birth
+2461,Rebellious,drummer,WATERCOLOR,full bleed,4,True,generation_birth
+2462,rebellious,saxophonist,Watercolor,full bleed,3,True,generation_birth
+2463,funny,Classical Musician,bold graphic,full bleed,2,True,generation_birth
+2464,FUNNY,CLASSICAL MUSICIAN,BOLD GRAPHIC,full bleed,4,True,generation_birth
+2465,proud,METALHEAD,vintage,badge,4,False,generation_birth
+2466,rebellious,drummer,bold graphic,scattered,4,True,generation_birth
+2467,Proud,country fan,distressed,centered stack,2,True,generation_birth
+2468,FUNNY,saxophonist,retro,scattered,6,False,generation_birth
+2469,nostalgic,Classical Musician,Watercolor,full bleed,1,True,generation_birth
+2470,Proud,metalhead,distressed,badge,2,True,generation_birth
+2471,NOSTALGIC,metalhead,retro,scattered,5,False,generation_birth
+2472,nostalgic,metalhead,watercolor,full bleed,2,True,generation_birth
+2473,proud,SAXOPHONIST,watercolor,centered stack,4,True,generation_birth
+2474,proud,producer,distressed,centered stack,3,True,generation_birth
+2475,nostalgic,saxophonist,Bold Graphic,scattered,3,True,generation_birth
+2476,chill,drummer,Bold Graphic,centered stack,6,False,generation_birth
+2477,Rebellious,producer,watercolor,full bleed,5,False,generation_birth
+2478,REBELLIOUS,guitarist,vintage,centered stack,3,True,generation_birth
+2479,proud,guitarist,watercolor,centered stack,2,True,generation_birth
+2480,rebellious,drummer,Vintage,scattered,4,True,generation_birth
+2481,funny,metalhead,distressed,badge,5,True,generation_birth
+2482,funny,Metalhead,vintage,full bleed,4,False,generation_birth
+2483,Chill,guitarist,distressed,scattered,6,True,generation_birth
+2484,PROUD,saxophonist,line_art,scattered,5,False,generation_birth
+2485,PROUD,Guitarist,LINE ART,full bleed,5,True,generation_birth
+2486,funny,country fan,WATERCOLOR,centered stack,5,False,generation_birth
+2487,Proud,classical musician,Distressed,full bleed,1,True,generation_birth
+2488,rebellious,CLASSICAL MUSICIAN,bold graphic,scattered,3,True,generation_birth
+2489,NOSTALGIC,Producer,vintage,badge,2,True,generation_birth
+2490,proud,METALHEAD,line_art,centered stack,2,True,generation_birth
+2491,nostalgic,Metalhead,distressed,centered stack,2,True,generation_birth
+2492,proud,country fan,BOLD GRAPHIC,scattered,5,True,generation_birth
+2493,nostalgic,CLASSICAL MUSICIAN,vintage,full bleed,3,True,generation_birth
+2494,chill,METALHEAD,RETRO,badge,5,True,generation_birth
+2495,CHILL,Metalhead,retro,centered stack,4,True,generation_birth
+2496,proud,Producer,vintage,full bleed,2,True,generation_birth
+2497,CHILL,metalhead,retro,scattered,6,True,generation_birth
+2498,rebellious,country fan,Watercolor,centered stack,5,True,generation_birth
+2499,FUNNY,vinyl collector,bold_graphic,centered stack,3,True,generation_birth
+2500,nostalgic,Vinyl Collector,vintage,full bleed,5,True,generation_birth
+2501,proud,drummer,watercolor,full bleed,2,True,generation_birth
+2502,proud,metalhead,bold graphic,full bleed,5,True,generation_birth
+2503,chill,Vinyl Collector,LINE ART,badge,3,True,generation_birth
+2504,Nostalgic,metalhead,line art,full bleed,3,True,generation_birth
+2505,NOSTALGIC,METALHEAD,distressed,full bleed,2,True,generation_birth
+2506,rebellious,Classical Musician,retro,full bleed,3,False,generation_birth
+2507,rebellious,country fan,line art,scattered,3,True,generation_birth
+2508,proud,saxophonist,vintage,scattered,3,False,generation_birth
+2509,CHILL,guitarist,line art,full bleed,4,True,generation_birth
+2510,Funny,saxophonist,VINTAGE,scattered,4,True,generation_birth
+2511,PROUD,GUITARIST,retro,scattered,4,False,generation_birth
+2512,NOSTALGIC,Country Fan,Bold Graphic,centered stack,2,False,generation_birth
+2513,proud,CLASSICAL MUSICIAN,vintage,centered stack,5,False,generation_birth
+2514,chill,drummer,BOLD GRAPHIC,badge,3,False,generation_birth
+2515,rebellious,country_fan,Bold Graphic,scattered,3,True,generation_birth
+2516,proud,drummer,bold_graphic,full bleed,2,True,generation_birth
+2517,chill,Drummer,bold graphic,scattered,2,True,generation_birth
+2518,funny,saxophonist,LINE ART,full bleed,3,True,generation_birth
+2519,Chill,classical musician,retro,scattered,2,True,generation_birth
+2520,CHILL,guitarist,retro,scattered,4,True,generation_birth
+2521,chill,vinyl collector,Watercolor,centered stack,6,True,generation_birth
+2522,proud,classical musician,line art,full bleed,6,True,generation_birth
+2523,CHILL,producer,WATERCOLOR,scattered,2,True,generation_birth
+2524,FUNNY,Classical Musician,bold graphic,full bleed,2,True,generation_birth
+2525,Proud,drummer,retro,full bleed,2,True,generation_birth
+2526,rebellious,classical musician,WATERCOLOR,badge,2,True,generation_birth
+2527,Rebellious,producer,watercolor,full bleed,3,True,generation_birth
+2528,proud,drummer,vintage,badge,5,True,generation_birth
+2529,rebellious,Metalhead,WATERCOLOR,scattered,5,True,generation_birth
+2530,chill,country fan,VINTAGE,badge,2,True,generation_birth
+2531,REBELLIOUS,classical musician,line art,scattered,3,False,generation_birth
+2532,rebellious,producer,vintage,full bleed,5,True,generation_birth
+2533,chill,VINYL COLLECTOR,Watercolor,scattered,3,False,generation_birth
+2534,rebellious,metalhead,WATERCOLOR,centered stack,1,False,generation_birth
+2535,nostalgic,guitarist,watercolor,badge,4,False,generation_birth
+2536,Funny,vinyl collector,retro,badge,3,True,generation_birth
+2537,proud,COUNTRY FAN,watercolor,badge,4,False,generation_birth
+2538,Chill,metalhead,Line Art,full bleed,6,False,generation_birth
+2539,REBELLIOUS,metalhead,distressed,centered stack,5,True,generation_birth
+2540,Proud,drummer,BOLD GRAPHIC,scattered,3,True,generation_birth
+2541,nostalgic,country fan,watercolor,scattered,1,False,generation_birth
+2542,PROUD,vinyl collector,watercolor,centered stack,6,False,generation_birth
+2543,rebellious,country fan,retro,centered stack,4,True,generation_birth
+2544,proud,VINYL COLLECTOR,line art,badge,5,True,generation_birth
+2545,CHILL,Saxophonist,watercolor,badge,6,True,generation_birth
+2546,nostalgic,metalhead,Line Art,full bleed,2,False,generation_birth
+2547,proud,DRUMMER,VINTAGE,full bleed,4,True,generation_birth
+2548,funny,drummer,distressed,centered stack,2,True,generation_birth
+2549,REBELLIOUS,guitarist,distressed,scattered,4,True,generation_birth
+2550,chill,DRUMMER,VINTAGE,scattered,5,True,generation_birth
+2551,funny,drummer,watercolor,full bleed,5,True,generation_birth
+2552,FUNNY,drummer,DISTRESSED,badge,3,True,generation_birth
+2553,chill,PRODUCER,retro,full bleed,3,True,generation_birth
+2554,proud,producer,vintage,full bleed,1,False,generation_birth
+2555,NOSTALGIC,guitarist,watercolor,badge,2,False,generation_birth
+2556,chill,CLASSICAL MUSICIAN,vintage,centered stack,5,True,generation_birth
+2557,chill,GUITARIST,vintage,scattered,5,False,generation_birth
+2558,chill,Saxophonist,line art,full bleed,3,True,generation_birth
+2559,nostalgic,vinyl collector,WATERCOLOR,full bleed,5,True,generation_birth
+2560,chill,vinyl collector,LINE ART,centered stack,1,False,generation_birth
+2561,proud,metalhead,bold_graphic,badge,2,True,generation_birth
+2562,Funny,classical musician,line art,full bleed,2,True,generation_birth
+2563,NOSTALGIC,COUNTRY FAN,Retro,badge,6,True,generation_birth
+2564,NOSTALGIC,Guitarist,distressed,badge,5,True,generation_birth
+2565,proud,VINYL COLLECTOR,LINE ART,badge,4,False,generation_birth
+2566,REBELLIOUS,producer,vintage,scattered,3,True,generation_birth
+2567,funny,metalhead,distressed,badge,4,True,generation_birth
+2568,nostalgic,metalhead,bold graphic,centered stack,6,True,generation_birth
+2569,CHILL,GUITARIST,Vintage,full bleed,2,False,generation_birth
+2570,PROUD,classical_musician,retro,badge,1,True,generation_birth
+2571,rebellious,guitarist,bold_graphic,scattered,2,False,generation_birth
+2572,proud,producer,WATERCOLOR,full bleed,3,True,generation_birth
+2573,proud,drummer,line art,badge,2,True,generation_birth
+2574,CHILL,Classical Musician,watercolor,scattered,3,True,generation_birth
+2575,rebellious,DRUMMER,distressed,centered stack,5,True,generation_birth
+2576,chill,Drummer,line art,centered stack,2,True,generation_birth
+2577,rebellious,producer,bold graphic,scattered,2,True,generation_birth
+2578,Chill,drummer,WATERCOLOR,badge,3,True,generation_birth
+2579,CHILL,producer,retro,centered stack,6,False,generation_birth
+2580,proud,Vinyl Collector,Bold Graphic,badge,2,True,generation_birth
+2581,PROUD,Producer,Distressed,full bleed,2,True,generation_birth
+2582,rebellious,guitarist,Line Art,centered stack,3,True,generation_birth
+2583,nostalgic,saxophonist,vintage,badge,5,True,generation_birth
+2584,rebellious,drummer,WATERCOLOR,full bleed,3,True,generation_birth
+2585,Proud,METALHEAD,distressed,scattered,4,True,generation_birth
+2586,nostalgic,vinyl collector,line art,centered stack,3,True,generation_birth
+2587,nostalgic,DRUMMER,WATERCOLOR,scattered,2,True,generation_birth
+2588,Chill,vinyl collector,watercolor,full bleed,3,False,generation_birth
+2589,Proud,Classical Musician,watercolor,full bleed,4,True,generation_birth
+2590,Funny,METALHEAD,Bold Graphic,full bleed,3,True,generation_birth
+2591,chill,country fan,bold graphic,centered stack,2,False,generation_birth
+2592,rebellious,producer,line_art,scattered,4,True,generation_birth
+2593,rebellious,Drummer,bold graphic,centered stack,5,False,generation_birth
+2594,chill,country_fan,retro,full bleed,6,False,generation_birth
+2595,rebellious,country fan,Distressed,centered stack,2,False,generation_birth
+2596,chill,Classical Musician,LINE ART,scattered,2,True,generation_birth
+2597,NOSTALGIC,saxophonist,line art,centered stack,3,False,generation_birth
+2598,rebellious,metalhead,DISTRESSED,centered stack,2,True,generation_birth
+2599,chill,COUNTRY FAN,watercolor,badge,1,True,generation_birth
+2600,Proud,SAXOPHONIST,vintage,centered stack,6,True,generation_birth
+2601,nostalgic,Classical Musician,vintage,centered stack,1,False,generation_birth
+2602,proud,SAXOPHONIST,VINTAGE,badge,3,False,generation_birth
+2603,funny,Metalhead,retro,badge,3,False,generation_birth
+2604,nostalgic,drummer,vintage,badge,3,False,generation_birth
+2605,rebellious,guitarist,retro,scattered,2,True,generation_birth
+2606,CHILL,Country Fan,distressed,badge,4,True,generation_birth
+2607,REBELLIOUS,guitarist,retro,badge,4,True,generation_birth
+2608,rebellious,Classical Musician,Distressed,full bleed,5,True,generation_birth
+2609,rebellious,Drummer,line art,badge,3,True,generation_birth
+2610,Chill,metalhead,vintage,scattered,4,False,generation_birth
+2611,FUNNY,classical musician,LINE ART,centered stack,2,True,generation_birth
+2612,nostalgic,producer,RETRO,full bleed,2,True,generation_birth
+2613,nostalgic,METALHEAD,Distressed,full bleed,3,False,generation_birth
+2614,Funny,country fan,retro,full bleed,3,False,generation_birth
+2615,funny,vinyl collector,Distressed,badge,1,False,generation_birth
+2616,proud,DRUMMER,bold graphic,centered stack,5,True,generation_birth
+2617,Chill,PRODUCER,LINE ART,badge,4,True,generation_birth
+2618,proud,drummer,line art,centered stack,3,True,generation_birth
+2619,Rebellious,drummer,Retro,full bleed,3,True,generation_birth
+2620,NOSTALGIC,CLASSICAL MUSICIAN,Distressed,full bleed,3,False,generation_birth
+2621,PROUD,drummer,distressed,scattered,2,False,generation_birth
+2622,rebellious,vinyl_collector,distressed,badge,1,False,generation_birth
+2623,funny,classical musician,Bold Graphic,full bleed,3,True,generation_birth
+2624,funny,metalhead,VINTAGE,centered stack,3,True,generation_birth
+2625,chill,drummer,vintage,full bleed,4,True,generation_birth
+2626,proud,VINYL COLLECTOR,Distressed,centered stack,5,False,generation_birth
+2627,chill,country fan,vintage,centered stack,2,True,generation_birth
+2628,chill,Vinyl Collector,RETRO,scattered,6,False,generation_birth
+2629,rebellious,drummer,vintage,badge,6,True,generation_birth
+2630,funny,drummer,WATERCOLOR,badge,3,False,generation_birth
+2631,chill,metalhead,distressed,centered stack,1,False,generation_birth
+2632,proud,saxophonist,RETRO,badge,5,True,generation_birth
+2633,Chill,Producer,vintage,badge,6,False,generation_birth
+2634,Funny,drummer,distressed,scattered,2,True,generation_birth
+2635,nostalgic,saxophonist,vintage,scattered,3,True,generation_birth
+2636,funny,GUITARIST,vintage,centered stack,4,False,generation_birth
+2637,rebellious,METALHEAD,vintage,scattered,3,False,generation_birth
+2638,Chill,saxophonist,BOLD GRAPHIC,centered stack,2,True,generation_birth
+2639,NOSTALGIC,VINYL COLLECTOR,bold graphic,badge,4,True,generation_birth
+2640,proud,Producer,watercolor,full bleed,4,False,generation_birth
+2641,proud,METALHEAD,retro,full bleed,3,False,generation_birth
+2642,rebellious,classical musician,Line Art,badge,2,True,generation_birth
+2643,proud,drummer,RETRO,scattered,1,True,generation_birth
+2644,Rebellious,METALHEAD,bold_graphic,badge,3,True,generation_birth
+2645,nostalgic,COUNTRY FAN,watercolor,badge,5,False,generation_birth
+2646,rebellious,DRUMMER,distressed,full bleed,6,True,generation_birth
+2647,rebellious,VINYL COLLECTOR,Line Art,scattered,3,True,generation_birth
+2648,nostalgic,SAXOPHONIST,retro,scattered,3,False,generation_birth
+2649,FUNNY,guitarist,Vintage,full bleed,5,True,generation_birth
+2650,Nostalgic,saxophonist,Distressed,full bleed,3,True,generation_birth
+2651,nostalgic,saxophonist,WATERCOLOR,scattered,4,True,generation_birth
+2652,chill,Classical Musician,vintage,full bleed,2,True,generation_birth
+2653,nostalgic,Drummer,Bold Graphic,scattered,3,True,generation_birth
+2654,nostalgic,Drummer,BOLD GRAPHIC,badge,4,True,generation_birth
+2655,rebellious,Vinyl Collector,vintage,full bleed,1,False,generation_birth
+2656,proud,country fan,Line Art,badge,5,False,generation_birth
+2657,funny,country fan,line art,full bleed,4,True,generation_birth
+2658,proud,country fan,bold graphic,centered stack,6,False,generation_birth
+2659,funny,metalhead,retro,centered stack,5,False,generation_birth
+2660,nostalgic,Vinyl Collector,line_art,centered stack,6,True,generation_birth
+2661,FUNNY,producer,Retro,badge,5,True,generation_birth
+2662,nostalgic,vinyl collector,LINE ART,badge,4,True,generation_birth
+2663,proud,classical musician,retro,badge,3,False,generation_birth
+2664,rebellious,producer,watercolor,scattered,3,True,generation_birth
+2665,chill,vinyl collector,vintage,scattered,3,False,generation_birth
+2666,CHILL,producer,watercolor,scattered,5,True,generation_birth
+2667,chill,saxophonist,Vintage,badge,3,True,generation_birth
+2668,proud,GUITARIST,distressed,scattered,3,False,generation_birth
+2669,funny,country fan,bold graphic,scattered,2,False,generation_birth
+2670,funny,metalhead,Retro,badge,6,True,generation_birth
+2671,Nostalgic,CLASSICAL MUSICIAN,distressed,centered stack,2,True,generation_birth
+2672,funny,drummer,bold graphic,badge,2,True,generation_birth
+2673,rebellious,country_fan,line art,full bleed,3,False,generation_birth
+2674,rebellious,SAXOPHONIST,bold_graphic,centered stack,3,True,generation_birth
+2675,NOSTALGIC,classical_musician,watercolor,scattered,4,True,generation_birth
+2676,Rebellious,metalhead,bold graphic,scattered,2,True,generation_birth
+2677,chill,producer,vintage,scattered,4,True,generation_birth
+2678,FUNNY,country fan,retro,badge,5,True,generation_birth
+2679,nostalgic,classical musician,vintage,full bleed,3,True,generation_birth
+2680,nostalgic,guitarist,LINE ART,scattered,3,True,generation_birth
+2681,funny,Drummer,watercolor,centered stack,2,False,generation_birth
+2682,nostalgic,guitarist,BOLD GRAPHIC,centered stack,6,True,generation_birth
+2683,Funny,guitarist,Bold Graphic,full bleed,2,False,generation_birth
+2684,FUNNY,vinyl_collector,watercolor,centered stack,3,True,generation_birth
+2685,CHILL,GUITARIST,line art,centered stack,3,True,generation_birth
+2686,REBELLIOUS,Country Fan,vintage,badge,4,True,generation_birth
+2687,funny,classical musician,bold graphic,full bleed,3,True,generation_birth
+2688,proud,country fan,bold graphic,centered stack,6,True,generation_birth
+2689,nostalgic,guitarist,BOLD GRAPHIC,full bleed,5,True,generation_birth
+2690,funny,metalhead,vintage,full bleed,4,True,generation_birth
+2691,chill,CLASSICAL MUSICIAN,bold graphic,centered stack,2,True,generation_birth
+2692,Nostalgic,guitarist,line art,full bleed,1,True,generation_birth
+2693,funny,country fan,watercolor,centered stack,3,True,generation_birth
+2694,CHILL,Saxophonist,BOLD GRAPHIC,badge,2,False,generation_birth
+2695,chill,Country Fan,vintage,full bleed,4,False,generation_birth
+2696,Proud,saxophonist,retro,full bleed,6,True,generation_birth
+2697,Chill,classical musician,watercolor,centered stack,6,False,generation_birth
+2698,proud,metalhead,retro,badge,6,False,generation_birth
+2699,chill,drummer,bold graphic,centered stack,5,True,generation_birth
+2700,nostalgic,vinyl collector,Watercolor,centered stack,5,False,generation_birth
+2701,proud,guitarist,retro,badge,5,False,generation_birth
+2702,NOSTALGIC,Country Fan,watercolor,badge,4,False,generation_birth
+2703,chill,saxophonist,line art,full bleed,6,False,generation_birth
+2704,rebellious,classical_musician,line art,badge,3,True,generation_birth
+2705,proud,classical musician,VINTAGE,centered stack,4,True,generation_birth
+2706,REBELLIOUS,producer,bold graphic,centered stack,1,False,generation_birth
+2707,REBELLIOUS,CLASSICAL MUSICIAN,watercolor,scattered,5,True,generation_birth
+2708,Rebellious,guitarist,vintage,centered stack,4,False,generation_birth
+2709,NOSTALGIC,guitarist,Retro,centered stack,5,True,generation_birth
+2710,funny,saxophonist,retro,badge,4,True,generation_birth
+2711,funny,drummer,retro,scattered,3,True,generation_birth
+2712,funny,drummer,VINTAGE,centered stack,3,True,generation_birth
+2713,nostalgic,Guitarist,retro,scattered,5,True,generation_birth
+2714,proud,vinyl_collector,BOLD GRAPHIC,centered stack,5,False,generation_birth
+2715,PROUD,PRODUCER,vintage,centered stack,3,True,generation_birth
+2716,chill,vinyl collector,DISTRESSED,badge,5,True,generation_birth
+2717,Nostalgic,METALHEAD,bold graphic,full bleed,4,True,generation_birth
+2718,PROUD,Guitarist,line art,centered stack,4,False,generation_birth
+2719,chill,saxophonist,bold_graphic,full bleed,5,False,generation_birth
+2720,nostalgic,vinyl collector,line art,badge,6,True,generation_birth
+2721,proud,classical musician,BOLD GRAPHIC,badge,4,False,generation_birth
+2722,Funny,metalhead,watercolor,scattered,4,False,generation_birth
+2723,rebellious,guitarist,retro,scattered,1,True,generation_birth
+2724,chill,Saxophonist,Bold Graphic,full bleed,3,False,generation_birth
+2725,funny,Metalhead,line art,scattered,1,True,generation_birth
+2726,proud,classical musician,bold graphic,scattered,5,True,generation_birth
+2727,Funny,Vinyl Collector,Watercolor,full bleed,4,True,generation_birth
+2728,funny,guitarist,line art,full bleed,3,True,generation_birth
+2729,REBELLIOUS,metalhead,bold graphic,full bleed,4,False,generation_birth
+2730,chill,vinyl_collector,BOLD GRAPHIC,full bleed,5,True,generation_birth
+2731,Nostalgic,vinyl collector,line art,scattered,6,True,generation_birth
+2732,PROUD,drummer,DISTRESSED,centered stack,5,True,generation_birth
+2733,PROUD,producer,distressed,badge,6,True,generation_birth
+2734,chill,producer,retro,centered stack,5,False,generation_birth
+2735,Chill,Vinyl Collector,vintage,scattered,5,True,generation_birth
+2736,funny,Guitarist,distressed,badge,6,True,generation_birth
+2737,chill,country_fan,LINE ART,badge,4,False,generation_birth
+2738,chill,classical musician,distressed,badge,4,True,generation_birth
+2739,PROUD,vinyl collector,Watercolor,badge,1,False,generation_birth
+2740,rebellious,Drummer,vintage,centered stack,4,False,generation_birth
+2741,chill,COUNTRY FAN,BOLD GRAPHIC,badge,4,False,generation_birth
+2742,Nostalgic,country_fan,retro,badge,4,True,generation_birth
+2743,proud,drummer,bold_graphic,centered stack,6,True,generation_birth
+2744,nostalgic,CLASSICAL MUSICIAN,vintage,badge,2,True,generation_birth
+2745,funny,classical_musician,line_art,full bleed,6,True,generation_birth
+2746,proud,guitarist,vintage,badge,4,True,generation_birth
+2747,REBELLIOUS,country fan,line art,full bleed,4,True,generation_birth
+2748,funny,vinyl_collector,distressed,scattered,5,False,generation_birth
+2749,funny,metalhead,Watercolor,scattered,2,True,generation_birth
+2750,proud,PRODUCER,retro,badge,2,True,generation_birth
+2751,Nostalgic,drummer,distressed,scattered,6,False,generation_birth
+2752,rebellious,saxophonist,vintage,full bleed,3,True,generation_birth
+2753,proud,vinyl_collector,distressed,centered stack,4,True,generation_birth
+2754,Rebellious,saxophonist,VINTAGE,scattered,4,True,generation_birth
+2755,Proud,Producer,watercolor,full bleed,6,False,generation_birth
+2756,nostalgic,classical musician,line art,centered stack,3,True,generation_birth
+2757,funny,vinyl collector,Vintage,badge,4,False,generation_birth
+2758,chill,metalhead,bold graphic,full bleed,5,True,generation_birth
+2759,chill,Saxophonist,watercolor,full bleed,4,True,generation_birth
+2760,Funny,PRODUCER,vintage,full bleed,5,True,generation_birth
+2761,PROUD,classical musician,DISTRESSED,badge,3,False,generation_birth
+2762,chill,saxophonist,line art,centered stack,2,True,generation_birth
+2763,chill,saxophonist,line art,scattered,3,True,generation_birth
+2764,rebellious,producer,LINE ART,badge,2,True,generation_birth
+2765,Proud,country_fan,line art,full bleed,2,False,generation_birth
+2766,Funny,classical musician,line art,full bleed,3,True,generation_birth
+2767,funny,country fan,retro,centered stack,6,True,generation_birth
+2768,funny,country fan,vintage,centered stack,6,True,generation_birth
+2769,proud,COUNTRY FAN,BOLD GRAPHIC,centered stack,2,True,generation_birth
+2770,nostalgic,vinyl_collector,bold graphic,badge,4,True,generation_birth
+2771,PROUD,drummer,retro,badge,1,False,generation_birth
+2772,proud,country fan,Retro,centered stack,3,True,generation_birth
+2773,nostalgic,drummer,Line Art,scattered,3,True,generation_birth
+2774,chill,vinyl collector,watercolor,scattered,3,True,generation_birth
+2775,nostalgic,Country Fan,watercolor,scattered,1,True,generation_birth
+2776,rebellious,classical musician,Retro,centered stack,3,True,generation_birth
+2777,proud,metalhead,Retro,centered stack,3,False,generation_birth
+2778,Rebellious,PRODUCER,watercolor,badge,5,False,generation_birth
+2779,Nostalgic,GUITARIST,vintage,badge,4,True,generation_birth
+2780,PROUD,Classical Musician,retro,badge,1,True,generation_birth
+2781,rebellious,country fan,watercolor,full bleed,2,True,generation_birth
+2782,nostalgic,guitarist,bold_graphic,scattered,2,True,generation_birth
+2783,proud,producer,distressed,scattered,4,True,generation_birth
+2784,CHILL,producer,retro,centered stack,6,True,generation_birth
+2785,nostalgic,vinyl_collector,Distressed,badge,5,True,generation_birth
+2786,nostalgic,country fan,retro,centered stack,4,True,generation_birth
+2787,nostalgic,metalhead,line art,full bleed,2,True,generation_birth
+2788,chill,Saxophonist,vintage,centered stack,3,True,generation_birth
+2789,rebellious,CLASSICAL MUSICIAN,watercolor,full bleed,6,True,generation_birth
+2790,nostalgic,CLASSICAL MUSICIAN,LINE ART,full bleed,6,True,generation_birth
+2791,funny,Guitarist,VINTAGE,full bleed,3,False,generation_birth
+2792,PROUD,country fan,vintage,scattered,2,True,generation_birth
+2793,proud,PRODUCER,watercolor,centered stack,4,False,generation_birth
+2794,proud,country fan,bold graphic,centered stack,5,True,generation_birth
+2795,CHILL,Saxophonist,vintage,centered stack,1,True,generation_birth
+2796,rebellious,country fan,vintage,centered stack,2,False,generation_birth
+2797,Rebellious,guitarist,retro,full bleed,4,True,generation_birth
+2798,rebellious,saxophonist,line_art,centered stack,2,True,generation_birth
+2799,chill,vinyl collector,watercolor,badge,2,True,generation_birth
+2800,nostalgic,Country Fan,DISTRESSED,badge,4,True,generation_birth
+2801,proud,Saxophonist,line_art,centered stack,3,True,generation_birth
+2802,rebellious,metalhead,retro,centered stack,6,True,generation_birth
+2803,rebellious,metalhead,Line Art,scattered,2,True,generation_birth
+2804,chill,Classical Musician,Line Art,centered stack,2,True,generation_birth
+2805,rebellious,guitarist,Line Art,full bleed,4,True,generation_birth
+2806,chill,Guitarist,retro,badge,3,True,generation_birth
+2807,NOSTALGIC,COUNTRY FAN,line art,full bleed,6,True,generation_birth
+2808,Nostalgic,METALHEAD,watercolor,full bleed,6,True,generation_birth
+2809,proud,Saxophonist,watercolor,centered stack,3,True,generation_birth
+2810,chill,metalhead,watercolor,full bleed,2,False,generation_birth
+2811,funny,classical musician,watercolor,centered stack,3,True,generation_birth
+2812,nostalgic,vinyl collector,distressed,centered stack,2,True,generation_birth
+2813,rebellious,guitarist,Retro,full bleed,5,True,generation_birth
+2814,funny,metalhead,distressed,centered stack,3,True,generation_birth
+2815,funny,PRODUCER,DISTRESSED,badge,2,True,generation_birth
+2816,rebellious,Country Fan,watercolor,full bleed,3,True,generation_birth
+2817,rebellious,saxophonist,vintage,scattered,1,True,generation_birth
+2818,proud,drummer,line art,badge,4,True,generation_birth
+2819,NOSTALGIC,producer,vintage,full bleed,2,True,generation_birth
+2820,CHILL,VINYL COLLECTOR,bold graphic,centered stack,2,True,generation_birth
+2821,REBELLIOUS,saxophonist,line art,full bleed,2,False,generation_birth
+2822,proud,classical musician,line_art,full bleed,5,True,generation_birth
+2823,funny,country fan,distressed,centered stack,5,True,generation_birth
+2824,Proud,producer,watercolor,centered stack,2,True,generation_birth
+2825,chill,metalhead,distressed,scattered,2,False,generation_birth
+2826,Proud,PRODUCER,watercolor,centered stack,4,False,generation_birth
+2827,nostalgic,classical musician,line_art,badge,3,False,generation_birth
+2828,chill,vinyl_collector,DISTRESSED,scattered,2,True,generation_birth
+2829,proud,drummer,vintage,scattered,5,False,generation_birth
+2830,funny,Producer,VINTAGE,badge,4,True,generation_birth
+2831,funny,CLASSICAL MUSICIAN,bold graphic,scattered,3,True,generation_birth
+2832,nostalgic,guitarist,BOLD GRAPHIC,scattered,4,True,generation_birth
+2833,nostalgic,Country Fan,retro,full bleed,2,True,generation_birth
+2834,proud,metalhead,BOLD GRAPHIC,badge,3,True,generation_birth
+2835,PROUD,guitarist,bold_graphic,full bleed,2,True,generation_birth
+2836,rebellious,vinyl collector,vintage,badge,3,True,generation_birth
+2837,proud,Saxophonist,line art,full bleed,4,False,generation_birth
+2838,Rebellious,metalhead,BOLD GRAPHIC,badge,1,True,generation_birth
+2839,nostalgic,METALHEAD,vintage,badge,3,True,generation_birth
+2840,proud,metalhead,line_art,full bleed,3,False,generation_birth
+2841,CHILL,drummer,vintage,scattered,6,False,generation_birth
+2842,nostalgic,guitarist,DISTRESSED,scattered,2,False,generation_birth
+2843,PROUD,producer,watercolor,scattered,4,True,generation_birth
+2844,FUNNY,metalhead,RETRO,scattered,2,True,generation_birth
+2845,rebellious,Drummer,Watercolor,centered stack,2,False,generation_birth
+2846,proud,producer,WATERCOLOR,badge,5,False,generation_birth
+2847,chill,drummer,watercolor,full bleed,4,True,generation_birth
+2848,chill,saxophonist,Watercolor,full bleed,3,True,generation_birth
+2849,nostalgic,CLASSICAL MUSICIAN,distressed,full bleed,4,True,generation_birth
+2850,funny,vinyl collector,Bold Graphic,scattered,3,True,generation_birth
+2851,proud,classical_musician,DISTRESSED,full bleed,3,True,generation_birth
+2852,Proud,metalhead,bold graphic,scattered,4,True,generation_birth
+2853,PROUD,classical musician,vintage,centered stack,4,False,generation_birth
+2854,chill,metalhead,watercolor,scattered,6,True,generation_birth
+2855,funny,producer,watercolor,badge,2,True,generation_birth
+2856,rebellious,METALHEAD,distressed,scattered,4,False,generation_birth
+2857,rebellious,SAXOPHONIST,Bold Graphic,full bleed,4,False,generation_birth
+2858,nostalgic,saxophonist,bold graphic,centered stack,4,True,generation_birth
+2859,funny,vinyl collector,line_art,full bleed,2,True,generation_birth
+2860,proud,metalhead,distressed,full bleed,2,True,generation_birth
+2861,rebellious,Saxophonist,bold graphic,full bleed,3,True,generation_birth
+2862,Funny,Drummer,bold graphic,badge,6,True,generation_birth
+2863,rebellious,Drummer,line art,scattered,3,True,generation_birth
+2864,funny,drummer,bold graphic,centered stack,4,False,generation_birth
+2865,funny,VINYL COLLECTOR,retro,full bleed,5,False,generation_birth
+2866,chill,classical musician,vintage,badge,4,True,generation_birth
+2867,chill,metalhead,WATERCOLOR,full bleed,2,True,generation_birth
+2868,proud,country fan,watercolor,full bleed,2,False,generation_birth
+2869,funny,Country Fan,RETRO,badge,1,True,generation_birth
+2870,chill,metalhead,Bold Graphic,centered stack,1,True,generation_birth
+2871,Proud,METALHEAD,RETRO,badge,3,False,generation_birth
+2872,nostalgic,country fan,bold graphic,badge,6,True,generation_birth
+2873,chill,METALHEAD,retro,centered stack,3,False,generation_birth
+2874,rebellious,VINYL COLLECTOR,watercolor,scattered,3,False,generation_birth
+2875,Proud,saxophonist,bold_graphic,centered stack,4,True,generation_birth
+2876,Proud,vinyl collector,BOLD GRAPHIC,badge,2,False,generation_birth
+2877,funny,classical_musician,distressed,badge,6,False,generation_birth
+2878,Rebellious,saxophonist,distressed,badge,3,True,generation_birth
+2879,REBELLIOUS,Producer,watercolor,badge,2,True,generation_birth
+2880,Funny,saxophonist,vintage,scattered,6,True,generation_birth
+2881,chill,producer,WATERCOLOR,centered stack,5,False,generation_birth
+2882,chill,producer,line art,centered stack,2,True,generation_birth
+2883,proud,country fan,bold graphic,scattered,2,True,generation_birth
+2884,funny,guitarist,retro,scattered,4,True,generation_birth
+2885,rebellious,drummer,bold graphic,badge,6,True,generation_birth
+2886,NOSTALGIC,country fan,vintage,full bleed,5,True,generation_birth
+2887,rebellious,metalhead,RETRO,scattered,3,True,generation_birth
+2888,FUNNY,guitarist,bold graphic,centered stack,3,True,generation_birth
+2889,nostalgic,drummer,bold graphic,badge,5,True,generation_birth
+2890,proud,metalhead,retro,badge,2,True,generation_birth
+2891,proud,drummer,line art,full bleed,4,True,generation_birth
+2892,proud,Country Fan,bold graphic,centered stack,5,True,generation_birth
+2893,proud,metalhead,distressed,badge,2,False,generation_birth
+2894,PROUD,producer,line art,badge,2,True,generation_birth
+2895,funny,saxophonist,vintage,centered stack,2,True,generation_birth
+2896,CHILL,guitarist,line art,scattered,2,True,generation_birth
+2897,chill,PRODUCER,watercolor,badge,2,False,generation_birth
+2898,chill,vinyl collector,LINE ART,centered stack,3,True,generation_birth
+2899,funny,classical musician,bold_graphic,badge,6,True,generation_birth
+2900,rebellious,vinyl collector,VINTAGE,full bleed,2,True,generation_birth
+2901,proud,producer,Line Art,badge,2,True,generation_birth
+2902,Rebellious,classical musician,vintage,full bleed,5,False,generation_birth
+2903,nostalgic,producer,distressed,full bleed,4,False,generation_birth
+2904,proud,saxophonist,retro,full bleed,3,True,generation_birth
+2905,funny,producer,distressed,scattered,2,True,generation_birth
+2906,chill,metalhead,WATERCOLOR,full bleed,2,False,generation_birth
+2907,rebellious,Country Fan,distressed,full bleed,4,True,generation_birth
+2908,funny,classical musician,line art,full bleed,2,True,generation_birth
+2909,chill,metalhead,distressed,full bleed,2,True,generation_birth
+2910,proud,vinyl collector,distressed,full bleed,5,True,generation_birth
+2911,proud,drummer,retro,centered stack,2,False,generation_birth
+2912,chill,Metalhead,LINE ART,centered stack,6,True,generation_birth
+2913,CHILL,SAXOPHONIST,bold graphic,full bleed,3,False,generation_birth
+2914,PROUD,COUNTRY FAN,line art,full bleed,3,True,generation_birth
+2915,proud,Saxophonist,bold graphic,full bleed,1,True,generation_birth
+2916,CHILL,drummer,WATERCOLOR,scattered,4,False,generation_birth
+2917,chill,guitarist,bold graphic,centered stack,5,False,generation_birth
+2918,rebellious,country fan,retro,scattered,6,True,generation_birth
+2919,proud,vinyl_collector,Bold Graphic,scattered,3,True,generation_birth
+2920,nostalgic,country fan,Line Art,centered stack,3,True,generation_birth
+2921,nostalgic,VINYL COLLECTOR,vintage,full bleed,3,True,generation_birth
+2922,nostalgic,Guitarist,Retro,centered stack,3,True,generation_birth
+2923,rebellious,guitarist,VINTAGE,badge,3,True,generation_birth
+2924,nostalgic,drummer,line art,scattered,3,True,generation_birth
+2925,nostalgic,vinyl collector,bold graphic,scattered,3,True,generation_birth
+2926,funny,saxophonist,retro,badge,4,True,generation_birth
+2927,Chill,metalhead,DISTRESSED,centered stack,1,True,generation_birth
+2928,nostalgic,GUITARIST,distressed,scattered,4,False,generation_birth
+2929,funny,vinyl collector,line art,centered stack,2,True,generation_birth
+2930,CHILL,country_fan,Retro,badge,3,True,generation_birth
+2931,proud,GUITARIST,retro,full bleed,3,True,generation_birth
+2932,PROUD,classical musician,watercolor,full bleed,3,True,generation_birth
+2933,nostalgic,VINYL COLLECTOR,vintage,badge,3,True,generation_birth
+2934,nostalgic,saxophonist,bold graphic,centered stack,6,True,generation_birth
+2935,rebellious,classical musician,retro,badge,3,True,generation_birth
+2936,Funny,producer,watercolor,centered stack,4,True,generation_birth
+2937,funny,producer,watercolor,badge,4,True,generation_birth
+2938,rebellious,classical musician,retro,centered stack,2,True,generation_birth
+2939,nostalgic,guitarist,distressed,badge,4,True,generation_birth
+2940,funny,Metalhead,Watercolor,scattered,4,True,generation_birth
+2941,Chill,Guitarist,watercolor,badge,3,True,generation_birth
+2942,nostalgic,classical musician,retro,centered stack,4,False,generation_birth
+2943,nostalgic,saxophonist,VINTAGE,full bleed,2,True,generation_birth
+2944,PROUD,Producer,RETRO,badge,4,False,generation_birth
+2945,funny,drummer,VINTAGE,badge,3,True,generation_birth
+2946,chill,guitarist,line_art,badge,4,True,generation_birth
+2947,rebellious,producer,Retro,full bleed,5,True,generation_birth
+2948,funny,metalhead,distressed,badge,4,True,generation_birth
+2949,nostalgic,CLASSICAL MUSICIAN,distressed,badge,2,False,generation_birth
+2950,nostalgic,guitarist,retro,scattered,5,True,generation_birth
+2951,nostalgic,metalhead,vintage,scattered,4,True,generation_birth
+2952,proud,metalhead,bold graphic,badge,4,True,generation_birth
+2953,FUNNY,CLASSICAL MUSICIAN,BOLD GRAPHIC,scattered,3,False,generation_birth
+2954,proud,Metalhead,retro,full bleed,4,False,generation_birth
+2955,proud,classical musician,line art,full bleed,5,True,generation_birth
+2956,proud,saxophonist,watercolor,scattered,5,True,generation_birth
+2957,proud,vinyl collector,VINTAGE,scattered,2,False,generation_birth
+2958,chill,metalhead,distressed,full bleed,4,True,generation_birth
+2959,chill,classical musician,retro,badge,6,True,generation_birth
+2960,funny,country fan,vintage,full bleed,5,True,generation_birth
+2961,proud,vinyl_collector,line_art,full bleed,3,False,generation_birth
+2962,chill,guitarist,retro,scattered,3,True,generation_birth
+2963,rebellious,vinyl collector,RETRO,centered stack,1,False,generation_birth
+2964,funny,classical musician,retro,scattered,3,True,generation_birth
+2965,nostalgic,saxophonist,retro,scattered,3,True,generation_birth
+2966,proud,metalhead,vintage,scattered,2,True,generation_birth
+2967,FUNNY,metalhead,line art,badge,5,True,generation_birth
+2968,Nostalgic,producer,Vintage,badge,2,True,generation_birth
+2969,nostalgic,saxophonist,Bold Graphic,badge,6,False,generation_birth
+2970,proud,COUNTRY FAN,distressed,scattered,2,True,generation_birth
+2971,chill,drummer,Distressed,badge,3,True,generation_birth
+2972,Chill,COUNTRY FAN,bold_graphic,scattered,3,True,generation_birth
+2973,NOSTALGIC,COUNTRY FAN,bold_graphic,centered stack,1,True,generation_birth
+2974,PROUD,saxophonist,watercolor,scattered,5,False,generation_birth
+2975,PROUD,GUITARIST,bold graphic,full bleed,3,True,generation_birth
+2976,REBELLIOUS,classical musician,BOLD GRAPHIC,badge,4,True,generation_birth
+2977,Funny,metalhead,VINTAGE,badge,6,True,generation_birth
+2978,NOSTALGIC,guitarist,vintage,centered stack,6,True,generation_birth
+2979,NOSTALGIC,saxophonist,distressed,centered stack,2,False,generation_birth
+2980,Nostalgic,country_fan,line_art,badge,6,True,generation_birth
+2981,proud,drummer,bold graphic,badge,4,True,generation_birth
+2982,nostalgic,producer,BOLD GRAPHIC,badge,3,True,generation_birth
+2983,Funny,Drummer,distressed,centered stack,4,True,generation_birth
+2984,rebellious,guitarist,bold graphic,full bleed,3,True,generation_birth
+2985,proud,Producer,distressed,centered stack,2,True,generation_birth
+2986,funny,saxophonist,Bold Graphic,scattered,3,False,generation_birth
+2987,chill,guitarist,vintage,centered stack,4,True,generation_birth
+2988,PROUD,producer,LINE ART,badge,5,False,generation_birth
+2989,FUNNY,country fan,line_art,scattered,2,False,generation_birth
+2990,rebellious,drummer,watercolor,full bleed,3,True,generation_birth
+2991,nostalgic,producer,distressed,scattered,4,True,generation_birth
+2992,funny,metalhead,Retro,full bleed,5,True,generation_birth
+2993,proud,metalhead,vintage,centered stack,4,False,generation_birth
+2994,proud,vinyl collector,DISTRESSED,badge,6,True,generation_birth
+2995,proud,classical musician,retro,scattered,6,True,generation_birth
+2996,chill,Metalhead,distressed,scattered,4,True,generation_birth
+2997,nostalgic,vinyl collector,Watercolor,scattered,4,True,generation_birth
+2998,chill,CLASSICAL MUSICIAN,distressed,full bleed,4,True,generation_birth
+2999,funny,drummer,watercolor,full bleed,3,True,generation_birth
+3000,rebellious,GUITARIST,watercolor,scattered,2,True,generation_birth
+3001,Chill,guitarist,WATERCOLOR,centered stack,6,True,generation_birth
+3002,Proud,guitarist,BOLD GRAPHIC,centered stack,4,False,generation_birth
+3003,rebellious,CLASSICAL MUSICIAN,line art,badge,6,True,generation_birth
+3004,nostalgic,metalhead,retro,full bleed,4,False,generation_birth
+3005,chill,drummer,retro,full bleed,5,False,generation_birth
+3006,proud,Country Fan,bold graphic,scattered,5,True,generation_birth
+3007,proud,vinyl collector,BOLD GRAPHIC,scattered,4,True,generation_birth
+3008,nostalgic,Guitarist,bold graphic,centered stack,2,True,generation_birth
+3009,chill,producer,BOLD GRAPHIC,badge,2,True,generation_birth
+3010,Chill,guitarist,distressed,full bleed,1,False,generation_birth
+3011,REBELLIOUS,guitarist,retro,centered stack,2,True,generation_birth
+3012,nostalgic,Vinyl Collector,retro,scattered,3,False,generation_birth
+3013,funny,country_fan,vintage,scattered,2,False,generation_birth
+3014,REBELLIOUS,COUNTRY FAN,Vintage,badge,6,True,generation_birth
+3015,FUNNY,guitarist,bold graphic,centered stack,4,True,generation_birth
+3016,chill,vinyl collector,WATERCOLOR,badge,2,True,generation_birth
+3017,NOSTALGIC,Saxophonist,WATERCOLOR,full bleed,1,False,generation_birth
+3018,rebellious,Country Fan,bold graphic,centered stack,4,True,generation_birth
+3019,proud,country fan,Retro,scattered,5,False,generation_birth
+3020,Funny,metalhead,BOLD GRAPHIC,scattered,2,True,generation_birth
+3021,nostalgic,drummer,vintage,badge,6,False,generation_birth
+3022,Proud,Metalhead,line art,full bleed,3,True,generation_birth
+3023,Nostalgic,Drummer,watercolor,centered stack,5,True,generation_birth
+3024,chill,classical_musician,line art,centered stack,2,True,generation_birth
+3025,chill,classical musician,retro,badge,5,True,generation_birth
+3026,proud,saxophonist,Retro,centered stack,3,False,generation_birth
+3027,funny,guitarist,RETRO,badge,5,False,generation_birth
+3028,chill,metalhead,retro,scattered,3,False,generation_birth
+3029,proud,country fan,retro,scattered,4,True,generation_birth
+3030,nostalgic,metalhead,vintage,badge,6,False,generation_birth
+3031,rebellious,producer,Retro,badge,2,True,generation_birth
+3032,chill,country fan,watercolor,full bleed,3,False,generation_birth
+3033,proud,DRUMMER,watercolor,scattered,3,False,generation_birth
+3034,chill,country fan,distressed,badge,1,True,generation_birth
+3035,PROUD,Classical Musician,watercolor,full bleed,2,True,generation_birth
+3036,proud,guitarist,retro,centered stack,2,True,generation_birth
+3037,rebellious,drummer,watercolor,badge,4,True,generation_birth
+3038,rebellious,drummer,distressed,full bleed,2,True,generation_birth
+3039,nostalgic,saxophonist,bold graphic,full bleed,2,True,generation_birth
+3040,proud,drummer,distressed,centered stack,4,False,generation_birth
+3041,nostalgic,country_fan,distressed,scattered,4,True,generation_birth
+3042,rebellious,CLASSICAL MUSICIAN,DISTRESSED,badge,6,True,generation_birth
+3043,REBELLIOUS,Country Fan,watercolor,scattered,4,False,generation_birth
+3044,Rebellious,Country Fan,vintage,full bleed,3,False,generation_birth
+3045,rebellious,DRUMMER,distressed,scattered,2,True,generation_birth
+3046,CHILL,GUITARIST,vintage,badge,2,True,generation_birth
+3047,nostalgic,guitarist,distressed,centered stack,2,True,generation_birth
+3048,chill,producer,retro,centered stack,2,False,generation_birth
+3049,rebellious,country fan,line art,badge,4,True,generation_birth
+3050,proud,producer,retro,badge,2,False,generation_birth
+3051,proud,Metalhead,vintage,scattered,6,True,generation_birth
+3052,proud,COUNTRY FAN,bold graphic,full bleed,3,True,generation_birth
+3053,funny,classical musician,line art,badge,4,True,generation_birth
+3054,rebellious,drummer,RETRO,scattered,3,True,generation_birth
+3055,rebellious,producer,retro,badge,6,True,generation_birth
+3056,CHILL,classical musician,Line Art,centered stack,2,True,generation_birth
+3057,PROUD,vinyl collector,Vintage,centered stack,5,False,generation_birth
+3058,funny,drummer,VINTAGE,centered stack,3,False,generation_birth
+3059,funny,Guitarist,Vintage,badge,3,False,generation_birth
+3060,proud,guitarist,vintage,badge,2,False,generation_birth
+3061,NOSTALGIC,Guitarist,distressed,full bleed,1,True,generation_birth
+3062,nostalgic,guitarist,vintage,centered stack,2,True,generation_birth
+3063,chill,METALHEAD,DISTRESSED,badge,5,True,generation_birth
+3064,proud,Country Fan,watercolor,badge,2,True,generation_birth
+3065,REBELLIOUS,classical musician,VINTAGE,scattered,2,False,generation_birth
+3066,NOSTALGIC,PRODUCER,retro,badge,3,True,generation_birth
+3067,proud,metalhead,vintage,full bleed,2,True,generation_birth
+3068,rebellious,drummer,Distressed,centered stack,2,False,generation_birth
+3069,Proud,SAXOPHONIST,Retro,scattered,5,True,generation_birth
+3070,CHILL,drummer,Retro,centered stack,3,True,generation_birth
+3071,chill,guitarist,bold graphic,scattered,4,False,generation_birth
+3072,FUNNY,METALHEAD,VINTAGE,centered stack,3,True,generation_birth
+3073,chill,country fan,vintage,scattered,2,False,generation_birth
+3074,CHILL,classical musician,retro,full bleed,4,True,generation_birth
+3075,proud,classical musician,line art,centered stack,2,False,generation_birth
+3076,funny,guitarist,distressed,badge,6,True,generation_birth
+3077,rebellious,guitarist,distressed,centered stack,6,True,generation_birth
+3078,proud,DRUMMER,bold graphic,badge,4,True,generation_birth
+3079,chill,METALHEAD,Retro,full bleed,2,True,generation_birth
+3080,chill,vinyl collector,distressed,full bleed,6,True,generation_birth
+3081,Funny,country fan,bold graphic,scattered,2,True,generation_birth
+3082,proud,country fan,vintage,scattered,3,True,generation_birth
+3083,funny,country_fan,vintage,centered stack,1,True,generation_birth
+3084,funny,drummer,line art,centered stack,3,True,generation_birth
+3085,nostalgic,CLASSICAL MUSICIAN,DISTRESSED,badge,5,True,generation_birth
+3086,chill,classical musician,VINTAGE,full bleed,6,True,generation_birth
+3087,rebellious,drummer,bold graphic,centered stack,4,False,generation_birth
+3088,proud,producer,distressed,centered stack,3,False,generation_birth
+3089,Proud,METALHEAD,distressed,centered stack,3,True,generation_birth
+3090,CHILL,country fan,DISTRESSED,centered stack,4,True,generation_birth
+3091,Funny,classical musician,retro,centered stack,2,True,generation_birth
+3092,nostalgic,VINYL COLLECTOR,retro,centered stack,4,False,generation_birth
+3093,proud,SAXOPHONIST,bold graphic,badge,5,True,generation_birth
+3094,funny,Producer,distressed,centered stack,2,True,generation_birth
+3095,PROUD,classical musician,vintage,scattered,4,False,generation_birth
+3096,Funny,vinyl collector,distressed,badge,2,True,generation_birth
+3097,rebellious,METALHEAD,DISTRESSED,full bleed,3,True,generation_birth
+3098,nostalgic,CLASSICAL MUSICIAN,vintage,full bleed,2,True,generation_birth
+3099,funny,country fan,line_art,scattered,6,False,generation_birth
+3100,chill,producer,vintage,centered stack,5,True,generation_birth
+3101,funny,COUNTRY FAN,retro,badge,2,True,generation_birth
+3102,rebellious,guitarist,distressed,scattered,6,True,generation_birth
+3103,FUNNY,DRUMMER,retro,full bleed,4,True,generation_birth
+3104,NOSTALGIC,country_fan,VINTAGE,centered stack,3,True,generation_birth
+3105,nostalgic,vinyl collector,watercolor,centered stack,5,True,generation_birth
+3106,nostalgic,country fan,line art,full bleed,6,True,generation_birth
+3107,proud,guitarist,distressed,badge,4,True,generation_birth
+3108,nostalgic,producer,Vintage,full bleed,1,False,generation_birth
+3109,CHILL,drummer,distressed,centered stack,4,True,generation_birth
+3110,proud,saxophonist,watercolor,full bleed,2,True,generation_birth
+3111,funny,vinyl collector,bold graphic,badge,6,True,generation_birth
+3112,proud,CLASSICAL MUSICIAN,distressed,badge,3,False,generation_birth
+3113,nostalgic,producer,distressed,centered stack,5,True,generation_birth
+3114,rebellious,vinyl collector,Bold Graphic,scattered,5,True,generation_birth
+3115,funny,drummer,bold graphic,centered stack,2,False,generation_birth
+3116,CHILL,metalhead,Distressed,badge,2,False,generation_birth
+3117,funny,producer,vintage,scattered,6,True,generation_birth
+3118,rebellious,metalhead,vintage,centered stack,4,True,generation_birth
+3119,rebellious,VINYL COLLECTOR,watercolor,badge,2,True,generation_birth
+3120,chill,drummer,Watercolor,full bleed,4,False,generation_birth
+3121,CHILL,guitarist,Distressed,badge,4,True,generation_birth
+3122,Funny,producer,distressed,badge,5,True,generation_birth
+3123,Proud,classical_musician,vintage,scattered,3,True,generation_birth
+3124,proud,country fan,vintage,centered stack,3,True,generation_birth
+3125,nostalgic,CLASSICAL MUSICIAN,watercolor,centered stack,3,False,generation_birth
+3126,Funny,METALHEAD,distressed,centered stack,3,True,generation_birth
+3127,proud,drummer,watercolor,scattered,3,True,generation_birth
+3128,proud,drummer,Bold Graphic,badge,2,True,generation_birth
+3129,funny,saxophonist,watercolor,badge,1,True,generation_birth
+3130,NOSTALGIC,SAXOPHONIST,WATERCOLOR,badge,3,True,generation_birth
+3131,proud,guitarist,Retro,scattered,3,True,generation_birth
+3132,proud,METALHEAD,watercolor,centered stack,3,False,generation_birth
+3133,funny,producer,Distressed,badge,3,False,generation_birth
+3134,chill,vinyl collector,watercolor,scattered,1,True,generation_birth
+3135,chill,drummer,line_art,full bleed,4,True,generation_birth
+3136,Rebellious,producer,retro,centered stack,6,True,generation_birth
+3137,proud,guitarist,bold graphic,centered stack,1,False,generation_birth
+3138,FUNNY,METALHEAD,watercolor,scattered,3,True,generation_birth
+3139,chill,Vinyl Collector,DISTRESSED,badge,2,True,generation_birth
+3140,PROUD,saxophonist,bold graphic,centered stack,3,True,generation_birth
+3141,chill,Classical Musician,bold graphic,scattered,4,False,generation_birth
+3142,Rebellious,metalhead,retro,badge,3,False,generation_birth
+3143,Chill,metalhead,vintage,full bleed,5,True,generation_birth
+3144,PROUD,metalhead,Watercolor,centered stack,3,False,generation_birth
+3145,proud,drummer,DISTRESSED,centered stack,4,True,generation_birth
+3146,nostalgic,Country Fan,retro,centered stack,2,False,generation_birth
+3147,REBELLIOUS,drummer,line art,full bleed,2,True,generation_birth
+3148,NOSTALGIC,METALHEAD,line art,scattered,3,True,generation_birth
+3149,Nostalgic,METALHEAD,distressed,full bleed,6,False,generation_birth
+3150,Nostalgic,saxophonist,Retro,scattered,1,True,generation_birth
+3151,rebellious,drummer,line art,full bleed,4,True,generation_birth
+3152,funny,Country Fan,line art,full bleed,2,True,generation_birth
+3153,chill,saxophonist,distressed,centered stack,5,True,generation_birth
+3154,funny,metalhead,distressed,full bleed,6,True,generation_birth
+3155,funny,vinyl collector,line art,scattered,4,False,generation_birth
+3156,nostalgic,country fan,bold graphic,badge,2,True,generation_birth
+3157,NOSTALGIC,Vinyl Collector,Vintage,badge,3,True,generation_birth
+3158,Chill,CLASSICAL MUSICIAN,retro,centered stack,4,True,generation_birth
+3159,proud,drummer,Bold Graphic,scattered,3,True,generation_birth
+3160,proud,Drummer,retro,badge,5,True,generation_birth
+3161,rebellious,VINYL COLLECTOR,retro,full bleed,2,False,generation_birth
+3162,Nostalgic,vinyl_collector,line art,centered stack,2,True,generation_birth
+3163,funny,guitarist,line art,badge,4,True,generation_birth
+3164,rebellious,drummer,bold graphic,scattered,3,True,generation_birth
+3165,chill,Classical Musician,retro,scattered,4,True,generation_birth
+3166,Nostalgic,GUITARIST,vintage,centered stack,5,True,generation_birth
+3167,nostalgic,guitarist,Watercolor,full bleed,3,True,generation_birth
+3168,funny,producer,vintage,full bleed,6,True,generation_birth
+3169,nostalgic,metalhead,vintage,centered stack,4,False,generation_birth
+3170,NOSTALGIC,saxophonist,retro,badge,2,True,generation_birth
+3171,funny,METALHEAD,distressed,centered stack,2,True,generation_birth
+3172,funny,guitarist,watercolor,scattered,5,True,generation_birth
+3173,proud,PRODUCER,vintage,full bleed,3,True,generation_birth
+3174,nostalgic,vinyl collector,LINE ART,centered stack,6,True,generation_birth
+3175,funny,guitarist,watercolor,badge,3,True,generation_birth
+3176,Rebellious,COUNTRY FAN,line art,scattered,4,True,generation_birth
+3177,funny,producer,distressed,centered stack,5,False,generation_birth
+3178,chill,COUNTRY FAN,line art,scattered,5,True,generation_birth
+3179,rebellious,Drummer,VINTAGE,badge,2,False,generation_birth
+3180,funny,vinyl collector,BOLD GRAPHIC,centered stack,3,False,generation_birth
+3181,chill,country fan,distressed,scattered,5,True,generation_birth
+3182,nostalgic,drummer,bold graphic,centered stack,3,False,generation_birth
+3183,CHILL,GUITARIST,BOLD GRAPHIC,badge,3,True,generation_birth
+3184,nostalgic,Classical Musician,DISTRESSED,badge,3,True,generation_birth
+3185,REBELLIOUS,country fan,Distressed,full bleed,1,False,generation_birth
+3186,Rebellious,drummer,retro,full bleed,6,True,generation_birth
+3187,chill,PRODUCER,LINE ART,full bleed,2,False,generation_birth
+3188,FUNNY,Vinyl Collector,bold graphic,full bleed,5,False,generation_birth
+3189,funny,PRODUCER,line art,centered stack,2,True,generation_birth
+3190,funny,Classical Musician,line art,full bleed,3,False,generation_birth
+3191,FUNNY,Classical Musician,vintage,badge,2,True,generation_birth
+3192,funny,Country Fan,vintage,badge,6,False,generation_birth
+3193,Rebellious,DRUMMER,Bold Graphic,centered stack,2,True,generation_birth
+3194,proud,vinyl collector,bold_graphic,centered stack,4,True,generation_birth
+3195,REBELLIOUS,vinyl collector,vintage,centered stack,4,True,generation_birth
+3196,nostalgic,VINYL COLLECTOR,bold graphic,badge,4,False,generation_birth
+3197,nostalgic,saxophonist,bold graphic,centered stack,1,False,generation_birth
+3198,PROUD,producer,bold graphic,centered stack,1,True,generation_birth
+3199,funny,vinyl_collector,Vintage,badge,1,True,generation_birth
+3200,nostalgic,Metalhead,LINE ART,scattered,3,True,generation_birth
+3201,rebellious,classical musician,Distressed,scattered,4,True,generation_birth
+3202,funny,vinyl collector,distressed,scattered,3,True,generation_birth
+3203,nostalgic,guitarist,vintage,centered stack,6,True,generation_birth
+3204,chill,country fan,vintage,centered stack,5,True,generation_birth
+3205,nostalgic,Producer,watercolor,centered stack,2,False,generation_birth
+3206,nostalgic,SAXOPHONIST,retro,full bleed,3,False,generation_birth
+3207,funny,guitarist,retro,scattered,3,True,generation_birth
+3208,Proud,country fan,watercolor,badge,4,True,generation_birth
+3209,FUNNY,Vinyl Collector,vintage,badge,5,False,generation_birth
+3210,proud,metalhead,DISTRESSED,badge,2,False,generation_birth
+3211,rebellious,classical musician,line art,centered stack,2,False,generation_birth
+3212,Proud,producer,vintage,scattered,5,True,generation_birth
+3213,proud,drummer,watercolor,full bleed,4,True,generation_birth
+3214,Proud,saxophonist,watercolor,badge,3,True,generation_birth
+3215,proud,country fan,watercolor,scattered,1,True,generation_birth
+3216,rebellious,metalhead,bold graphic,badge,4,True,generation_birth
+3217,nostalgic,vinyl collector,WATERCOLOR,centered stack,6,True,generation_birth
+3218,funny,metalhead,Distressed,badge,4,False,generation_birth
+3219,rebellious,Vinyl Collector,RETRO,full bleed,2,False,generation_birth
+3220,PROUD,SAXOPHONIST,vintage,scattered,6,True,generation_birth
+3221,rebellious,saxophonist,distressed,centered stack,3,False,generation_birth
+3222,rebellious,Vinyl Collector,distressed,badge,4,True,generation_birth
+3223,funny,Drummer,bold graphic,centered stack,4,False,generation_birth
+3224,funny,classical musician,Distressed,centered stack,1,True,generation_birth
+3225,chill,classical musician,VINTAGE,full bleed,3,True,generation_birth
+3226,NOSTALGIC,COUNTRY FAN,vintage,full bleed,4,False,generation_birth
+3227,FUNNY,Classical Musician,bold graphic,scattered,3,True,generation_birth
+3228,proud,Vinyl Collector,LINE ART,full bleed,3,False,generation_birth
+3229,PROUD,country fan,retro,scattered,4,True,generation_birth
+3230,chill,Saxophonist,watercolor,full bleed,2,False,generation_birth
+3231,nostalgic,VINYL COLLECTOR,vintage,full bleed,4,True,generation_birth
+3232,chill,vinyl_collector,watercolor,badge,3,True,generation_birth
+3233,chill,Country Fan,Retro,badge,4,False,generation_birth
+3234,funny,metalhead,Vintage,scattered,6,True,generation_birth
+3235,funny,SAXOPHONIST,retro,full bleed,6,False,generation_birth
+3236,chill,classical musician,Bold Graphic,badge,2,False,generation_birth
+3237,rebellious,COUNTRY FAN,bold graphic,badge,6,True,generation_birth
+3238,chill,guitarist,Retro,badge,2,True,generation_birth
+3239,proud,VINYL COLLECTOR,BOLD GRAPHIC,centered stack,3,True,generation_birth
+3240,funny,metalhead,distressed,full bleed,3,True,generation_birth
+3241,nostalgic,Metalhead,LINE ART,full bleed,4,True,generation_birth
+3242,Chill,METALHEAD,bold graphic,badge,1,True,generation_birth
+3243,Rebellious,saxophonist,Watercolor,scattered,3,True,generation_birth
+3244,funny,producer,watercolor,scattered,5,True,generation_birth
+3245,nostalgic,metalhead,vintage,badge,4,True,generation_birth
+3246,chill,guitarist,bold graphic,full bleed,6,False,generation_birth
+3247,funny,Classical Musician,line art,full bleed,3,True,generation_birth
+3248,Proud,Producer,Bold Graphic,full bleed,3,True,generation_birth
+3249,nostalgic,Saxophonist,distressed,badge,2,True,generation_birth
+3250,REBELLIOUS,CLASSICAL MUSICIAN,vintage,badge,4,True,generation_birth
+3251,funny,country fan,distressed,scattered,3,False,generation_birth
+3252,rebellious,drummer,vintage,scattered,2,True,generation_birth
+3253,chill,COUNTRY FAN,line art,badge,4,True,generation_birth
+3254,nostalgic,VINYL COLLECTOR,VINTAGE,centered stack,3,True,generation_birth
+3255,FUNNY,Producer,DISTRESSED,centered stack,6,False,generation_birth
+3256,nostalgic,guitarist,bold graphic,scattered,4,True,generation_birth
+3257,Chill,Producer,LINE ART,centered stack,1,True,generation_birth
+3258,chill,classical musician,bold_graphic,centered stack,2,True,generation_birth
+3259,nostalgic,country fan,bold graphic,scattered,2,True,generation_birth
+3260,rebellious,Vinyl Collector,vintage,full bleed,5,True,generation_birth
+3261,funny,saxophonist,Vintage,scattered,6,True,generation_birth
+3262,chill,Drummer,vintage,centered stack,3,True,generation_birth
+3263,funny,PRODUCER,watercolor,centered stack,2,True,generation_birth
+3264,Proud,guitarist,line art,badge,5,True,generation_birth
+3265,nostalgic,metalhead,retro,full bleed,2,True,generation_birth
+3266,Nostalgic,Producer,watercolor,badge,6,True,generation_birth
+3267,nostalgic,guitarist,retro,badge,2,True,generation_birth
+3268,Rebellious,saxophonist,bold graphic,full bleed,2,True,generation_birth
+3269,Nostalgic,country fan,bold graphic,badge,5,True,generation_birth
+3270,Chill,metalhead,retro,full bleed,3,True,generation_birth
+3271,chill,VINYL COLLECTOR,distressed,full bleed,4,False,generation_birth
+3272,proud,saxophonist,watercolor,badge,2,True,generation_birth
+3273,proud,guitarist,bold_graphic,badge,4,True,generation_birth
+3274,Funny,COUNTRY FAN,vintage,full bleed,5,True,generation_birth
+3275,Rebellious,drummer,vintage,full bleed,3,True,generation_birth
+3276,nostalgic,DRUMMER,line art,scattered,6,False,generation_birth
+3277,rebellious,saxophonist,line art,scattered,1,True,generation_birth
+3278,rebellious,metalhead,bold graphic,centered stack,6,True,generation_birth
+3279,proud,drummer,distressed,centered stack,2,True,generation_birth
+3280,proud,saxophonist,vintage,scattered,2,True,generation_birth
+3281,Rebellious,drummer,line art,scattered,6,True,generation_birth
+3282,NOSTALGIC,Metalhead,Vintage,full bleed,6,True,generation_birth
+3283,chill,Drummer,distressed,scattered,3,True,generation_birth
+3284,chill,classical musician,line_art,centered stack,5,True,generation_birth
+3285,CHILL,COUNTRY FAN,Bold Graphic,scattered,3,True,generation_birth
+3286,Rebellious,vinyl collector,watercolor,scattered,2,True,generation_birth
+3287,rebellious,saxophonist,watercolor,full bleed,3,False,generation_birth
+3288,chill,producer,distressed,badge,6,True,generation_birth
+3289,chill,METALHEAD,retro,centered stack,2,True,generation_birth
+3290,funny,saxophonist,retro,full bleed,4,True,generation_birth
+3291,funny,country fan,BOLD GRAPHIC,scattered,2,True,generation_birth
+3292,proud,COUNTRY FAN,vintage,centered stack,5,False,generation_birth
+3293,proud,Country Fan,line art,full bleed,2,False,generation_birth
+3294,NOSTALGIC,guitarist,line_art,full bleed,2,True,generation_birth
+3295,rebellious,drummer,VINTAGE,badge,2,True,generation_birth
+3296,Funny,vinyl collector,distressed,scattered,1,True,generation_birth
+3297,CHILL,saxophonist,watercolor,full bleed,3,True,generation_birth
+3298,chill,classical musician,watercolor,centered stack,6,True,generation_birth
+3299,nostalgic,guitarist,vintage,badge,2,True,generation_birth
+3300,nostalgic,saxophonist,DISTRESSED,scattered,2,True,generation_birth
+3301,PROUD,saxophonist,WATERCOLOR,scattered,4,True,generation_birth
+3302,proud,guitarist,WATERCOLOR,centered stack,2,True,generation_birth
+3303,Nostalgic,saxophonist,WATERCOLOR,centered stack,3,True,generation_birth
+3304,Proud,saxophonist,WATERCOLOR,scattered,3,True,generation_birth
+3305,funny,saxophonist,line art,full bleed,3,True,generation_birth
+3306,proud,METALHEAD,Bold Graphic,centered stack,5,False,generation_birth
+3307,proud,PRODUCER,Watercolor,centered stack,3,True,generation_birth
+3308,funny,producer,retro,centered stack,1,False,generation_birth
+3309,Nostalgic,drummer,watercolor,scattered,2,True,generation_birth
+3310,Rebellious,VINYL COLLECTOR,bold_graphic,badge,2,False,generation_birth
+3311,rebellious,vinyl collector,Distressed,centered stack,1,True,generation_birth
+3312,chill,country fan,retro,centered stack,3,True,generation_birth
+3313,nostalgic,country_fan,watercolor,badge,2,True,generation_birth
+3314,proud,vinyl_collector,watercolor,centered stack,3,True,generation_birth
+3315,chill,saxophonist,watercolor,badge,1,False,generation_birth
+3316,funny,saxophonist,retro,centered stack,2,True,generation_birth
+3317,nostalgic,guitarist,vintage,scattered,3,True,generation_birth
+3318,chill,vinyl collector,vintage,scattered,2,True,generation_birth
+3319,FUNNY,COUNTRY FAN,line art,centered stack,3,True,generation_birth
+3320,Nostalgic,saxophonist,Bold Graphic,full bleed,6,True,generation_birth
+3321,funny,VINYL COLLECTOR,Line Art,centered stack,3,True,generation_birth
+3322,PROUD,VINYL COLLECTOR,watercolor,scattered,5,True,generation_birth
+3323,Funny,vinyl collector,retro,full bleed,5,True,generation_birth
+3324,nostalgic,saxophonist,vintage,scattered,4,False,generation_birth
+3325,funny,classical musician,vintage,scattered,6,False,generation_birth
+3326,chill,Saxophonist,Retro,centered stack,6,True,generation_birth
+3327,nostalgic,drummer,distressed,centered stack,6,True,generation_birth
+3328,chill,Guitarist,Vintage,badge,3,False,generation_birth
+3329,Funny,guitarist,bold graphic,full bleed,4,True,generation_birth
+3330,NOSTALGIC,Country Fan,line art,scattered,3,True,generation_birth
+3331,Nostalgic,COUNTRY FAN,WATERCOLOR,centered stack,6,True,generation_birth
+3332,nostalgic,metalhead,Watercolor,full bleed,3,True,generation_birth
+3333,chill,COUNTRY FAN,LINE ART,badge,5,True,generation_birth
+3334,NOSTALGIC,vinyl_collector,line art,badge,6,True,generation_birth
+3335,CHILL,metalhead,vintage,badge,3,False,generation_birth
+3336,nostalgic,Country Fan,bold graphic,full bleed,3,False,generation_birth
+3337,rebellious,Classical Musician,line art,badge,1,True,generation_birth
+3338,CHILL,guitarist,BOLD GRAPHIC,badge,6,True,generation_birth
+3339,Funny,metalhead,LINE ART,badge,3,True,generation_birth
+3340,nostalgic,Vinyl Collector,watercolor,scattered,6,False,generation_birth
+3341,rebellious,metalhead,distressed,centered stack,4,True,generation_birth
+3342,rebellious,Classical Musician,vintage,scattered,5,True,generation_birth
+3343,funny,Saxophonist,line art,scattered,3,False,generation_birth
+3344,FUNNY,VINYL COLLECTOR,BOLD GRAPHIC,full bleed,4,True,generation_birth
+3345,REBELLIOUS,country fan,retro,scattered,4,True,generation_birth
+3346,chill,drummer,retro,full bleed,6,True,generation_birth
+3347,nostalgic,metalhead,line art,badge,4,True,generation_birth
+3348,nostalgic,country fan,line art,full bleed,6,False,generation_birth
+3349,rebellious,drummer,Distressed,centered stack,6,False,generation_birth
+3350,Nostalgic,classical musician,distressed,centered stack,3,True,generation_birth
+3351,nostalgic,Saxophonist,distressed,full bleed,3,False,generation_birth
+3352,chill,producer,LINE ART,badge,3,True,generation_birth
+3353,rebellious,classical musician,retro,scattered,5,False,generation_birth
+3354,Funny,drummer,bold graphic,scattered,3,True,generation_birth
+3355,chill,VINYL COLLECTOR,line art,badge,5,True,generation_birth
+3356,rebellious,Guitarist,retro,centered stack,3,True,generation_birth
+3357,NOSTALGIC,producer,watercolor,centered stack,5,True,generation_birth
+3358,funny,vinyl collector,retro,badge,4,True,generation_birth
+3359,chill,vinyl collector,watercolor,full bleed,1,True,generation_birth
+3360,PROUD,guitarist,line art,badge,4,True,generation_birth
+3361,funny,saxophonist,bold_graphic,badge,2,False,generation_birth
+3362,rebellious,COUNTRY FAN,watercolor,centered stack,3,True,generation_birth
+3363,CHILL,CLASSICAL MUSICIAN,vintage,centered stack,3,True,generation_birth
+3364,CHILL,producer,retro,scattered,1,True,generation_birth
+3365,chill,classical_musician,watercolor,badge,2,False,generation_birth
+3366,Chill,metalhead,Line Art,centered stack,2,True,generation_birth
+3367,rebellious,producer,watercolor,full bleed,2,False,generation_birth
+3368,nostalgic,Drummer,bold graphic,centered stack,4,True,generation_birth
+3369,nostalgic,Classical Musician,vintage,scattered,3,True,generation_birth
+3370,rebellious,Guitarist,LINE ART,full bleed,2,True,generation_birth
+3371,rebellious,Drummer,retro,scattered,3,True,generation_birth
+3372,proud,Guitarist,bold graphic,scattered,4,True,generation_birth
+3373,rebellious,country_fan,watercolor,full bleed,2,False,generation_birth
+3374,Proud,metalhead,distressed,scattered,4,True,generation_birth
+3375,Chill,VINYL COLLECTOR,vintage,scattered,2,True,generation_birth
+3376,rebellious,PRODUCER,line art,full bleed,1,True,generation_birth
+3377,proud,guitarist,retro,scattered,1,True,generation_birth
+3378,nostalgic,metalhead,bold graphic,centered stack,6,True,generation_birth
+3379,PROUD,classical musician,LINE ART,full bleed,2,True,generation_birth
+3380,Chill,producer,vintage,badge,5,False,generation_birth
+3381,nostalgic,vinyl_collector,Watercolor,scattered,3,True,generation_birth
+3382,rebellious,saxophonist,vintage,scattered,5,False,generation_birth
+3383,chill,drummer,Vintage,full bleed,5,True,generation_birth
+3384,funny,country_fan,line art,full bleed,2,False,generation_birth
+3385,nostalgic,classical musician,Line Art,scattered,3,False,generation_birth
+3386,rebellious,saxophonist,distressed,scattered,2,True,generation_birth
+3387,Nostalgic,country fan,retro,scattered,6,True,generation_birth
+3388,rebellious,vinyl collector,line_art,badge,4,True,generation_birth
+3389,REBELLIOUS,CLASSICAL MUSICIAN,retro,badge,2,True,generation_birth
+3390,proud,producer,watercolor,scattered,5,True,generation_birth
+3391,proud,guitarist,Watercolor,centered stack,3,True,generation_birth
+3392,Proud,country fan,retro,scattered,2,False,generation_birth
+3393,nostalgic,guitarist,Distressed,full bleed,2,True,generation_birth
+3394,CHILL,producer,vintage,centered stack,4,False,generation_birth
+3395,funny,producer,vintage,scattered,4,True,generation_birth
+3396,Funny,vinyl_collector,line_art,badge,2,True,generation_birth
+3397,chill,country fan,Retro,scattered,3,True,generation_birth
+3398,Nostalgic,classical musician,VINTAGE,badge,3,False,generation_birth
+3399,rebellious,classical musician,DISTRESSED,badge,2,True,generation_birth

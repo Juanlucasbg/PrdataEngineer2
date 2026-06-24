@@ -1,0 +1,401 @@
+design_id,subject,instrument,era
+90000,guitar,drums,60s
+90001,piano keys,banjo,50s
+90002,Microphone,Piano,70s
+90003,Cassette,drums,60s
+90004,Cassette,synth,70s
+90005,Microphone,Bass,modern
+90006,sheet music,BASS,70s
+90007,Guitar,bass,80s
+90008,headphones,piano,90s
+90009,music_notes,banjo,80s
+90010,piano_keys,electric guitar,modern
+90011,cassette,PIANO,50s
+90012,turntable,Bass,80s
+90013,guitar,SYNTH,modern
+90014,cassette,banjo,60s
+90015,Cassette,Acoustic Guitar,50s
+90016,music notes,acoustic guitar,70s
+90017,AMPLIFIER,SYNTH,60s
+90018,sheet_music,VIOLIN,80s
+90019,sheet music,drums,80s
+90020,turntable,acoustic guitar,50s
+90021,microphone,banjo,90s
+90022,music notes,drums,50s
+90023,turntable,Piano,70s
+90024,Piano Keys,Piano,90s
+90025,vinyl_record,SYNTH,50s
+90026,turntable,PIANO,70s
+90027,amplifier,drums,60s
+90028,guitar,VIOLIN,50s
+90029,guitar,synth,50s
+90030,cassette,acoustic guitar,50s
+90031,sheet music,drums,90s
+90032,microphone,electric guitar,modern
+90033,vinyl_record,trumpet,90s
+90034,Guitar,VIOLIN,50s
+90035,cassette,electric_guitar,70s
+90036,microphone,electric guitar,60s
+90037,amplifier,bass,70s
+90038,CASSETTE,Synth,50s
+90039,Amplifier,ACOUSTIC GUITAR,80s
+90040,headphones,synth,80s
+90041,cassette,electric guitar,50s
+90042,vinyl_record,electric_guitar,modern
+90043,GUITAR,acoustic guitar,70s
+90044,piano keys,electric guitar,modern
+90045,cassette,banjo,70s
+90046,guitar,drums,50s
+90047,Guitar,Synth,70s
+90048,VINYL RECORD,BANJO,70s
+90049,sheet music,acoustic guitar,70s
+90050,music notes,Piano,modern
+90051,SHEET MUSIC,BASS,70s
+90052,CASSETTE,drums,90s
+90053,guitar,trumpet,90s
+90054,music notes,synth,60s
+90055,turntable,banjo,90s
+90056,Headphones,Acoustic Guitar,80s
+90057,sheet music,Electric Guitar,70s
+90058,piano_keys,piano,90s
+90059,headphones,acoustic guitar,60s
+90060,microphone,PIANO,50s
+90061,cassette,BANJO,50s
+90062,SHEET MUSIC,saxophone,70s
+90063,cassette,banjo,modern
+90064,sheet music,SAXOPHONE,60s
+90065,Cassette,piano,modern
+90066,headphones,trumpet,80s
+90067,music notes,synth,modern
+90068,piano keys,piano,60s
+90069,music notes,bass,80s
+90070,TURNTABLE,saxophone,modern
+90071,music notes,Bass,80s
+90072,VINYL RECORD,electric guitar,50s
+90073,amplifier,electric guitar,60s
+90074,Cassette,electric guitar,60s
+90075,amplifier,acoustic guitar,70s
+90076,HEADPHONES,saxophone,60s
+90077,Vinyl Record,drums,80s
+90078,AMPLIFIER,acoustic guitar,modern
+90079,cassette,piano,50s
+90080,TURNTABLE,electric guitar,50s
+90081,music_notes,saxophone,60s
+90082,vinyl record,electric guitar,80s
+90083,cassette,VIOLIN,70s
+90084,Headphones,saxophone,70s
+90085,VINYL RECORD,trumpet,90s
+90086,Cassette,Synth,60s
+90087,headphones,violin,90s
+90088,SHEET MUSIC,bass,80s
+90089,CASSETTE,electric guitar,90s
+90090,Vinyl Record,electric guitar,90s
+90091,turntable,Drums,70s
+90092,Amplifier,Acoustic Guitar,50s
+90093,turntable,synth,50s
+90094,Piano Keys,ACOUSTIC GUITAR,70s
+90095,Piano Keys,bass,60s
+90096,MICROPHONE,electric_guitar,90s
+90097,piano keys,banjo,50s
+90098,music notes,saxophone,50s
+90099,HEADPHONES,drums,50s
+90100,microphone,drums,80s
+90101,sheet music,synth,90s
+90102,Microphone,saxophone,70s
+90103,guitar,acoustic guitar,90s
+90104,piano keys,saxophone,90s
+90105,vinyl record,banjo,80s
+90106,Turntable,banjo,modern
+90107,microphone,trumpet,90s
+90108,vinyl record,Bass,modern
+90109,guitar,Piano,80s
+90110,Headphones,drums,modern
+90111,piano keys,electric guitar,70s
+90112,piano keys,electric guitar,70s
+90113,piano_keys,PIANO,50s
+90114,music notes,banjo,80s
+90115,Vinyl Record,saxophone,modern
+90116,cassette,banjo,60s
+90117,sheet_music,drums,90s
+90118,cassette,piano,modern
+90119,music notes,Saxophone,60s
+90120,Piano Keys,Acoustic Guitar,80s
+90121,Vinyl Record,SAXOPHONE,modern
+90122,sheet music,bass,modern
+90123,vinyl record,Bass,70s
+90124,PIANO KEYS,banjo,90s
+90125,piano keys,trumpet,60s
+90126,Vinyl Record,trumpet,70s
+90127,music_notes,violin,80s
+90128,AMPLIFIER,violin,60s
+90129,microphone,saxophone,90s
+90130,CASSETTE,bass,50s
+90131,vinyl record,bass,60s
+90132,GUITAR,DRUMS,modern
+90133,sheet music,violin,80s
+90134,guitar,piano,90s
+90135,amplifier,electric_guitar,70s
+90136,vinyl_record,BANJO,90s
+90137,guitar,drums,80s
+90138,guitar,synth,60s
+90139,Headphones,electric guitar,modern
+90140,microphone,trumpet,60s
+90141,Cassette,acoustic guitar,70s
+90142,music notes,trumpet,modern
+90143,turntable,trumpet,modern
+90144,guitar,drums,80s
+90145,sheet music,saxophone,70s
+90146,piano keys,violin,90s
+90147,GUITAR,VIOLIN,70s
+90148,Vinyl Record,piano,modern
+90149,sheet music,BANJO,modern
+90150,turntable,TRUMPET,70s
+90151,Headphones,acoustic guitar,50s
+90152,Guitar,piano,60s
+90153,microphone,acoustic guitar,50s
+90154,amplifier,SAXOPHONE,80s
+90155,CASSETTE,bass,70s
+90156,cassette,trumpet,modern
+90157,TURNTABLE,saxophone,50s
+90158,music notes,drums,90s
+90159,music notes,drums,80s
+90160,turntable,saxophone,modern
+90161,vinyl record,electric guitar,90s
+90162,piano keys,TRUMPET,80s
+90163,vinyl_record,banjo,80s
+90164,amplifier,bass,60s
+90165,HEADPHONES,trumpet,modern
+90166,music notes,electric guitar,80s
+90167,turntable,synth,50s
+90168,Turntable,piano,70s
+90169,cassette,Piano,60s
+90170,piano keys,violin,modern
+90171,amplifier,Violin,90s
+90172,cassette,saxophone,80s
+90173,SHEET MUSIC,piano,70s
+90174,headphones,bass,90s
+90175,vinyl record,Trumpet,modern
+90176,turntable,Bass,70s
+90177,cassette,bass,60s
+90178,GUITAR,TRUMPET,80s
+90179,cassette,trumpet,70s
+90180,microphone,synth,modern
+90181,Amplifier,acoustic_guitar,80s
+90182,MICROPHONE,trumpet,70s
+90183,headphones,trumpet,50s
+90184,turntable,Trumpet,90s
+90185,Music Notes,saxophone,80s
+90186,cassette,bass,80s
+90187,music_notes,drums,90s
+90188,AMPLIFIER,bass,70s
+90189,sheet music,Drums,60s
+90190,GUITAR,PIANO,70s
+90191,music notes,Bass,70s
+90192,CASSETTE,synth,modern
+90193,piano_keys,saxophone,80s
+90194,SHEET MUSIC,Piano,60s
+90195,vinyl record,violin,90s
+90196,headphones,saxophone,80s
+90197,piano_keys,ELECTRIC GUITAR,modern
+90198,VINYL RECORD,trumpet,modern
+90199,vinyl record,saxophone,50s
+90200,microphone,BANJO,80s
+90201,CASSETTE,bass,70s
+90202,guitar,piano,60s
+90203,headphones,trumpet,60s
+90204,TURNTABLE,ELECTRIC GUITAR,70s
+90205,amplifier,drums,60s
+90206,microphone,banjo,90s
+90207,piano keys,BASS,90s
+90208,Amplifier,bass,50s
+90209,cassette,bass,modern
+90210,amplifier,electric guitar,50s
+90211,cassette,piano,60s
+90212,MUSIC NOTES,saxophone,70s
+90213,Headphones,drums,50s
+90214,CASSETTE,trumpet,50s
+90215,piano keys,trumpet,50s
+90216,MICROPHONE,PIANO,80s
+90217,music notes,violin,60s
+90218,cassette,banjo,70s
+90219,sheet music,BANJO,50s
+90220,Microphone,banjo,50s
+90221,sheet music,electric guitar,90s
+90222,guitar,SYNTH,50s
+90223,microphone,Acoustic Guitar,90s
+90224,Turntable,banjo,modern
+90225,MUSIC NOTES,Electric Guitar,90s
+90226,piano keys,PIANO,50s
+90227,guitar,Saxophone,90s
+90228,cassette,saxophone,80s
+90229,microphone,saxophone,80s
+90230,piano keys,Piano,50s
+90231,amplifier,synth,80s
+90232,Sheet Music,drums,70s
+90233,microphone,acoustic guitar,50s
+90234,music notes,PIANO,80s
+90235,SHEET MUSIC,piano,50s
+90236,cassette,saxophone,80s
+90237,amplifier,Bass,60s
+90238,microphone,drums,60s
+90239,microphone,piano,80s
+90240,headphones,electric guitar,90s
+90241,microphone,piano,60s
+90242,cassette,piano,60s
+90243,cassette,synth,modern
+90244,Vinyl Record,violin,90s
+90245,vinyl record,synth,80s
+90246,GUITAR,Violin,70s
+90247,microphone,electric_guitar,50s
+90248,headphones,TRUMPET,80s
+90249,CASSETTE,Bass,60s
+90250,guitar,Bass,60s
+90251,cassette,saxophone,50s
+90252,Music Notes,Electric Guitar,90s
+90253,cassette,Saxophone,90s
+90254,piano keys,synth,80s
+90255,music notes,Trumpet,50s
+90256,guitar,TRUMPET,60s
+90257,turntable,synth,60s
+90258,SHEET MUSIC,acoustic guitar,70s
+90259,Vinyl Record,acoustic guitar,90s
+90260,cassette,bass,modern
+90261,music notes,Electric Guitar,80s
+90262,headphones,acoustic guitar,60s
+90263,headphones,acoustic guitar,80s
+90264,microphone,saxophone,70s
+90265,music notes,electric guitar,80s
+90266,cassette,piano,50s
+90267,TURNTABLE,Electric Guitar,modern
+90268,piano keys,Trumpet,70s
+90269,music notes,VIOLIN,70s
+90270,microphone,acoustic guitar,modern
+90271,music notes,Saxophone,60s
+90272,piano_keys,trumpet,50s
+90273,turntable,Acoustic Guitar,60s
+90274,music notes,VIOLIN,50s
+90275,turntable,violin,90s
+90276,turntable,Piano,modern
+90277,headphones,Bass,50s
+90278,headphones,synth,50s
+90279,GUITAR,piano,50s
+90280,MICROPHONE,ACOUSTIC GUITAR,50s
+90281,Cassette,Saxophone,modern
+90282,microphone,saxophone,modern
+90283,music notes,Banjo,90s
+90284,amplifier,violin,50s
+90285,microphone,TRUMPET,50s
+90286,headphones,Piano,50s
+90287,Piano Keys,banjo,90s
+90288,vinyl record,acoustic guitar,80s
+90289,Vinyl Record,Violin,80s
+90290,MUSIC NOTES,violin,90s
+90291,CASSETTE,synth,modern
+90292,headphones,PIANO,90s
+90293,vinyl_record,PIANO,80s
+90294,turntable,SYNTH,80s
+90295,amplifier,Banjo,70s
+90296,Piano Keys,violin,90s
+90297,vinyl record,trumpet,60s
+90298,headphones,Acoustic Guitar,modern
+90299,Cassette,bass,80s
+90300,microphone,acoustic guitar,90s
+90301,vinyl record,banjo,50s
+90302,amplifier,SAXOPHONE,70s
+90303,vinyl_record,electric guitar,70s
+90304,sheet_music,piano,50s
+90305,piano_keys,PIANO,modern
+90306,microphone,banjo,70s
+90307,amplifier,SAXOPHONE,modern
+90308,headphones,piano,60s
+90309,piano keys,violin,90s
+90310,sheet music,electric guitar,modern
+90311,Microphone,violin,80s
+90312,GUITAR,synth,90s
+90313,Piano Keys,electric guitar,60s
+90314,cassette,saxophone,70s
+90315,PIANO KEYS,SAXOPHONE,50s
+90316,turntable,trumpet,60s
+90317,turntable,drums,60s
+90318,turntable,Electric Guitar,70s
+90319,Turntable,violin,70s
+90320,cassette,violin,50s
+90321,cassette,Electric Guitar,60s
+90322,SHEET MUSIC,acoustic guitar,80s
+90323,microphone,ELECTRIC GUITAR,60s
+90324,Amplifier,bass,50s
+90325,vinyl record,violin,modern
+90326,cassette,Electric Guitar,70s
+90327,guitar,violin,70s
+90328,piano keys,SAXOPHONE,modern
+90329,vinyl record,Electric Guitar,50s
+90330,amplifier,BASS,50s
+90331,microphone,bass,50s
+90332,turntable,VIOLIN,60s
+90333,headphones,SYNTH,modern
+90334,SHEET MUSIC,banjo,90s
+90335,music notes,piano,60s
+90336,TURNTABLE,PIANO,60s
+90337,cassette,bass,60s
+90338,sheet music,synth,modern
+90339,music notes,piano,70s
+90340,microphone,SYNTH,80s
+90341,microphone,violin,60s
+90342,guitar,synth,70s
+90343,vinyl_record,ELECTRIC GUITAR,70s
+90344,turntable,Banjo,60s
+90345,cassette,acoustic guitar,60s
+90346,vinyl record,violin,modern
+90347,Headphones,banjo,50s
+90348,Sheet Music,synth,70s
+90349,piano keys,acoustic_guitar,70s
+90350,vinyl record,Saxophone,80s
+90351,music notes,SAXOPHONE,80s
+90352,headphones,ELECTRIC GUITAR,60s
+90353,AMPLIFIER,drums,80s
+90354,Piano Keys,violin,60s
+90355,VINYL RECORD,ACOUSTIC GUITAR,80s
+90356,music notes,drums,60s
+90357,piano keys,synth,60s
+90358,headphones,banjo,60s
+90359,cassette,Electric Guitar,60s
+90360,headphones,TRUMPET,90s
+90361,guitar,bass,50s
+90362,amplifier,synth,60s
+90363,Microphone,trumpet,80s
+90364,headphones,synth,60s
+90365,cassette,electric guitar,60s
+90366,turntable,acoustic guitar,80s
+90367,microphone,violin,50s
+90368,microphone,piano,modern
+90369,sheet music,Violin,60s
+90370,turntable,synth,modern
+90371,sheet music,violin,90s
+90372,Guitar,violin,90s
+90373,GUITAR,synth,80s
+90374,microphone,acoustic_guitar,90s
+90375,guitar,bass,70s
+90376,music notes,saxophone,modern
+90377,MUSIC NOTES,saxophone,60s
+90378,amplifier,VIOLIN,90s
+90379,headphones,trumpet,70s
+90380,turntable,banjo,90s
+90381,guitar,TRUMPET,80s
+90382,MICROPHONE,ACOUSTIC GUITAR,80s
+90383,sheet music,Violin,70s
+90384,turntable,drums,60s
+90385,headphones,acoustic guitar,50s
+90386,HEADPHONES,piano,modern
+90387,piano keys,electric guitar,80s
+90388,vinyl record,VIOLIN,60s
+90389,cassette,BANJO,70s
+90390,guitar,drums,90s
+90391,amplifier,saxophone,60s
+90392,music notes,synth,90s
+90393,Microphone,ACOUSTIC GUITAR,80s
+90394,cassette,trumpet,50s
+90395,microphone,saxophone,80s
+90396,PIANO KEYS,drums,50s
+90397,CASSETTE,saxophone,60s
+90398,piano keys,electric guitar,70s
+90399,Microphone,banjo,70s
